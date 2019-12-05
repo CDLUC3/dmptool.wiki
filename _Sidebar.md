@@ -7,7 +7,7 @@
   4. [Creating templates](creating-templates)
   5. [Usage](usage)
   6. [Themes](themes)
-   * [Funder template themes](funder-template-themes)
+    * [Funder template themes](funder-template-themes)
   7. [Glossary](glossary-of-terms)
   8. [Webinars](webinars)
 
