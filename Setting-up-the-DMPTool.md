@@ -5,7 +5,7 @@
 
 [Customizing your institutional profile](#customizing-your-institutional-profile)
 
-[Providing feedback on plans](providing-feedback-on-plans)
+[Providing feedback on plans](#providing-feedback-on-plans)
 
 ***
 
