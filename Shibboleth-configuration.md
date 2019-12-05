@@ -3,7 +3,7 @@ Enabling Shibboleth will require coordination between your site administrators a
 
 We can not support the installation or configuration of your local Shibboleth SP or IdP. You will need to work with your local IT department to manage these applications.
 
-Caveat: DMPTool belongs to the InCommon Federation and is registered as a Service Provider in the Research and Scholarship category. This affiliation guarantees that we receive the following metadata from participating institutions. If you decide to use the DMPTool codebase you will need to ensure that you receive the following 3 metadata items:
+Caveat: DMPTool belongs to the [InCommon Federation](https://www.incommon.org/federation/) and is registered as a Service Provider in the [Research and Scholarship](https://spaces.internet2.edu/display/InCFederation/Research+and+Scholarship+Attribute+Bundle) category. This affiliation guarantees that we receive the following metadata from participating institutions. If you decide to use the DMPTool codebase you will need to ensure that you receive the following 3 metadata items:
 
   * eduPersonPrincipalName (a.k.a. eppn) (e.g. John.Doe-university.edu@university.edu)
   * mail (e.g. john.doe@university.edu)
@@ -27,10 +27,10 @@ To setup Shibboleth for your installation:
 
   2. Enable shibboleth in you config/application.rb by setting the following values:
 
-    * config.shibboleth_enabled = true
-    * config.shibboleth_use_filtered_discovery_service = true
-    * config.shibboleth_login = '/Shibboleth.sso/Login' (this is the default for most Shib SP installations)
-    * config.shibboleth_logout_url = '/Shibboleth.sso/Logout?return=' (this is the default for most Shib SP installations)
+  * config.shibboleth_enabled = true
+  * config.shibboleth_use_filtered_discovery_service = true
+  * config.shibboleth_login = '/Shibboleth.sso/Login' (this is the default for most Shib SP installations)
+  * config.shibboleth_logout_url = '/Shibboleth.sso/Logout?return=' (this is the default for most Shib SP installations)
 
   3. Setup shibboleth omniauth in the Devise gem's initializer: config/initializers/devise.rb. See example below.
 
