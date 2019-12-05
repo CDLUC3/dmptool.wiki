@@ -7,16 +7,29 @@ Steering committee members are from the original group of founding partners for 
 ### Members
 
 Amber Budden, DataONE
+
 Bethany Myers, University of California Los Angeles
+
 Brian Riley, California Digital Library (DMPTool Technical Lead)
+
 Jessica Warner, Smithsonian Institution
+
 John Chodacki, California Digital Library (UC3 Director)
+
 Joshua Finnell, Colgate University
+
 Marisa Strong, California Digital Library (UC3 Technical Manager)
+
 Michael Witt, Purdue University
+
 Perry Willett, California Digital Library (Digital Preservation Product Manager)
+
 Reid Otsuji, University of California San Diego
+
 Sarah Jones, Digital Curation Centre (DMPonline Product Manager, Associate Director)
+
 Sherry Lake, University of Virginia
+
 Stephanie Simms, California Digital Library (DMPTool Product Manager)
+
 Stephen Abrams, California Digital Library (UC3 Associate Director)
