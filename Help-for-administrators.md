@@ -1,5 +1,5 @@
 1. Setting up the DMPTool
-* Enabling Shibboleth
+* [Enabling Shibboleth](enabling-shibboleth)
 * Granting administrator privileges
 * Customizing your institutional profile
 * Providing feedback on plans
