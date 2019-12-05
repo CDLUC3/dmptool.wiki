@@ -1,4 +1,4 @@
-[1. Setting up the DMPTool](setting-up-the-dmptool)
+### [1. Setting up the DMPTool](setting-up-the-dmptool)
   * Enabling Shibboleth
   * Granting administrator privileges
   * Customizing your institutional profile
