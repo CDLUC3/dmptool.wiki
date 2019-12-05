@@ -1,7 +1,7 @@
 | Term | Definition |
 | ---- | ---------- |
-| co-owner | Owners of a given plan can designate "Co-owners" on a plan-by-plan basis. These individuals have the same rights (editing, downloading, sharing) as owners. They can be invited on the "Share" tab when editing a plan. Co-owners will receive an email invitation and must create an account in the DMPTool to gain access to the plan.
-customization 	Admins can add institution-specific items to funder templates. This includes additional questions, actionable links, example responses, and default responses. |
+| co-owner | Owners of a given plan can designate "Co-owners" on a plan-by-plan basis. These individuals have the same rights (editing, downloading, sharing) as owners. They can be invited on the "Share" tab when editing a plan. Co-owners will receive an email invitation and must create an account in the DMPTool to gain access to the plan. |
+| customization | Admins can add institution-specific items to funder templates. This includes additional questions, actionable links, example responses, and default responses. |
 | default answer | An answer for a given question. Default responses are provided as customizations by administrators. |
 | editor | A permissions setting that plan owners can assign to others from the "Share" tab. Editors can add comments and make changes to answers. They will receive an email invitation and must create an account in the DMPTool to gain access to the plan. |
 | entity_id | Setting in the "Organization details", visible to administrators only. Shibboleth endpoint registered with the InCommon Federation. This can only be edited by the DMPTool Administrator. [Contact us](https://dmptool.org/contact-us) with any questions. |
