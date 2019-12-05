@@ -1,4 +1,4 @@
-### 2018-11-28
+## 2018-11-28
 
 **Outreach**
 
@@ -15,7 +15,7 @@
   * stakeholder interviews about DMP systems & workflows
   * [RDA Common Standards WG](https://www.rd-alliance.org/groups/dmp-common-standards-wg) participation
 
-### 2018-10-31
+## 2018-10-31
 
 **Outreach**
 
@@ -35,7 +35,7 @@
   * stakeholder interviews about DMP systems & workflows
   * Datacite prototyping
 
-### 2018-09-26
+## 2018-09-26
 
 **Outreach**
 
@@ -57,7 +57,7 @@
   * [latest blog](https://blog.dmptool.org/2018/08/20/machine-actionable-dmps-what-can-we-automate/) and another coming soon
   * recommendation to funders re automated notice of policy updates (see [minor NSF template updates](https://blog.dmptool.org/2018/09/13/minor-nsf-template-updates-other-miscellanea/))
 
-### 2018-07-25
+## 2018-07-25
 
 **Outreach**
 
@@ -78,7 +78,7 @@
   * prototype planning; draft soon (NSF report and AGU proposal)
   * [RDA Common Standards WG](https://www.rd-alliance.org/groups/dmp-common-standards-wg)
 
-### 2018-06-27
+## 2018-06-27
 
 **Outreach**
 
@@ -101,7 +101,7 @@
   * [RDA Common Standards WG](https://www.rd-alliance.org/groups/dmp-common-standards-wg)
   * 10 Simple Rules for maDMPs rejected by PLOS ([preprint](http://doi.org/10.5281/zenodo.1172673)); reformatting it now
 
-### 2018-05-30
+## 2018-05-30
 
 **Outreach**
 
@@ -125,7 +125,7 @@
   * [RDA Common Standards WG](https://www.rd-alliance.org/groups/dmp-common-standards-wg)
   * 10 Simple Rules for maDMPs revision submitted to PLOS ([preprint](http://doi.org/10.5281/zenodo.1172673))
 
-### 2018-03-28
+## 2018-03-28
 
 **Outreach**
 
@@ -154,7 +154,7 @@
   * [DataONE webinar recording](https://www.dataone.org/webinars/data-management-plans-20-helping-you-manage-your-data)
   * RDA WGs progress
 
-### 2018-02-28
+## 2018-02-28
 
 **Outreach**
 
@@ -175,7 +175,7 @@
   * activedmps.org is live!
   * AGU Enabling Fair Data and RDA DMP sessions in Berlin (Common Standards, Exposing DMPs WGs)
 
-### 2018-01-31
+## 2018-01-31
 
 **Outreach**
 
