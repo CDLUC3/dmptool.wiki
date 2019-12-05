@@ -1,8 +1,11 @@
 ### Index
 [Enabling Shibboleth](#enabling-shibboleth-institutional-single-sign-on)
+
 [Granting administrator privileges](#granting-administrator-privileges)
-Customizing your institutional profile
-Providing feedback on plans
+
+[Customizing your institutional profile](#customizing-your-institutional-profile)
+
+[Providing feedback on plans](providing-feedback-on-plans)
 
 ***
 
