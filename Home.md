@@ -1,1 +1,9 @@
 ![DMPTool logo](https://github.com/CDLUC3/dmp/raw/master/docs/logos/DMPTool_logo_blue.png)
+
+### [Help for administrators](help-for-administrators)
+
+### [Developer guide](developer-guide)
+
+### [Steering committee](steering-committee)
+
+### [Go to the DMPTool](http://dmptool.org/)
