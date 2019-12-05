@@ -1,5 +1,5 @@
 ### Index
-Enabling Shibboleth
+[Enabling Shibboleth](#enabling-shibboleth-institutional-single-sign-on)
 Granting administrator privileges
 Customizing your institutional profile
 Providing feedback on plans
