@@ -4,6 +4,8 @@
 
 ### [Developer guide](developer-guide)
 
+### [API documentation](api)
+
 ### [Steering committee](steering-committee)
 
 ### [Go to the DMPTool](http://dmptool.org/)
