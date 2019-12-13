@@ -4,7 +4,7 @@
 
 ### [Developer guide](developer-guide)
 
-### [API documentation](api)
+### [API documentation](api-documentation)
 
 ### [Steering committee](steering-committee)
 
