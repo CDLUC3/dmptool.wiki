@@ -34,7 +34,7 @@ All methods from the statistics endpoint will take additional arguments as query
  - start_date
  - end_date
 
-### Users Joined
+### Number of users for your organization
 This API method returns the number of users who have joined your organisation.  Return format is:
 ```javascript
 {
