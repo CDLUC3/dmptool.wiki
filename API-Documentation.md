@@ -13,7 +13,7 @@ For all api calls, the following headers are expected:
  - “Authorization:Token token=<API_TOKEN>”
  - "Content-Type: application/json"
 
-In the first, the <API_TOKEN> is found on your 'edit profile' page, as mentioned above.  This token is used to authenticate the user, and determine what data will be returned. If the edit profile page does not display your API token, please [contact us](https://dmptool.org/contact_us) to have one generated for you.
+In the first, the <API_TOKEN> is found on your 'edit profile' page, as mentioned above.  This token is used to authenticate the user, and determine what data will be returned. If the edit profile page does not display your API token, please [contact us](http://dmptool.org/contact-us) to have one generated for you.
 
 Please do NOT share your API token with others!
 
