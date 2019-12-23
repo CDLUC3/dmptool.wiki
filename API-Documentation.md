@@ -101,7 +101,7 @@ This API method returns metadata on all plans created by users of your organisat
 }
 ```  
 
-## Plans - Full text
+## Plans - full text
 | Path            | Method | Description                                                      |
 |-----------------|--------|------------------------------------------------------------------|
 | `/api/v0/plans` | GET    | Returns your user's plans as JSON.                               |
