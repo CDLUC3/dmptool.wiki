@@ -42,7 +42,7 @@ This API method returns the number of users who have joined your organisation.  
 }
 ```
 
-### Using Template
+### Number of times your template has been used to create a plan
 This API method returns the number of plans created, by any user of the tool, based on templates created by your organisation.  The return format is:
 ```javascript
 {
@@ -57,7 +57,7 @@ This API method returns the number of plans created, by any user of the tool, ba
 }
 ```
 
-### Plans By Template
+### Number of plans your organization has created for each template
 This API method returns the number of plans created, by users of your organisation, ordered by template.  The return format is:
 ```javascript
 {
