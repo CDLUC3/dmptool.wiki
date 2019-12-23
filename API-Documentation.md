@@ -72,7 +72,7 @@ This API method returns the number of plans created, by users of your organisati
 }
 ```
 
-### Plans
+### Plan metdata
 This API method returns metadata on all plans created by users of your organisation. This can be used to generate other statistics.  The return format is:
 ```javascript
 {
@@ -101,7 +101,7 @@ This API method returns metadata on all plans created by users of your organisat
 }
 ```  
 
-## Plans 
+## Plans - Full text
 | Path            | Method | Description                                                      |
 |-----------------|--------|------------------------------------------------------------------|
 | `/api/v0/plans` | GET    | Returns your user's plans as JSON.                               |
