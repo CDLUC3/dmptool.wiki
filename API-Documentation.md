@@ -28,7 +28,7 @@ For example:
 | users_joined      | GET    | /api/v0/statistics/users_joined      | Number of users who have joined your organisation|
 | using_template    | GET    | /api/v0/statistics/using_template    | Number of plans based off of un-customized templates your organisation has created |
 | plans_by_template | GET    | /api/v0/statistics/plans_by_template | Number of plans created by your organisation's users, sorted by template|
-| plans             | GET    | /api/v0/statistics/plans             | Generic metadata about all plans created by all users from your organisation |
+| plans             | GET    | /api/v0/statistics/plans             | Metadata about all plans created by all users from your organisation |
 
 All methods from the statistics endpoint will take additional arguments as query string in order to limit the dates between which the statistic is calculated.  Two arguments are accepted, both in the format of dates of the form YYYY-MM-DD, for example, 2017-04-01.  Arguments accepted are:
  - start_date
