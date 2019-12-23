@@ -34,7 +34,7 @@ All methods from the statistics endpoint will take additional arguments as query
  - start_date
  - end_date
 
-### Number of users for your organization
+### Number of users for your organization (users_joined)
 This API method returns the number of users who have joined your organisation.  Return format is:
 ```javascript
 {
@@ -42,7 +42,7 @@ This API method returns the number of users who have joined your organisation.  
 }
 ```
 
-### Number of times your template has been used to create a plan
+### Number of times your template has been used to create a plan (using_template)
 This API method returns the number of plans created, by any user of the tool, based on templates created by your organisation.  The return format is:
 ```javascript
 {
@@ -57,7 +57,7 @@ This API method returns the number of plans created, by any user of the tool, ba
 }
 ```
 
-### Number of plans your organization has created for each template
+### Number of plans your organization has created for each template (plans_by_template)
 This API method returns the number of plans created, by users of your organisation, ordered by template.  The return format is:
 ```javascript
 {
@@ -72,7 +72,7 @@ This API method returns the number of plans created, by users of your organisati
 }
 ```
 
-### Plan metdata
+### Plan metdata (plans)
 This API method returns metadata on all plans created by users of your organisation. This can be used to generate other statistics.  The return format is:
 ```javascript
 {
