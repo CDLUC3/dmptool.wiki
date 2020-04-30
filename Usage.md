@@ -1,4 +1,4 @@
-Usage information for your organization is available in two areas of the Admin features menus
+Usage information for your organization is available in two areas of the Admin features menus: "Usage" and "Plans."
 
 ### Usage dashboard
 Select "Usage" from the Admin features dropdown menu. Use the filters to generate organizational usage statistics for a custom date range. The graphs display new users and plans for your organization over the past year. You can download a CSV report for each graph.
