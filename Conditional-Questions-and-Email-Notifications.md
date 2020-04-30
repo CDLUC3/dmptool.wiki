@@ -1,6 +1,8 @@
-Conditional questions allow you to reduce the number of things you ask in the DMP by skipping questions. For example, if you determine that the research project is not creating or using any sensitive data, then you may not need to ask any detailed ethical questions.
+Conditional questions allow you to reduce the number of things you ask in the DMP by skipping questions. For example, if you determine that the research project is not creating or using any sensitive data, then you may not need to ask any detailed ethical questions. 
 
 You can set conditions on any question with controlled options e.g. radio buttons, checkboxes or dropdowns.
+
+You can also configure email notification to be sent in response to a single option or combination of options.
 
 # How to begin
 
