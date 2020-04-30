@@ -21,6 +21,8 @@ Once you have your questions saved, you will see the option to "Add conditions."
 
 In the image below you will see how conditions can be set.
 
+![Multiple Options](https://github.com/CDLUC3/dmptool/blob/master/docs/screenshots/Multiple-options.png)
+
 The first dropdown gives you the choice of a single option in the case of radio buttons, or multiple options if several answers can be selected.
 
 If you set a condition on multiple values, then the user must answer this combination of responses in order to generate the action. For example "Conditions related to data security" AND "Agreements on methodology" being answered by the user to generate the removal of questions selected in the image below. Multiple questions can be ticked to be removed in the same fashion.
