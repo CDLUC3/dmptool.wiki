@@ -41,4 +41,4 @@ If you don't see the conditions, please check you have published your template.
 
 # Planned extensions
 
-There are a few extensions we plan to make. The primary one of these is setting a delay job for email notifications. This will be added once we migrate to Rails v5. We have also been asked to consider adding questions rather than just removing. We are currently consulting with the community to test the extent to which this feature is desired.
+There are a few extensions we plan to make. The primary one of these is setting a delay job for email notifications. This will be added once we migrate to Rails v5 (Spring 2020). We have also been asked to consider adding questions rather than just removing. We are currently consulting with the community to test the extent to which this feature is desired.
