@@ -11,7 +11,7 @@ If you are unfamiliar with how to edit templates, see the Creating templates sec
 You need to save your question and set the options before you can apply conditions on these.
 
 ![Save Options](https://github.com/CDLUC3/dmptool/blob/master/docs/screenshots/Save-options.png)
-# Adding conditions
+# Adding conditions and email notifications
 
 Once you have your questions saved, you will see the option to "Add conditions." Clicking this button allows you to do two things:
 
