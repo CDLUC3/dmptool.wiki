@@ -14,4 +14,4 @@ For example, most funder templates include a question about file formats. In the
 ### Under the "Guidance list" click the button to "Create guidance"
 
 ![Screenshot of the guidance details page](https://github.com/CDLUC3/dmp/raw/master/docs/screenshots/guidance-themes.png)
-f you do have a need to provide guidance for specific funders that would not be useful to a wider audience (e.g. if you have specific instructions for applicants to NIH for example), you can do so by adding guidance to a specific question when you customize a template (see [Customizing funder templates](customizing-funder-templates)).
+If you do have a need to provide guidance for specific funders that would not be useful to a wider audience (e.g. if you have specific instructions for applicants to NIH for example), you can do so by adding guidance to a specific question when you customize a template (see [Customizing funder templates](customizing-funder-templates)).
