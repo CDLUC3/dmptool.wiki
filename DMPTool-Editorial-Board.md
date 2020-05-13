@@ -1,0 +1,31 @@
+The DMPTool Editorial Board works to ensure the tool provides current information about grant requirements and corresponding guidance. Our Board includes representation across disciplines with varied areas of expertise, from a wide range of institutions committed to supporting effective research data management.
+
+***
+
+### Members
+
+Heather L Barnes, PhD, Digital Curation Librarian, Wake Forest University
+
+Raj Kumar Bhardwaj, PhD, Librarian, St Stephen's College, University of Delhi, India
+
+Renata G. Curty, PhD, Social Sciences Data Curator, University of California, Santa Barbara
+
+Jennifer Doty, Research Data Librarian, Emory University
+
+Nina Exner, Research Data Librarian, Virginia Commonwealth University
+
+Geoff Hamm, PhD, Scientific Publications Coordinator, Lawrence Berkeley National Laboratory
+
+Janice Hermer, Health Sciences Liaison Librarian, Arizona State University
+
+Megan O'Donnell, Data Services Librarian, Iowa State University
+
+Reid Otsuji, Data Curation Specialist Librarian University of California, San Diego
+
+Nick Ruhs, PhD, STEM Data & Research Librarian, Florida State University
+
+Anna Sackmann, Science Data & Engineering Libraria, University of California, Berkeley
+
+Bridget Thrasher, PhD, Data Stewardship Coordinator, Associate Scientist III, National Center for Atmospheric Research
+
+Douglas L. Varner, Assistant Dean for Information Management / Chief Biomedical Informationist, Georgetown University Medical Center
