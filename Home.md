@@ -6,6 +6,6 @@
 
 ### [API documentation](api-documentation)
 
-### [Steering committee](steering-committee)
+### [DMPTool Editorial Board](steering-committee)
 
 ### [Go to the DMPTool](http://dmptool.org/)
