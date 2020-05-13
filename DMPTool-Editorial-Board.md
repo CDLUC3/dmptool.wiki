@@ -3,7 +3,8 @@ The DMPTool Editorial Board works to ensure the tool provides current informatio
 ***
 
 ### Meeting Materials
-[April 2020 Meeting Slide Deck](docs/webinars/DMPTool Editorial Board Intro, April 2020.pdf)
+[April 2020 Meeting Slide Deck](https://github.com/CDLUC3/dmptool/blob/master/docs/webinars/DMPTool%20Editorial%20Board%20Intro%2C%20April%202020.pdf)
+
 ### Members
 
 Heather L Barnes, PhD, Digital Curation Librarian, Wake Forest University
