@@ -8,6 +8,8 @@ The DMPTool Editorial Board works to ensure the tool provides current informatio
 ### Working Documents
 [2020 Funder Templates Master Spreadsheet](https://docs.google.com/spreadsheets/d/15jdSVd7TFIoqGvoYi2_b0Yuf4GSHAwt-fUYDVrjVnkM/edit?usp=sharing)
 
+### Tutorial Videos
+[How to Edit a Template Video Tutorial ](https://drive.google.com/file/d/1TrnHFbem788Z52MKm7fTTNBDmvj1UnPU/view?usp=sharing)
 ### Members
 
 Heather L Barnes, PhD, Digital Curation Librarian, Wake Forest University
