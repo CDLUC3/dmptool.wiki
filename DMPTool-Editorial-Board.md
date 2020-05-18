@@ -5,6 +5,10 @@ The DMPTool Editorial Board works to ensure the tool provides current informatio
 ### Meeting Materials
 [April 2020 Meeting Slide Deck](https://github.com/CDLUC3/dmptool/blob/master/docs/webinars/DMPTool%20Editorial%20Board%20Intro%2C%20April%202020.pdf)
 
+[May 2020 Meeting Notes](https://docs.google.com/document/d/1BW6t47z6CL8cNR6_t8bKEWejccqvuHcC5Z1xJ1ZVIpQ/edit)
+
+[May 2020 Meeting Slide Deck](https://docs.google.com/presentation/d/1Mi7uctTxSkpy54GCwdLEvhDjk04AUU42tx5fXJi0ZIU/edit?usp=drive_web&ouid=107192370597688974635)
+
 ### Working Documents
 [2020 Funder Templates Master Spreadsheet](https://docs.google.com/spreadsheets/d/15jdSVd7TFIoqGvoYi2_b0Yuf4GSHAwt-fUYDVrjVnkM/edit?usp=sharing)
 
