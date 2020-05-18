@@ -36,7 +36,7 @@ Reid Otsuji, Data Curation Specialist Librarian University of California, San Di
 
 Nick Ruhs, PhD, STEM Data & Research Librarian, Florida State University
 
-Anna Sackmann, Science Data & Engineering Libraria, University of California, Berkeley
+Anna Sackmann, Science Data & Engineering Librarian, University of California, Berkeley
 
 Bridget Thrasher, PhD, Data Stewardship Coordinator, Associate Scientist III, National Center for Atmospheric Research
 
