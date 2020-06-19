@@ -44,6 +44,8 @@ After creating a section, you will see a button on the lower right to "Add quest
 ![Screenshot of the add question button](https://github.com/CDLUC3/dmp/raw/master/docs/screenshots/create-template-add-section-4.png?raw=true)
 ![Screenshot of the edit question page](https://github.com/CDLUC3/dmp/raw/master/docs/screenshots/create-template-add-question-5.png?raw=true)
 
+You can also add conditional questions and email notifications. Conditional questions allow you to reduce the number of things you ask in the DMP by skipping questions. For example, if you determine that the research project is not creating or using any sensitive data, then you may not need to ask any detailed ethical questions. You can set conditions on any question with controlled options e.g. radio buttons, checkboxes or drop-downs. More information on utilizing this feature is available [here](https://github.com/CDLUC3/dmptool/wiki/Conditional-Questions-and-Email-Notifications).
+
 ***
 
 ### Publish your template
