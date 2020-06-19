@@ -3,8 +3,9 @@ Google Analytics can be used to track DMPTool access statistics for your institu
 Follow the directions provided below to add a Google Analytics tracking code to your organizational profile on DMPTool. As soon as you do so, all access to DMPTool from users based at your institution will be collected by Google Analytics. 
 
 1. Get a Google Analytics Account. You can set this up at analytics.google.com
-2. Create a new property for the DMPTool website using the URL of the website 
-3. Add the tracker code to the DMPTool Organizational Details page (e.g. UA-123456-7)
+2. Create a new property for the DMPTool website
+3. In the "Website URL" field, enter your DMPTool URL **XXX** 
+4. Add the tracker code to the DMPTool Organizational Details page (e.g. UA-123456-7)
 ![Google Analytics Tracking Code Location](https://github.com/CDLUC3/dmptool/blob/master/docs/screenshots/GoogleAnalyticsTrackingCode.png)
 
 You should now be able to see usage reports of roadmap for your organization.
