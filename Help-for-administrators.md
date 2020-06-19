@@ -5,7 +5,7 @@ This section explains how to create guidance by theme, or to add guidance to spe
 ### [3. Customizing funder templates](customizing-funder-templates)
 This section explains how to add questions, guidance and example answers to funder templates.
 ### [4. Creating templates](creating-templates)
-This section explains how to create, edit and publish your own templates.
+This section explains how to create, edit and publish your own templates. 
 ### [5. Usage](usage)
 This section explains how to use the usage dashboard and view institutional plans.
 ### [6. Themes](themes)
