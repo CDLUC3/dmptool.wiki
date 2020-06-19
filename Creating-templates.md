@@ -8,6 +8,8 @@
 
 [Add questions](#add-questions)
 
+[Create conditional questions and add email notifications](https://github.com/CDLUC3/dmptool/wiki/Conditional-Questions-and-Email-Notifications)
+
 [Publish your template](#publish-your-template)
 
 ***
