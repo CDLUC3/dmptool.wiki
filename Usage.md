@@ -1,4 +1,6 @@
-Usage information for your organization is available in two areas of the Admin features menus: "Usage" and "Plans."
+Usage information for your organization is available in two areas of the Admin features menus: "Usage" and "Plans." 
+
+Access statistics are also available via integration with Google Analytics. Documentation on how to get this set up is available [here](https://github.com/CDLUC3/dmptool/wiki/Using-Google-Analytics-for-Access-Statistics).
 
 ### Usage dashboard
 Select "Usage" from the Admin features dropdown menu. Use the filters to generate organizational usage statistics for a custom date range. The graphs display new users and plans for your organization over the past year. You can download a CSV report for each graph.
