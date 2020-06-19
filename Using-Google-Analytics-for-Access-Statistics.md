@@ -4,12 +4,14 @@ Follow the directions provided below to add a Google Analytics tracking code to 
 
 1. Get a Google Analytics Account. You can set this up at https://analytics.google.com/
 2. Create a new property for the DMPTool website on Google Analytics
-> Click on the Admin option in the bottom left hand of the interface
-> Select "Create Property" 
+* Click on the Admin option in the bottom left hand of the interface
+* Select "Create Property" 
+![Create New Property in Google Analytics](https://github.com/CDLUC3/dmptool/blob/master/docs/screenshots/GoogleAnalyticsCreateProperty.png) 
 
- 
-3. In the "Website URL" field, enter your DMPTool URL **XXX** 
+3. In the "Website URL" field of the "Property Settings" section, enter your DMPTool URL **XXX** 
+![Add web URL to Google Analytics Property](https://github.com/CDLUC3/dmptool/blob/master/docs/screenshots/Putting%20in%20Web%20URL%20GoogleAnalytics.png)
+
 4. Add the tracker code to the DMPTool Organizational Details page (e.g. UA-123456-7)
 ![Google Analytics Tracking Code Location](https://github.com/CDLUC3/dmptool/blob/master/docs/screenshots/GoogleAnalyticsTrackingCode.png)
 
-You should now be able to see usage reports of roadmap for your organization.
+You should now be able to see usage reports for your institutional account on DMPTool.org via the Google Analytics interface.
