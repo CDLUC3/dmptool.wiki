@@ -8,7 +8,7 @@ Follow the directions provided below to add a Google Analytics tracking code to 
 * Select "Create Property" 
 ![Create New Property in Google Analytics](https://github.com/CDLUC3/dmptool/blob/master/docs/screenshots/GoogleAnalyticsCreateProperty.png) 
 
-3. In the "Website URL" field of the "Property Settings" section, enter your DMPTool URL **XXX** 
+3. In the "Website URL" field of the "Property Settings" section, enter the DMPTool URL http://dmptool.org/ 
 ![Add web URL to Google Analytics Property](https://github.com/CDLUC3/dmptool/blob/master/docs/screenshots/Putting%20in%20Web%20URL%20GoogleAnalytics.png)
 
 4. Add the tracker code to the DMPTool Organizational Details page (e.g. UA-123456-7)
