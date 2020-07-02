@@ -9,7 +9,7 @@ The DMPTool Editorial Board works to ensure the tool provides current informatio
 
 [May 2020 Meeting Slide Deck](https://docs.google.com/presentation/d/1Mi7uctTxSkpy54GCwdLEvhDjk04AUU42tx5fXJi0ZIU/edit?usp=drive_web&ouid=107192370597688974635)
 
-[June 2020 Meeting Slide Deck] (https://docs.google.com/presentation/d/1NLSwJZCrOdUTixtobPWf8PoMy3zSFbxES4JtiBFYfoA/)
+[June 2020 Meeting Slide Deck](https://docs.google.com/presentation/d/1NLSwJZCrOdUTixtobPWf8PoMy3zSFbxES4JtiBFYfoA/)
 
 ### Working Documents
 [2020 Funder Templates Master Spreadsheet](https://docs.google.com/spreadsheets/d/15jdSVd7TFIoqGvoYi2_b0Yuf4GSHAwt-fUYDVrjVnkM/edit?usp=sharing)
