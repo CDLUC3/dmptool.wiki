@@ -1,4 +1,4 @@
-# API Documentation
+# API Documentation - version 0
 The API currently provides statistical information and a full text API that allows you to view your users' plans.  The API is only open to organizational administrators. In order to use the API, permissions for each endpoint must be given to your organization, and an API token must display on your 'edit profile' page.  This token is used to authenticate your requests to the API. The API will always respond with JSON.  
 
 Please note that we will be updating the API to conform to a newly defined [metadata standard](https://github.com/RDA-DMP-Common/RDA-DMP-Common-Standard/tree/v1.0) in Spring of 2020. These changes will become a new version of the API `/api/v1/`. 
