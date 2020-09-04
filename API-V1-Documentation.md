@@ -2,6 +2,8 @@
 
 This version of the DMPTool API complies with the [RDA Common Standard Metadata schema v1.0](https://github.com/RDA-DMP-Common/RDA-DMP-Common-Standard/blob/master/examples/JSON/JSON-schema/1.0/maDMP-schema-1.0.json). This schema is a recommendation for the transfer of DMP metadata between systems. The specification was created by the [RDA Common Standard Working Group](https://rd-alliance.org/groups/dmp-common-standards-wg) 
 
+This is documentation is for the latest version of the DMPTool API (version 1). If you are interested in the original version of the API (version 0) that is only accessible to Organizational Administrators and primarily provides usage statistics, then please see the [documentation for API version 0](api-v0-documentation)
+
 # Table of Contents
 1. [Notes](#notes)
 2. [Requesting API Access](#requesting-api-access)
