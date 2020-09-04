@@ -4,7 +4,7 @@
 
 ### [Developer guide](developer-guide)
 
-### [API documentation](api-documentation)
+### [API documentation](api-v1-documentation)
 
 ### [DMPTool Editorial Board](DMPTool-Editorial-Board)
 
