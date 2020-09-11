@@ -24,7 +24,7 @@ Once you have your identity provider configured correctly, we'll add the informa
 Select "Users" from the Admin features dropdown menu. You will see a list of all users affiliated with your institution/organization. Click the "Edit" link in the "Edit privileges" column and check the appropriate boxes.
 ![Screenshot of user privileges window](https://github.com/CDLUC3/dmptool/blob/main/docs/screenshots/privileges.png)
 
-You will see a list of 5 privileges that you can grant individually, or you can check the top-level box to grant all privileges at once. Uncheck the boxes and click Save to remove privileges.
+You will see a list of 6 privileges that you can grant individually, or you can check the top-level box to grant all privileges at once. Uncheck the boxes and click Save to remove privileges.
 
 * Manage user privileges: assign privileges to others in your organization; you can only assign the privileges you have yourself
 * Manage templates: create new organizational templates, edit existing ones, and customize funder templates
