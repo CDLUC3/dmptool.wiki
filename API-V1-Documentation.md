@@ -27,7 +27,7 @@ This is documentation is for the latest version of the DMPTool API (version 1). 
 
 ## Requesting API Access
 If you are an Organizational Administrator then you may use your existing API credentials found on the Edit Profile page when logged into the system.
-If you would like build an integration between your application and the DMPTool then you will need to contact us at uc3@ucop.edu. Please note that you would like API credentials for the DMPTool in the subject line. Once approved you will be sent your API credentials.
+If you would like to build an integration between your application and the DMPTool then you will need to contact us at uc3@ucop.edu. Please note that you would like API credentials for the DMPTool in the subject line. Once approved you will be sent your API credentials.
 
 ## Heartbeat
 The API provides a heartbeat endpoint that can be pinged to determine if it is online. The caller does not need to be authenticated.
