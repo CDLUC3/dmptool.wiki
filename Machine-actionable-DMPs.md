@@ -9,3 +9,4 @@
 * [RDA DMP Common Standard for machine-actionable Data Management Plans](https://github.com/RDA-DMP-Common/RDA-DMP-Common-Standard) - an application profile to express information in a machine-actionable way 
 * ActiveDMPs.org - a community website profiling latest requirements, events and tool developments
 * [FAIR Island Project ](http://fairisland.org/)- 
+* ARL report 
