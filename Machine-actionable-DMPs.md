@@ -4,8 +4,8 @@
 ### DOIs for DMPs
 ### Learn more
 
-* Machine actionable Data Management Plans - a 2017 paper on user requirements published in RIOjournal 
-* 10 principles for machine-actionable Data Management Plans - a 2019 paper published in PLOS Computational Biology
-* RDA Common Standard for DMPs - an application profile to express information in a machine-actionable way 
+* [Machine-actionable data management plans (maDMPs)](https://riojournal.com/article/13086/ )- a 2017 paper on user requirements published in RIOjournal 
+* [Ten principles for machine-actionable data management plans](https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1006750) - a 2019 paper published in PLOS Computational Biology
+* [RDA DMP Common Standard for machine-actionable Data Management Plans](https://github.com/RDA-DMP-Common/RDA-DMP-Common-Standard) - an application profile to express information in a machine-actionable way 
 * ActiveDMPs.org - a community website profiling latest requirements, events and tool developments
-* FAIR Island Project- 
+* [FAIR Island Project ](http://fairisland.org/)- 
