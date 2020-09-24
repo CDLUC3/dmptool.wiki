@@ -1,5 +1,4 @@
-The DMPTool facilitates exports to json and our data model maps to the RDA common standard for DMPs. We also have a number of identifier integrations, for example ORCiD, ROR, Funder Registry and the the RDA metadata standards directory. All of these features make it easier to reuse the content in DMPs and integrate with other services. You can structure the questions in your template to define values for storage locations and data volumes. This allows you to set triggers to get alerts and also to use the API to mine this information.
-
+We are often asked if DMPs within the DMPTool are now machine-actionable, and we can now confidently say yes! Over the past year we have added several new features to achieve this milestone. Below is a complete description of the machine-actionable features of the DMPTool. 
 
 ### What is a machine-actionable DMP?
 ### Identifiers within the DMPTool
