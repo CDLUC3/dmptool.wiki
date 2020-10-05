@@ -2,7 +2,7 @@ We are often asked if DMPs within the DMPTool are machine-actionable, and we can
 
 ### What is a machine-actionable DMP?
 ### Identifiers within the DMPTool
-### DOIs for DMPs
+### Identifiers for DMPs
 ### Learn more
 
 * [Machine-actionable data management plans (maDMPs)](https://riojournal.com/article/13086/ )- a 2017 paper on user requirements published in RIOjournal 
