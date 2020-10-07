@@ -64,7 +64,7 @@ This endpoint authenticates the User or ApiClient and returns a JSON Web Token t
 Example ApiClient login:
 ```shell
 curl -v -X POST https://localhost:3000/api/v1/authenticate \
--H "Content-Type: application/x-www-form-urlencoded;charset=UTF-8" \
+-H "Content-Type: application/json" \
 -H "Accept: application/json" \
 -d "{\"grant_type\":\"client_credentials\",\"client_id\":\"[api_client client_id]\",\"client_secret\":\"[api_client client_secret]\"}"
 ```
