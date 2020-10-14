@@ -25,6 +25,9 @@ Although the system can be thought of as a giant API, pulling and pushing data f
 
 This project is funded by an [EAGER grant from the NSF](https://www.nsf.gov/awardsearch/showAward?AWD_ID=1745675&HistoricalAwards=false). To read more about this work and track future developments please see our [DMPTool blog series](https://blog.dmptool.org/category/madmps/). For those that would like a more technical view into this work, please check out our [DMPHub GitHub](https://github.com/CDLUC3/dmphub).
 
+### 
+
+We welcome integrations utilizing networked DMPs. The DMPTool API complies with the RDA Common Standard Metadata schema v1.0. This schema is a recommendation for the transfer of DMP metadata between systems. Documentation on the API is available [here](https://github.com/CDLUC3/dmptool/wiki/api-v1-documentation). If you have an integration project please [email us](https://dmptool.org/contact-us). We are actively looking for pilot partners and would love to hear from you.
 
 ### Learn more
 
