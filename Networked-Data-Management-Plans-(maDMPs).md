@@ -29,8 +29,9 @@ This project is funded by an [EAGER grant from the NSF](https://www.nsf.gov/awar
 ### Learn more
 
 * [Machine-actionable data management plans (maDMPs)](https://riojournal.com/article/13086/ )- a 2017 paper on user requirements published in RIOjournal 
+* [DMPTool Blog Series on Networked DMPs](https://blog.dmptool.org/tag/machine-actionable-dmps/)
 * [Ten principles for machine-actionable data management plans](https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1006750) - a 2019 paper published in PLOS Computational Biology
 * [RDA DMP Common Standard for machine-actionable Data Management Plans](https://github.com/RDA-DMP-Common/RDA-DMP-Common-Standard) - an application profile to express information in a machine-actionable way 
 * [ActiveDMPs](ActiveDMPs.org) - a community website profiling latest requirements of maDMPs
 * [FAIR Island Project ](http://fairisland.org/)- 
-* ARL report 
+* [Implementing Effective Data Practices: Stakeholder Recommendations for Collaborative Research Support](https://www.arl.org/wp-content/uploads/2020/09/2020.09.25-implementing-effective-data-practices.pdf)
