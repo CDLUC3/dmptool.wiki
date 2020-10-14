@@ -9,6 +9,14 @@ Receiving an ID for a DMP allows information within a DMP to be fed across stake
 
 As the NSF detailed in their [May 2019 Dear Colleague Letter on Effective Practices for Data](https://www.nsf.gov/pubs/2019/nsf19069/nsf19069.jsp), it is recommended that researchers utilize PIDs for their data outputs and generate DMPs that allow for automated information exchange (machine-actionable DMPs, “maDMPs”). Expanding on the NSF Dear College Letter, the recent report by ARL, AAU, APLU and CDL, [Implementing Effective Data Practices: Stakeholder Recommendations for Collaborative Research Support](https://www.arl.org/wp-content/uploads/2020/09/2020.09.25-implementing-effective-data-practices.pdf), provided key recommendations for effective data practices to support a more open research ecosystem and focused on using PIDs and maDMPs. 
 
+### What is the DMPHub?
+[The DMPHub](https://dmphub.cdlib.org/) was built to generate persistent identifiers (PIDs) for DMPs created via the DMPTool and to record updates to the DMP that occur over time. For example, as a project progresses the record would include related datasets and/or journal articles connected to a DMP. 
+
+Although the system can be thought of as a giant API, pulling and pushing data from various sources, we have also built a landing page for these records in order to demonstrate the types of connections made possible by tracking a research project over time from the point of DMP creation. 
+
+This project is funded by an [EAGER grant from the NSF](https://www.nsf.gov/awardsearch/showAward?AWD_ID=1745675&HistoricalAwards=false). To read more about this work and track future developments please see our [DMPTool blog series](https://blog.dmptool.org/category/madmps/). For those that would like a more technical view into this work, please check out our [DMPHub GitHub](https://github.com/CDLUC3/dmphub).
+
+
 ### Learn more
 
 * [Machine-actionable data management plans (maDMPs)](https://riojournal.com/article/13086/ )- a 2017 paper on user requirements published in RIOjournal 
