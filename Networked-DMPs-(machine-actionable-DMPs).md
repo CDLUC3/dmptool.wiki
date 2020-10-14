@@ -2,6 +2,13 @@ We are often asked if DMPs within the DMPTool are machine-actionable, and we can
 
 ### What is a networked or machine-actionable DMP?
 ### Identifiers within the DMPTool
+The DMPTool currently includes the following unique identifiers:
+* ROR for research organizations
+* Funder Registry IDs for funders
+* ORCiDs for DMP creators and collaborators 
+* IDs for DMPs
+* RRID (in development)
+
 ### Identifiers for DMPs
 Anyone can receive a unique ID for their DMP via the DMPTool. For a user to generate an ID they are required to complete at least 50% of the questions within the DMP template and enter their ORCID. There is a tab in the Create Plan module called “Finalize/Publish” within this tab users can set the visibility of the DMP and “Register” their plan by generating an ID. The ID will then display within the tool and link to a landing page for the identifier. 
 
