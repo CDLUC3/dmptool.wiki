@@ -3,7 +3,7 @@ We are often asked if DMPs within the DMPTool are machine-actionable, and we can
 ### What is a networked or machine-actionable DMP?
 ### Identifiers within the DMPTool
 The DMPTool currently supports the following unique identifiers within a DMP:
-* ROR for research organizations
+* RORs for research organizations
 * Funder Registry IDs for funders
 * ORCiDs for DMP creators and collaborators 
 * IDs for DMPs
