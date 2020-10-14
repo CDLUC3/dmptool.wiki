@@ -21,8 +21,6 @@ The DMPTool currently supports the following identifiers within a DMP:
 ### How to get a unique ID for your DMP?
 Anyone can receive a unique ID for their DMP via the DMPTool. For a user to generate an ID they are required to complete at least 50% of the questions within the DMP template and enter their ORCID. There is a tab in the Create Plan module called “Finalize/Publish” within this tab users can set the visibility of the DMP and “Register” their plan by generating an ID. The ID will then display within the tool and link to a landing page for the identifier. 
 
-
-
 ### What is the DMPHub?
 [The DMPHub](https://dmphub.cdlib.org/) was built to generate persistent identifiers (PIDs) for DMPs created via the DMPTool and to record updates to the DMP that occur over time. For example, as a project progresses the record would include related datasets and/or journal articles connected to a DMP. 
 
@@ -30,7 +28,7 @@ Although the system can be thought of as a giant API, pulling and pushing data f
 
 ### Integrating networked DMPs with external systems 
 
-We welcome integrations utilizing networked DMPs. The DMPTool API complies with the [RDA Common Standard Metadata schema v1.0](https://github.com/RDA-DMP-Common/RDA-DMP-Common-Standard/blob/master/examples/JSON/JSON-schema/1.0/maDMP-schema-1.0.json). This schema is a recommendation for the transfer of DMP metadata between systems. Documentation on the API is available [here](https://github.com/CDLUC3/dmptool/wiki/api-v1-documentation). If you have an integration project please [email us](https://dmptool.org/contact-us). We are actively looking for pilot partners and would love to hear from you.
+We welcome integrations utilizing networked DMPs. The DMPTool API complies with the [RDA Common Standard Metadata schema v1.0](https://github.com/RDA-DMP-Common/RDA-DMP-Common-Standard/blob/master/examples/JSON/JSON-schema/1.0/maDMP-schema-1.0.json), which is recommended for the transfer of DMP metadata between systems. Documentation on our API is available [here](https://github.com/CDLUC3/dmptool/wiki/api-v1-documentation). If you have an integration project please [email us](https://dmptool.org/contact-us). We are actively looking for pilot partners and would love to hear from you.
 
 ### Learn more
 
