@@ -1,6 +1,6 @@
 We are often asked if DMPs within the DMPTool are machine-actionable, and we can now confidently say yes! Over the past year we have added several new features to achieve this milestone. Below is a complete description of the machine-actionable features of the DMPTool. 
 
-### What is a machine-actionable DMP?
+### What is a networked or machine-actionable DMP?
 ### Identifiers within the DMPTool
 ### Identifiers for DMPs
 ### Learn more
