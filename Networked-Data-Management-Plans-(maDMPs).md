@@ -1,6 +1,8 @@
 We are often asked if DMPs within the DMPTool are machine-actionable, and we can now confidently say yes! Over the past year we have added several new features to achieve this milestone. Below is a complete description of the machine-actionable features of the DMPTool. 
 
 ### What is a networked or machine-actionable DMP?
+Networked DMPs are a vehicle for reporting on the intentions and outcomes of a research project that enable information exchange across relevant parties and systems. They contain an inventory of key information about a project and its outputs (not just data), with a change history that stakeholders can query for updated information about the project over its lifetime. 
+
 ### Identifiers within the DMPTool
 The DMPTool currently supports the following unique identifiers within a DMP:
 * RORs for research organizations
