@@ -5,8 +5,13 @@ Below is a complete description of the new features within the DMPTool to suppor
 ### What is a networked or machine-actionable DMP?
 Networked DMPs are a vehicle for reporting on the intentions and outcomes of a research project that enable information exchange across relevant parties and systems. They contain an inventory of key information about a project and its outputs (not just data), with a change history that stakeholders can query for updated information about the project over its lifetime. 
 
+### Why are PIDs for DMPs important? 
+Utilizing IDs for DMPs allows information within a DMP to be fed across stakeholders, linking metadata, repositories and institutions, and allowing for notifications and verification, reporting in real-time. A key goal of this new system is to reduce the burden on researchers by generating automated updates to a plan and facilitating seamless integration with systems and groups that support research.
+
+As the NSF detailed in their [May 2019 Dear Colleague Letter on Effective Practices for Data](https://www.nsf.gov/pubs/2019/nsf19069/nsf19069.jsp), it is recommended that researchers utilize PIDs for their data outputs and generate DMPs that allow for automated information exchange (machine-actionable DMPs, “maDMPs”). Expanding on the NSF Dear College Letter, the recent report by ARL, AAU, APLU and CDL, [Implementing Effective Data Practices: Stakeholder Recommendations for Collaborative Research Support](https://www.arl.org/wp-content/uploads/2020/09/2020.09.25-implementing-effective-data-practices.pdf), provided key recommendations for effective data practices to support a more open research ecosystem and focused on using PIDs and maDMPs. 
+
 ### What identifiers are recorded within DMPs created using the DMPTool?
-The DMPTool currently supports the following unique identifiers within a DMP:
+The DMPTool currently supports the following identifiers within a DMP:
 * RORs for research organizations
 * Funder Registry IDs for funders
 * ORCiDs for DMP creators and collaborators 
@@ -16,10 +21,7 @@ The DMPTool currently supports the following unique identifiers within a DMP:
 ### How to get a unique ID for your DMP?
 Anyone can receive a unique ID for their DMP via the DMPTool. For a user to generate an ID they are required to complete at least 50% of the questions within the DMP template and enter their ORCID. There is a tab in the Create Plan module called “Finalize/Publish” within this tab users can set the visibility of the DMP and “Register” their plan by generating an ID. The ID will then display within the tool and link to a landing page for the identifier. 
 
-### Why are IDs for DMPs important? 
-Receiving an ID for a DMP allows information within a DMP to be fed across stakeholders, linking metadata, repositories and institutions, and allowing for notifications and verification, reporting in real-time. A key goal of this new system is to reduce the burden on researchers by generating automated updates to a plan and facilitating seamless integration with systems and groups that support research.
 
-As the NSF detailed in their [May 2019 Dear Colleague Letter on Effective Practices for Data](https://www.nsf.gov/pubs/2019/nsf19069/nsf19069.jsp), it is recommended that researchers utilize PIDs for their data outputs and generate DMPs that allow for automated information exchange (machine-actionable DMPs, “maDMPs”). Expanding on the NSF Dear College Letter, the recent report by ARL, AAU, APLU and CDL, [Implementing Effective Data Practices: Stakeholder Recommendations for Collaborative Research Support](https://www.arl.org/wp-content/uploads/2020/09/2020.09.25-implementing-effective-data-practices.pdf), provided key recommendations for effective data practices to support a more open research ecosystem and focused on using PIDs and maDMPs. 
 
 ### What is the DMPHub?
 [The DMPHub](https://dmphub.cdlib.org/) was built to generate persistent identifiers (PIDs) for DMPs created via the DMPTool and to record updates to the DMP that occur over time. For example, as a project progresses the record would include related datasets and/or journal articles connected to a DMP. 
