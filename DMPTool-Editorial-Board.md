@@ -3,19 +3,22 @@ The DMPTool Editorial Board works to ensure the tool provides current informatio
 ***
 
 ### Meeting Materials
-[April 2020 Meeting Slide Deck](https://github.com/CDLUC3/dmptool/blob/master/docs/webinars/DMPTool%20Editorial%20Board%20Intro%2C%20April%202020.pdf)
+[October 2020 Meeting Slide Deck](https://docs.google.com/presentation/d/1AaEqliWh64X3alBxO8gSQyoBldHvJMJbcxTVMJm1NPI/edit?usp=sharing)
 
-[May 2020 Meeting Notes](https://docs.google.com/document/d/1BW6t47z6CL8cNR6_t8bKEWejccqvuHcC5Z1xJ1ZVIpQ/edit)
+[August 2020 Meeting Notes](https://docs.google.com/document/d/1HDPPkbKwfRHTUiJjso4lI4krS1USLGG8Gcx-4qL2muo/edit)
 
-[May 2020 Meeting Slide Deck](https://docs.google.com/presentation/d/1Mi7uctTxSkpy54GCwdLEvhDjk04AUU42tx5fXJi0ZIU/edit?usp=drive_web&ouid=107192370597688974635)
+[August 2020 Meeting Slide Deck](https://docs.google.com/presentation/d/1frl6GzMH3JhQxHbmq72DU2Z-yGKnMSBg9tsAWEIygSA/edit)
 
 [June 2020 Meeting Slide Deck](https://docs.google.com/presentation/d/1NLSwJZCrOdUTixtobPWf8PoMy3zSFbxES4JtiBFYfoA/)
 
 [June 2020 Meeting Notes](https://docs.google.com/document/d/17RAZm2Ss6gf2Rgy9cpcUxmriAJSs8XCPWhHvw5Gymcc/edit)
 
-[August 2020 Meeting Notes](https://docs.google.com/document/d/1HDPPkbKwfRHTUiJjso4lI4krS1USLGG8Gcx-4qL2muo/edit)
+[May 2020 Meeting Notes](https://docs.google.com/document/d/1BW6t47z6CL8cNR6_t8bKEWejccqvuHcC5Z1xJ1ZVIpQ/edit)
 
-[August 2020 Meeting Slide Deck](https://docs.google.com/presentation/d/1frl6GzMH3JhQxHbmq72DU2Z-yGKnMSBg9tsAWEIygSA/edit)
+[May 2020 Meeting Slide Deck](https://docs.google.com/presentation/d/1Mi7uctTxSkpy54GCwdLEvhDjk04AUU42tx5fXJi0ZIU/edit?usp=drive_web&ouid=107192370597688974635)
+
+[April 2020 Meeting Slide Deck](https://github.com/CDLUC3/dmptool/blob/master/docs/webinars/DMPTool%20Editorial%20Board%20Intro%2C%20April%202020.pdf)
+
 
 ### Working Documents
 [2020 Funder Templates Master Spreadsheet](https://docs.google.com/spreadsheets/d/15jdSVd7TFIoqGvoYi2_b0Yuf4GSHAwt-fUYDVrjVnkM/edit?usp=sharing)
