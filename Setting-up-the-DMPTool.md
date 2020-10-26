@@ -1,4 +1,7 @@
 ### Index
+
+[Watch a video tutorial about setting up your new DMPTool account](https://youtu.be/GdD3gTqdYSM)
+
 [Enabling Shibboleth](#enabling-shibboleth-institutional-single-sign-on)
 
 [Granting administrator privileges](#granting-administrator-privileges)
@@ -48,6 +51,4 @@ The "Organization details" page contains a second tab: "Request feedback." This 
 The administrator contact email will also receive an email notification that a plan has been submitted for feedback. Submitted plans will appear in a Notifications panel on the "Plans" page. From here administrators can click to open the plan in read-only mode and provide comments in the right-hand panel beside each question. When finished commenting, return to the Plans page and click the link to "Complete" your feedback. This will trigger another email notification to the plan owner that you are finished providing feedback on their plan.
 ![Screenshot of Administrator's Plans page with a feedback request](https://github.com/CDLUC3/dmp/raw/master/docs/screenshots/plans-page.png?raw=true)
 
-
-<iframe width="560" height="315" src="https://www.youtube.com/embed/GdD3gTqdYSM" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
