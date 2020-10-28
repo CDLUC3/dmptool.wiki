@@ -3,6 +3,8 @@ The DMPTool Editorial Board works to ensure the tool provides current informatio
 ***
 
 ### Meeting Materials
+[October 2020 Meeting Notes](https://docs.google.com/document/d/1K_iCmXmWt4dumGyPpbW6RbgXalkyI_2uUn5QyfqbCsY/edit?usp=sharing) 
+
 [October 2020 Meeting Slide Deck](https://docs.google.com/presentation/d/1AaEqliWh64X3alBxO8gSQyoBldHvJMJbcxTVMJm1NPI/edit?usp=sharing)
 
 [August 2020 Meeting Notes](https://docs.google.com/document/d/1HDPPkbKwfRHTUiJjso4lI4krS1USLGG8Gcx-4qL2muo/edit)
