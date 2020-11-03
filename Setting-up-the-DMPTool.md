@@ -14,9 +14,7 @@
 
 ### Enabling Shibboleth (institutional single sign-on)
 
-Configuring your Shibboleth identity provider is a two-step operation. First, you'll need to get an agreement with the data owners on your campus to release two attributes (ePPN and mail) to the DMPTool. Second, work with your IT staff to configure the Shibboleth identity provider for the DMPTool.
-
-Another alternative is to register the identity provider with InCommon in the Research and Scholarship category. Once you're registered, you will automatically have access to the DMPTool as a service provider. More information on the Incommon Research and Scholarship category is available here: https://spaces.at.internet2.edu/display/federation/Get+started+with+InCommon+Federation
+Configuring your Shibboleth identity provider is a two-step operation. First, you'll need to get an agreement with the data owners on your campus to release two attributes (ePPN and mail) to the DMPTool. Second, work with your IT staff to configure the Shibboleth identity provider for the DMPTool and register your organization with the InCommon federation in the Research and Scholarship category. Once you're registered, you will automatically have access to the DMPTool as a service provider. More information on the Incommon Research and Scholarship category is available here: https://spaces.at.internet2.edu/display/federation/Get+started+with+InCommon+Federation
 
 Once you have your identity provider configured correctly, we'll add the information to the database and your users will be routed through your Shibboleth sign-on. [Contact us](https://dmptool-stg.cdlib.org/contact-us) for more details and assistance with enabling Shibboleth for your institution.
 
