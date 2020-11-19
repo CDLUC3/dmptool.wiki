@@ -1,5 +1,7 @@
 ### Index
 
+[Watch a video tutorial about creating a new template with the DMPTool](https://youtu.be/l33LXflouzA)
+
 [Create a template](#create-a-template)
 
 [Add phases](#add-phases)
