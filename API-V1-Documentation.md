@@ -20,7 +20,7 @@ This is documentation is for the latest version of the DMPTool API (version 1). 
 13. [Testing](#testing)
 
 ## Notes
-- The `dmp_id` is currently returned as a URL. This will change to a DOI for installations that desire this functionality and have implemented a doi minting plugin (e.g. Datacite, Crossref, etc.). We plan to implement this in Fall 2020.
+- The `dmp_id` is currently returned as either a URL or DOI.
 - DMPTool does not currently support a separate and distinct Project. The Project title and DMP title are the same for now.
 - DMPTool does not currently support multiple datasets. This means that all exported DMPs will contain a 'Generic Dataset' until we support multiple datasets. We plan to implement these by the end of 2020.
 - DMPTool does not yet support the `ethical_issues` entries. We plan to implement before the end of 2020.
