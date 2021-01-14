@@ -2,6 +2,8 @@
 
 ### [Help for administrators](help-for-administrators)
 
+### [Translations](translations)
+
 ### [Developer guide](developer-guide)
 
 ### [API documentation](api-v1-documentation)
