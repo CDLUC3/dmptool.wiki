@@ -4,11 +4,11 @@ The DMPTool uses [Translation.io](https://translation.io) to manage translations
 
 The DMPTool team will then retrieve the latest translations from Translation.io each time we issue a new release/version of the DMPTool (typically once every 2-3 weeks).
 
-## Get Involved
+# Get Involved
 
 In order to start contributing to the translation of the DMPTool, our team will need to get you setup as a translator for this project. Create an account on Translation.io and then [contact us](https://dmptool.org/contact-us) to request access and specify the email address you used to create your Translation.io account as well as which languages you'd like to translate.
 
-## Communication
+# Communication
 
 Translation.io will notify us when you've provided new translations. We will retrieve the latest translations from the site prior to publishing a new release/version of DMPTool (typically every 2-3 weeks).
 
@@ -16,11 +16,11 @@ If you have made a large number of translation changes (e.g. you provided transl
 
 Translation.io will notify you (depending on your email preferences defined in Translation.io) when we have uploaded new text that has not yet been translated.
 
-## New languages
+# New languages
 
 If you would like to add support for a new language you should follow the 'Get involved' instructions above. We will then enable the language in Translation.io and the DMPTool and provide you with access to begin translating.
 
-## Difference between DMPRoadmap and DMPTool
+# Difference between DMPRoadmap and DMPTool
 
 The DMPTool is based on the DMPRoadmap open-source codebase. Each of these codebases maintains its own set of translations. When we provide you with access to be a translator in Translation.io, you will be given access to update both of these projects. 
 
@@ -31,7 +31,7 @@ The DMPTool project contains text that is specific to the DMPTool (e.g. about us
 Translation.io allows you to easily switch between projects on the Projects page. Clicking on the specific Project will bring you to the translations for that project:
 ![Screenshot of Translation.io project selection](https://github.com/CDLUC3/dmptool/blob/main/docs/screenshots/translations_repository_selection.png)
 
-# Translations
+# Translating
 
 The main translation page of Translation.io is broken up into a 2 column layout. The left hand side of the screen allows you to filter and search through the list of translatable text. The right hand side of the screen allows you to translate the text you have selected on the left hand side of the screen.
 
