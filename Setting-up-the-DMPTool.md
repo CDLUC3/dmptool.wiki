@@ -43,6 +43,7 @@ If your institution is a member of the InCommon Federation but NOT within the Re
 DMPTool Service Provider Metadata
 
 [DMPTool stage/test service provider](https://github.com/CDLUC3/dmptool/blob/main/docs/sso/dmp-stage_metadata.xml)
+
 [DMPTool production service provider](https://github.com/CDLUC3/dmptool/blob/main/docs/sso/dmp_metadata.xml)
 
 Once that's complete you can send us your identity provider's `entityID` so that we can enable SSO for your users.
