@@ -4,6 +4,8 @@
 
 ### [Translations](translations)
 
+### [Single Sign On (SSO)](https://github.com/CDLUC3/dmptool/tree/main/docs/sso)
+
 ### [Developer guide](developer-guide)
 
 ### [API documentation](api-v1-documentation)
