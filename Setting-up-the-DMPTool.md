@@ -15,7 +15,7 @@
 ### Enabling Shibboleth (institutional single sign-on)
 
 ## SSO
-Participating institutions can enable SSO authentication for their users. The setup involves coordination between your institution's Identity and Access Management team and the DMPTool's administrators. Please refer to the sections below for details on your specific configuration.
+[Participating institutions](https://dmptool.org/about_us) can enable SSO authentication for their users. The setup involves coordination between your institution's Identity and Access Management team and the DMPTool's administrators. Please refer to the sections below for details on your specific configuration.
 
 The DMPTool requires that the following SAML attributes are released:
 
@@ -29,10 +29,10 @@ If you have users already using the DMPTool will retain their accounts once SSO 
 * If the `mail` your system provides matches the email address your user used to create their account, their existing account will be auto-linked to their `eppn` and they will login automatically.
 * If the email address does not match, they will be brought to an interim 'Finish creating your account' screen that will allow them to login via their email address and old password. Once they login via their password, their account will be linked. All future logins for the user can then be done via SSO.
 
-## My institution is a member of the InCommon Federation or eduGAIN
+## My institution is a member of the [InCommon Federation](https://www.incommon.org/) or [eduGAIN](https://technical.edugain.org/metadata)
 Send us your identity provider's `entityID` so that we can enable SSO for your users.
 
-## My institution is a member of the Research & Scholarship (R&S) category
+## My institution is a member of the [Research & Scholarship (R&S) category](https://refeds.org/research-and-scholarship)
 The Research and Scholarship Entity Category (R&S) is a simple way for Identity Providers to release minimal required attributes to Service Providers serving the Research and Scholarship Community. Being a member automatically guarantees that your identity provider releases the correct attributes to the DMPTool.
 
 ## My institution is a NOT a member of R&S
@@ -59,7 +59,7 @@ We allow SSO integration with organizations who are not members of InCommon or e
 ## Testing
 Once your institution's identity provider has been configured and SSO has been enabled for your institution within the DMPTool, you can visit our [SSO Test Page](https://dmptool-stg.cdlib.org/cgi-bin/PrintShibInfo.pl) to test the SSO handshake. Select your institution from the dropdown list and click the "Continue" button. This should bring you to your institution's login page if things were properly configured within the DMPTool. Once you login, you will be redirected back to a validation page that will display the attributes mentioned above. If all has been properly configured within your identity provider, a Success message will be displayed.
 
-If your institution does not appear in the dropdown list, then you may not be a member of InCommon or eduGAIN. Contact us for more information.
+If your institution does not appear in the dropdown list, then you may not be a member of InCommon or eduGAIN. [Contact us](uc3@ucop.edu) for more information.
 ***
 
 ### Granting administrator privileges
