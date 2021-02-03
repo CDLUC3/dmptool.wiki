@@ -6,7 +6,7 @@
 
 ### [Single Sign On (SSO)](https://github.com/CDLUC3/dmptool/tree/main/docs/sso)
 
-### [Developer guide](developer-guide)
+### [Developer guide](https://github.com/DMPRoadmap/roadmap/wiki/Developer-guide)
 
 ### [API documentation](api-v1-documentation)
 
