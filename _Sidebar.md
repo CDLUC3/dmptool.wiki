@@ -15,8 +15,5 @@
 
 [Translations](translations)
 
-[Developer guide](developer-guide)
-  * [Shibboleth configuration](shibboleth-configuration)
-
 [Steering committee](steering-committee)
   * [Meeting agendas](meeting-agendas)
