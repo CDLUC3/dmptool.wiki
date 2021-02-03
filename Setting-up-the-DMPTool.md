@@ -59,7 +59,6 @@ We allow SSO integration with organizations who are not members of InCommon or e
 ## Testing
 Once your institution's identity provider has been configured and SSO has been enabled for your institution within the DMPTool, you can visit our [SSO Test Page](https://dmptool-stg.cdlib.org/cgi-bin/PrintShibInfo.pl) to test the SSO handshake. Select your institution from the dropdown list and click the "Continue" button. This should bring you to your institution's login page if things were properly configured within the DMPTool. Once you login, you will be redirected back to a validation page that will display the attributes mentioned above. If all has been properly configured within your identity provider, a Success message will be displayed.
 
-If your institution does not appear in the dropdown list, then you may not be a member of InCommon or eduGAIN. [Contact us](uc3@ucop.edu) for more information.
 ***
 
 ### Granting administrator privileges
