@@ -20,10 +20,12 @@ This is documentation is for the latest version of the DMPTool API (version 1). 
 13. [Testing](#testing)
 
 ## Notes
-- The `dmp_id` is currently returned as either a URL or DOI.
+- The `dmp_id` is currently returned as either a URL or DMP ID depending on whether or not the corresponding template supports the registration of DMP IDs.
 - DMPTool does not currently support a separate and distinct Project. The Project title and DMP title are the same for now.
-- DMPTool does not currently support multiple datasets. This means that all exported DMPs will contain a 'Generic Dataset' until we support multiple datasets. We plan to implement these by the end of 2020.
-- DMPTool does not yet support the `ethical_issues` entries. We plan to implement before the end of 2020.
+- Not all templates within the DMPTool currently support multiple datasets. This means that some exported DMPs will contain a 'Generic Dataset'.
+- DMPTool does not yet support the `ethical_issues` entries.
+- The new `extensions` section in the `dmp` element contains the locations of any JSON schemas. It current contains a placeholder for the forthcoming schema specific to DMPRoadmap based systems.
+- The `dmproadmap-[variable]-[name]` entries are defined within the forthcoming `dmproadmap` schema
 
 ## Requesting API Access
 If you are an Organizational Administrator then you may use your existing API credentials found on the Edit Profile page when logged into the system.
@@ -186,16 +188,23 @@ This endpoint expects you to pass in a RDA Common Standard representation of a D
   "total_items": 1,
   "items": [{
     "dmp": {
+      "extensions":[
+        { "uri":"https://github.com/DMPRoadmap/api-json-schema", "name":"dmproadmap" }
+      ],
       "title": "Examination of some interesting topics in biochemistry",
+      "description": "This is the full abstract for the DMP/Project.",
+      "ethical_issues_exist": "unknown",
       "contact": {
         "name": "Jane Doe",
         "mbox": "jane.doe@example.edu",
         "affiliation": {
-          "name": "Example University"
+          "name": "Example University",
+          "affiliation_id": {
+            "type": "ror", "identifier": "https://ror.org/1234567890"
+          }
         },
         "contact_id": {
-          "type": "orcid",
-          "identifier": "0000-0000-0000-0000"
+          "type": "orcid", "identifier": "0000-0000-0000-0000"
         }
       },
       "contributor": [
@@ -203,31 +212,24 @@ This endpoint expects you to pass in a RDA Common Standard representation of a D
           "name": "John Smith",
           "mbox": "john.smith@un.edu",
           "role": [
-            "https://dictionary.casrai.org/Contributor_Roles/Data_curation",
-            "https://dictionary.casrai.org/Contributor_Roles/Investigation"
+            "http://credit.niso.org/contributor-roles/data_curation",
+            "http://credit.niso.org/contributor-roles/investigation"
           ],
           "affiliation": {
             "name": "University of Nowhere",
             "affiliation_id": {
-              "type": "ror",
-              "identifier": "https://ror.org/123abc45y"
+              "type": "ror", "identifier": "https://ror.org/123abc45y"
             }
           },
           "contributor_id": {
-            "type": "orcid",
-            "identifier": "https://orcid.org/0000-0000-0000-0000"
+            "type": "orcid", "identifier": "https://orcid.org/0000-0000-0000-0000"
           }
         }
       ],
-      "extension": [
-        {
-          "dmptool": {
-            "template": {
-              "id": 3
-            }
-          }
-        }
-      ]
+      "dmproadmap_template": {
+        "id": 1181,
+        "title": "Generic Template"
+      }
     }
   }]
 }
@@ -309,15 +311,16 @@ If the request was successful an HTTP 200 is returned along with the following J
   "items": [
     {
       "dmp": {
-        "schema": "https://github.com/RDA-DMP-Common/RDA-DMP-Common-Standard/tree/master/examples/JSON/JSON-schema/1.0",
+        "extensions":[
+          { "uri":"https://github.com/DMPRoadmap/api-json-schema", "name":"dmproadmap" }
+        ],
         "title": "USGS CDR/ECV DMP",
         "language": "eng",
         "created": "2013-01-07T19:06:11Z",
         "modified": "2020-04-27T22:38:23Z",
         "ethical_issues_exist": "unknown",
         "dmp_id": {
-          "type": "url",
-          "identifier": "http://localhost:3000/api/v1/plans/5119"
+          "type": "url", "identifier": "http://localhost:3000/api/v1/plans/5119"
         },
         "contact": {
           "name": "Jane Doe",
@@ -326,8 +329,7 @@ If the request was successful an HTTP 200 is returned along with the following J
             "name": "Example University",
             "abbreviation": "EU",
             "affiliation_id": {
-              "type": "ror",
-              "identifier": "https://ror.org/124abc0000a"
+              "type": "ror", "identifier": "https://ror.org/124abc0000a"
             }
           }
         }
@@ -350,25 +352,21 @@ curl -v -H "Accept: application/json" -H "Authorization: Bearer [access_token]" 
 If the request was successful an HTTP 200 is returned along with the following JSON content:
 ```JSON
 {
-  "application": "dmptool",
-  "source": "GET /api/v1/plans/123",
-  "time": "2020-02-07 14:04:01 UTC",
-  "caller": "User/ApiClient name",
-  "code": 200,
-  "message": "OK",
   "total_items": 1,
   "items": [{
     "dmp": {
-      "schema": "https://github.com/RDA-DMP-Common/RDA-DMP-Common-Standard/tree/master/examples/JSON/JSSON-schema/1.0",
+      "extensions":[
+        { "uri":"https://github.com/DMPRoadmap/api-json-schema", "name":"dmproadmap" }
+      ],
       "title": "Examination of some interesting topics in biochemistry",
+      "description": "This is the full abstract for the DMP/Project.",
       "language": "eng",
-      "created": "2019-08-19T15:45:07Z",
-      "modified": "2020-04-24T22:28:22Z",
+      "created": "2021-02-01T21:57:17Z",
+      "modified": "2021-02-05T18:13:05Z,
       "ethical_issues_exist": "unknown",
       "dmp_id": {
-        "type": "url",
-        "identifier": "http://localhost:3000/api/v1/plans/123"
-      },
+        "type": "doi", "identifier": "https://doi.org/10.5072/FK27M0CP3T"
+      }
       "contact": {
         "name": "Jane Doe",
         "mbox": "jane.doe@example.edu",
@@ -376,8 +374,7 @@ If the request was successful an HTTP 200 is returned along with the following J
           "name": "Example University",
           "abbreviation": "EU",
           "affiliation_id": {
-            "type": "ror",
-            "identifier": "https://ror.org/124abc0000a"
+            "type": "ror", "identifier": "https://ror.org/1234567890"
           }
         },
         "contact_id": {
@@ -390,12 +387,12 @@ If the request was successful an HTTP 200 is returned along with the following J
           "name": "John Smith",
           "mbox": "john.smith@un.edu",
           "role": [
-            "https://dictionary.casrai.org/Contributor_Roles/Data_curation",
-            "https://dictionary.casrai.org/Contributor_Roles/Investigation"
+            "http://credit.niso.org/contributor-roles/data_curation",
+            "http://credit.niso.org/contributor-roles/investigation"
           ],
           "affiliation": {
             "name": "University of Nowhere",
-            "abbreviation": "UofN",
+            "abbreviation": "UN",
             "affiliation_id": {
               "type": "ror",
               "identifier": "https://ror.org/123abc45y"
@@ -408,39 +405,79 @@ If the request was successful an HTTP 200 is returned along with the following J
         }
       ],
       "project": [
-        {
-          "title": "Examination of some interesting topics in biochemistry"
-        }
+        "title": "Examination of some interesting topics in biochemistry",
+        "description": "This is the full abstract for the DMP/Project.",
+        "start": "2021-09-03T00:00:00Z",
+        "end": "2024-09-13T00:00:00Z",
+        "funding": [
+          "name": "Funding Agency",
+          "funder_id": {
+            type": "fundref", "identifier": "https://api.crossref.org/funders/000000000"
+          },
+          "grant_id": {
+            "type": "other", "identifier": "AWARDNBR-12345"
+          },
+          "funding_status": "granted",
+          "dmproadmap_funding_opportunity_id": {
+            "type": "other", "identifier": "OPPNBR-999"
+          },
+          "dmproadmap_funded_affiliations": [
+            "name": "University of Nowhere",
+            "abbreviation": "UN",
+            "affiliation_id": {
+              "type": "ror",
+              "identifier": "https://ror.org/123abc45y"
+            }
+          ]
+        ]
       ],
       "dataset": [
         {
-          "title": "DMP Dataset",
-          "personal_data": "unknown",
+          "title": "Test research output",
+          "description": "This is our sample",
+          "personal_data": "yes",
           "sensitive_data": "unknown",
-          "dataset_id": {
-            "type": "url",
-            "identifier": "http://localhost:3000/api/v1/plans/123"
-          },
-          "distribution": [
+          "issued": "2023-10-06T00:00:00Z",
+          "preservation_statement": "Question: Which data are of long-term value and should be retained?\r\nAnswer: Testing",
+          "security_and_privacy": [
             {
-              "title": "PDF - Testing our maDMP JSON export",
-              "data_access": "open",
-              "download_url": "http://localhost:3000/plans/123/export.pdf",
-              "format": ["application/pdf"]
+              "title": "Ethics \u0026 privacy",
+              "description": [
+                "Question: Will your project involve sensitive data?\r\nAnswer: Quite possibly!"
+              ]
             }
-          ]
+          ],
+          "data_quality_assurance": "Question: What data outputs will your research generate?\r\nAnswer: Testing",
+          "dataset_id": {
+            "type":"other","identifier":"7"
+          },"
+          distribution":[
+            {
+              "title": "Anticipated distribution for Test research output", 
+              "byte_size": 608811614208,
+              "data_access": "open",
+              "format": "text/ecmascript",
+              "host": {
+                "title": "Dryad",
+                "description": "Dryad is an international repository of data underlying peer-reviewed scientific ...",
+                "url": "https://datadryad.org/stash",
+                "dmproadmap_host_id": {
+                  "type": "url", "identifier":"https://www.re3data.org/api/v1/repository/r3d100000044"
+                }
+              }
+            }
+          ],
+          "metadata": [],
+          "technical_resource": []
         }
       ],
-      "extension": [
-        {
-          "dmptool": {
-            "template": {
-              "id": 437,
-              "title": "EF - Biochemistry"
-            }
-          }
-        }
-      ]
+      "dmproadmap_template": {
+        "id": 1181,
+        "title": "Generic Template"
+      },
+      "dmproadmap_latest_version": {
+        "uri":"http://dmptool-stg.cdlib.org/plans/58890/export.pdf?export%5Bform%5D=true"
+      }
     }
   }]
 }
