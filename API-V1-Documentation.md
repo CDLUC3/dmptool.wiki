@@ -475,8 +475,8 @@ If the request was successful an HTTP 200 is returned along with the following J
         "id": 1181,
         "title": "Generic Template"
       },
-      "dmproadmap_latest_version": {
-        "uri":"http://dmptool-stg.cdlib.org/plans/58890/export.pdf?export%5Bform%5D=true"
+      "dmproadmap_links": {
+        "download":"http://dmptool-stg.cdlib.org/plans/58890/export.pdf?export%5Bform%5D=true"
       }
     }
   }]
