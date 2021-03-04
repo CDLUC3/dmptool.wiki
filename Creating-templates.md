@@ -26,8 +26,9 @@ Template details: Enter a title for the template and optional description. We re
 ***
 
 ### Add phases
-After saving your template details, click the second tab to "Add new phase." Most templates only have a single phase; if this is the case, we recommend using the title "Data Management Plan." Multi-phase templates are useful if a data management plan is required at different stages of a project (e.g., before a project begins; after data have been collected and deposited in a repository).
-![Screenshot of the phase details page](https://github.com/CDLUC3/dmp/raw/master/docs/screenshots/create-template-add-phase-2.png?raw=true)
+After saving your template details, click the second tab to "Add new phase." **The vast majority of templates only have a single phase**; if this is the case, we recommend using the title "Data Management Plan." Multi-phase templates are useful if a data management plan is required at different stages of a project (e.g., before a project begins; after data have been collected and deposited in a repository). Please note that if you add additional phases to your template they will not all download into one PDF file.
+
+![Screenshot of the phase details page](https://github.com/CDLUC3/dmp/raw/master/docs/screenshots/create-template-add-phase-2.png?raw=true) 
 
 ***
 
