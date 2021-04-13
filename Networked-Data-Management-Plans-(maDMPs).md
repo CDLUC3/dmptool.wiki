@@ -1,5 +1,3 @@
-# DRAFT PAGE
-
 We are often asked if DMPs within the DMPTool are machine-actionable, and we can now confidently say yes! Over the past year we have added 
 several new features to achieve this milestone. This work is funded by an [EAGER grant from the NSF](https://www.nsf.gov/awardsearch/showAward?AWD_ID=1745675&HistoricalAwards=false).
 
