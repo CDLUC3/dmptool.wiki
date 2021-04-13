@@ -12,7 +12,7 @@ If you are unfamiliar with how to edit templates, see the Creating templates sec
 
 You need to save your question and set the options before you can apply conditions on these.
 
-![Save Options](https://github.com/CDLUC3/dmptool/blob/master/docs/screenshots/Save-options.png)
+![Save Options](https://github.com/CDLUC3/dmptool/blob/main/docs/screenshots/Save-options.png)
 # Adding conditions and email notifications
 
 Once you have your questions saved, you will see the option to "Add conditions." Clicking this button allows you to do two things:
@@ -23,7 +23,7 @@ Once you have your questions saved, you will see the option to "Add conditions."
 
 In the image below you will see how conditions can be set.
 
-![Multiple Options](https://github.com/CDLUC3/dmptool/blob/master/docs/screenshots/Multiple-options.png)
+![Multiple Options](https://github.com/CDLUC3/dmptool/blob/main/docs/screenshots/Multiple-options.png)
 
 The first dropdown gives you the choice of a single option in the case of radio buttons, or multiple options if several answers can be selected.
 
@@ -35,7 +35,7 @@ If you want to set an email notification, for example to be alerted to large dat
 
 When users answer questions with conditions, they will be notified of the action that occurs as below. This will flag that questions have been removed or email notifications sent.
 
-![Remove Questions](https://github.com/CDLUC3/dmptool/blob/master/docs/screenshots/Remove-questions.png)
+![Remove Questions](https://github.com/CDLUC3/dmptool/blob/main/docs/screenshots/Remove-questions.png)
 
 Any removed questions are also removed from the progress bar counter and the DMP download.
 
@@ -43,4 +43,4 @@ If you don't see the conditions, please check you have published your template.
 
 # Planned extensions
 
-There are a few extensions we plan to make. The primary one of these is setting a delay job for email notifications. This will be added once we migrate to Rails v5 (Spring 2020). We have also been asked to consider adding questions rather than just removing. We are currently consulting with the community to test the extent to which this feature is desired.
+There are a few extensions we plan to make. The primary one of these is setting a delay job for email notifications. We have also been asked to consider adding questions rather than just removing. We are currently consulting with the community to test the extent to which this feature is desired.
