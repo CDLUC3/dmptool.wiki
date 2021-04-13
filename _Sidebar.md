@@ -16,6 +16,3 @@
 [Translations](translations)
 
 [Single Sign On (SSO)](https://github.com/CDLUC3/dmptool/tree/main/docs/sso)
-
-[Steering committee](steering-committee)
-  * [Meeting agendas](meeting-agendas)
