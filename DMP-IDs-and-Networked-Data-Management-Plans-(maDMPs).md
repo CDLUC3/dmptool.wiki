@@ -1,7 +1,7 @@
 We are often asked if DMPs within the DMPTool are machine-actionable, and we can now confidently say yes! Over the past year we have added 
 several new features to achieve this milestone. This work is funded by an [EAGER grant from the NSF](https://www.nsf.gov/awardsearch/showAward?AWD_ID=1745675&HistoricalAwards=false).
 
-Below is a description of the new features within the DMPTool to support the creation of networked DMPs.
+Below is a description of DMPTool features to support the creation of Networked DMPs.
 
 ### What is a networked or machine-actionable DMP?
 Networked DMPs are a vehicle for reporting on the intentions and outcomes of a research project that enable information exchange across relevant parties and systems. They contain an inventory of key information about a project and its outputs (not just data), with a change history that stakeholders can query for updated information about the project over its lifetime. 
@@ -13,14 +13,15 @@ As the NSF detailed in their [May 2019 Dear Colleague Letter on Effective Practi
 
 ### What identifiers are recorded within DMPs created using the DMPTool?
 The DMPTool currently supports the following identifiers within a DMP:
+* IDs for DMPs
 * RORs for research organizations
 * Funder Registry IDs for funders
 * ORCiDs for DMP creators and collaborators 
-* IDs for DMPs
+* Registry of Research Data Repositories 
 * RRID (in development)
 
 ### How to get a unique ID for your DMP?
-Anyone can receive a unique ID for their DMP via the DMPTool. For a user to generate an ID they are required to complete at least 50% of the questions within the DMP template and enter their ORCID. There is a tab in the Create Plan module called “Finalize/Publish” within this tab users can set the visibility of the DMP and “Register” their plan by generating an ID. The ID will then display within the tool and link to a landing page for the identifier. 
+Anyone can receive a unique ID for their DMP via the DMPTool. For a user to generate an ID they are required to complete at least 50% of the questions within the DMP template, enter their ORCID and include the funder. There is a tab in the Create Plan module called “Finalize/Publish” within this tab users can set the visibility of the DMP and “Register” their plan by generating an ID. The ID will then display within the tool and link to a landing page for the identifier. 
 
 ### Where do DMP IDs resolve to?
 [The DMPHub](https://dmphub.cdlib.org/) was built to generate persistent identifiers (PIDs) for DMPs created via the DMPTool and to record updates to the DMP that occur over time. For example, as a project progresses the record would include related datasets and/or journal articles connected to a DMP. 
