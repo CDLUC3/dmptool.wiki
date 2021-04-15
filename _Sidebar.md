@@ -10,8 +10,9 @@
   * [Using Google Analytics for Access Statistics](Using-Google-Analytics-for-Access-Statistics)
   6. [Themes](themes)
   * [Funder template themes](funder-template-themes)
-  7. [Glossary](glossary-of-terms)
-  8. [Webinars](webinars)
+  7. [DMP IDs and Networked Data Management Plans](DMP-IDs-and-Networked-Data-Management-Plans-(maDMPs))
+  8. [Glossary](glossary-of-terms)
+  9. [Webinars](webinars)
 
 [Translations](translations)
 
