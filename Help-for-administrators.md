@@ -10,4 +10,5 @@ This section explains how to create, edit and publish your own templates.
 This section explains how to use the usage dashboard and view institutional plans.
 ### [6. Themes](themes)
 This section outlines the themes used in the DMPTool and how the questions in each funder template are tagged with this to help you create and overlay themed guidance.
+### [7. DMP IDs and Networked Data Management Plans (maDMPs)](DMP-IDs-and-Networked-Data-Management-Plans-(maDMPs))
 ### [7. Glossary of terms](glossary-of-terms)
