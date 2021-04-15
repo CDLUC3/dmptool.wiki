@@ -2,6 +2,8 @@
 
 ### [Help for administrators](help-for-administrators)
 
+### [DMP IDs and Networked Data Management Plans](DMP-IDs-and-Networked-Data-Management-Plans-(maDMPs))
+
 ### [Translations](translations)
 
 ### [Single Sign On (SSO)](https://github.com/CDLUC3/dmptool/tree/main/docs/sso)
