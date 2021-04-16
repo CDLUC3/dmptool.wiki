@@ -477,6 +477,11 @@ The individual controllers have callbacks that define which Scopes are required 
 
 Each controller has a corresponding policy that is used to determine what results are returned based on the API client and the user (aka Resource Owner).
 
+Tables:
+- oauth_applications
+- oauth_grants
+- oauth_tokens
+
 ## Further Reading
 
 - [Nice overview of how OAuth works](https://developer.okta.com/blog/2019/10/21/illustrated-guide-to-oauth-and-oidc)
