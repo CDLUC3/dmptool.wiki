@@ -498,57 +498,6 @@ In situations where the plan does not exist or the caller does not have permissi
 }
 ```
 
-## Forthcoming Endpoints
-
-- Update a plan - Allows the caller to update a plan (assuming they have permission)
-- Retrieve the full text of a plan - This endpoint is only available to Organizational Admins. It allows them to retrieve the full question + answer text for one of their Organization's plans. The ability to do this will be configurable by Organization to accommodate scenarios where doing so would violate privacy guidelines.
-- Archive a plan - Allows the Organizational Admin or ApiClient to archive a plan. 
-
-## Internal DMPTool errors
-In the event that a fatal error is thrown from any of the API endpoints an HTTP 500 Internal Server Error will be returned along with the following JSON body:
-```JSON
-{  
-  "application": "dmptool",
-  "source": "POST /api/v1/plans/",
-  "time": "2020-02-07T14:04:01-07:00",
-  "caller": "User/ApiClient name",
-  "code": 500,
-  "message": "INTERNAL SERVER ERROR", 
-  "total_items": 0, 
-  "items": [],
-  "errors": [], 
-}
-```
-
-Please contact us if you encounter unexpected 500 errors (if the DMPTool is up and running and not down for maintenance)
-
-## Pagination
-
-By default all endpoints that return multiple items are paginated.
-
-The User/ApiClient can specify the `page=[n]` and `per_page=[n]` values in the query string when they call the endpoint.
-
-The JSON response will contain useful information for the caller who can then use them to step through the pages to retrieve the full set of information:
-```JSON
-{
-  "application": "dmptool",
-  "source": "GET /api/v1/templates",
-  "time": "2020-02-07T14:04:01-07:00",
-  "caller": "User/ApiClient name",
-  "code": 200,
-  "message": "OK",
-  "page": 2,
-  "per_page": 20,
-  "total_items": 58,
-  "prev": "/api/v1/templates?page=1&per_page=20",
-  "next": "/api/v1/templates?page=3&per_page=20",
-  "items": [
-    { "dmp_template": "<< See above for an example of the templates output >>" },
-    { "dmp_template": "<< See above for an example of the templates output >>" }
-  ]
-}
-```
-
 ## Testing
 The following Ruby code is provided as an example of how one can programmatically authenticate and then access the API. Feel free to use it as a reference. 
 ```ruby
