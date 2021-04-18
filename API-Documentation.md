@@ -2,7 +2,7 @@ The DMPTool provides ongoing support two main threads of it's API due to varying
 
 
 # Table of Contents
-1. [Current Release Documentation](#api-v1-documentation)
+1. [Current Release Documentation](api-v1-documentation)
 1. [Version 0](#version-0)
 2. [Version 1+](#latest-version)
 3. [Versioning Policy](#versioning-policy)
