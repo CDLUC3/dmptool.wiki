@@ -1,7 +1,7 @@
 # API Documentation - version 0
 The API currently provides statistical information and a full text API that allows you to view your users' plans.  The API is only open to organizational administrators. In order to use the API, permissions for each endpoint must be given to your organization, and an API token must display on your 'edit profile' page.  This token is used to authenticate your requests to the API. The API will always respond with JSON.  
 
-This is documentation is for the original version of the DMPTool API (version 0). If you are interested in the latest version of the API (version 1) that is only accessible to both Organizational Administrators and API Client applications, then please see the [documentation for API version 1](api-v1-documentation)
+This is documentation is for the original version of the DMPTool API (version 0). If you are interested in the latest version of the API (version 1+) then please see the [API overview documentation](api-documentation)
 
 ## Table of Contents
 1. [Autorization](#authorization)
