@@ -54,7 +54,7 @@ Every response from the API (with the exception of PDF downloads in V2+) have a 
 - **errors** - An array of detailed error messages (e.g. [`title cannot be blank`, `unknown contributor role`]). 
 
 
-### c
+### API Errors
 
 If the access token used to make the request is no longer valid an `HTTP 401 UNAUTHORIZED` message will be returned along with the following JSON response. In this situation the ApiClient should attempt to acquire a new access token (see above).
 ```
