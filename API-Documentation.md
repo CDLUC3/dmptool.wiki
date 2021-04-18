@@ -11,7 +11,7 @@ The DMPTool provides ongoing support two main threads of it's API due to varying
 6. [Pagination (V1+)](#pagination)
 7. [Doorkeeper Configuration (V2+)](#doorkeeper-configuration)
 8. [Authorization Code Scoping (V2+)](#authorization-code-scoping)
-9. [Further Reading on OAuth (V2+)](#further-reading-on-oauth]
+9. [Further Reading on OAuth (V2+)](#further-reading-on-oauth)
 
 ## Version 0
 
