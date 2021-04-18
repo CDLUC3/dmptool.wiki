@@ -478,9 +478,9 @@ The individual controllers have callbacks that define which Scopes are required 
 Each controller has a corresponding policy that is used to determine what results are returned based on the API client and the user (aka Resource Owner).
 
 Tables:
-- oauth_applications
-- oauth_grants
-- oauth_tokens
+- oauth_applications - The old api_clients table with additional columns specific to doorkeeper oauth
+- oauth_grants - A table that stores the temporary authorization codes generated as part of the authorization_code workflow
+- oauth_tokens - A table that stores the access tokens used by the API client
 
 ## Further Reading
 
