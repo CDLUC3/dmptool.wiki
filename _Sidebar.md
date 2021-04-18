@@ -19,6 +19,6 @@
 [Single Sign On (SSO)](https://github.com/CDLUC3/dmptool/tree/main/docs/sso)
 
 [API Overview](api-documentation)
-  1. [Version 0](api-v0-documentation]
-  2. [Version 1](api-v1-documentation]
-  3. [Version 2 (beta)](api-v2-documentation]
+  - [Version 0](api-v0-documentation)
+  - [Version 1](api-v1-documentation)
+  - [Version 2 - release candidate](api-v2-documentation)
