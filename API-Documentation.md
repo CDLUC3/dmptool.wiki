@@ -9,6 +9,9 @@ The DMPTool provides ongoing support two main threads of it's API due to varying
 4. [Standard JSON Responses (V1+)](#standard-json-responses)
 5. [API Errors (V1+)](#api-errors)
 6. [Pagination (V1+)](#pagination)
+7. [Doorkeeper Configuration (V2+)](#doorkeeper-configuration)
+8. [Authorization Code Scoping (V2+)](#authorization-code-scoping)
+9. [Further Reading on OAuth (V2+)](#further-reading-on-oauth]
 
 ## Version 0
 
@@ -133,3 +136,43 @@ The JSON response will contain useful links that the caller can use to step thro
   ]
 }
 ```
+
+## V2+ Basics
+
+### Doorkeeper Configuration
+
+The bulk of the OAuth/Doorkeeper configuration is contained within the `config/initializers/doorkeeper.rb` file. This file retains all of the default Doorkeeper entries (commented out) to make it easier in the future to review and customize. This file defines all of the rules that Doorkeeper will use when handling calls to the `http://localhost:3000/oauth/` endpoints.
+
+Some terminology:
+- Application - Synonymous with API client, an external system that has been provided access to the API.
+- Resource Owner - Synonymous with user, the individual user who has given authorization for the API client to access their data
+- Scope - A tag that helps us define groups or levels of access. For example 'read_dmps' allows the caller to fetch the list of plans, single plans and download a plan PDF
+- Grant Type - The type of access token being requested `client_credentials` or `authorization_code` in our situation.
+
+The `apps/controllers/api/v2/base_api_controller.rb` has an initial `authenticate_request` callback that ensures that the Doorkeeper token was provided and is valid. 
+
+The individual controllers have callbacks that define which Scopes are required for `authorization_code` access tokens (aka on a user's behalf).
+
+Each controller has a corresponding policy that is used to determine what results are returned based on the API client and the user (aka Resource Owner).
+
+Tables:
+- oauth_applications - The old api_clients table with additional columns specific to doorkeeper oauth
+- oauth_grants - A table that stores the temporary authorization codes generated as part of the authorization_code workflow
+- oauth_tokens - A table that stores the access tokens used by the API client
+
+### Authorization Code Scoping
+
+Scopes provide us with a way to restrict what information an ApiClient is able to access on behalf of a User. An ApiClient must first be given permission to access specific scopes on the 'Api Clients' section of the UI. The API client must then specify the scopes they wish to access on behalf of the user when they request authorization. The user is presented with that list when they authorize the interaction.
+
+The available scopes are:
+- read_dmps - Allows the ApiClient to fetch the list of the user's plans, fetch a single plan, or download the PDF copy of a plan
+- edit_dmps - Allows the API client to edit a user's plan (not yet implemented)
+- create_dmps - Allows the API client to create a plan on the user's behalf. (not yet fully implemented - contributors and other data points are not added to the new plan)
+
+Note that a user can revoke the authorization for an API client in its entirety. They cannot revoke individual scopes at this time. 
+
+### Further Reading on OAuth
+
+- [Nice overview of how OAuth works](https://developer.okta.com/blog/2019/10/21/illustrated-guide-to-oauth-and-oidc)
+- [Excellent overview of the different OAuth grant types](https://alexbilbie.com/guide-to-oauth-2-grants/)
+- [Doorkeeper gem documentation](https://github.com/doorkeeper-gem/doorkeeper)
