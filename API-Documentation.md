@@ -1,5 +1,14 @@
 The DMPTool provides ongoing support two main threads of it's API due to varying needs of specific audience types. The threads are referred to as 'Version 0' which supports the early needs of organizational administrators and 'Version 1+' provides support for ongoing networked DMP (maDMP) use cases.
 
+
+# Table of Contents
+1. [Version 0](#version-0)
+2. [Version 1+](#version-1+)
+3. [Versioning Policy](#versioning-policy)
+4. [Standard JSON Responses (V1+)](#standard-json-responses)
+5. [API Errors (V1+)](#api-errors)
+6. [Pagination (V1+)](#pagination)
+
 ## Version 0
 
 Version zero was designed to provide organizational administrators with access to the full text of all of their user's plans. We continue to support this version of the API because it's functionality does not tie into the use cases supported by the other versions of the API at this time. Please note that this version has support long term and will be patched only to provide necessary security updates.
@@ -12,12 +21,6 @@ These versions of the API are designed for integrations with other systems and a
 
 - See the [Documentation for V1](api-v1-documentation) - **current major release**
 - See the [Documentation for V2](api-v2-documentation) - **release candidate (beta)**
-
-# Table of Contents
-1. [Versioning Policy](#versioning-policy)
-2. [Standard JSON Responses (V1+)](#standard-json-responses)
-3. [API Errors (V1+)](#api-errors)
-4. [Pagination (V1+)](#pagination)
 
 ## Versioning Policy
 
