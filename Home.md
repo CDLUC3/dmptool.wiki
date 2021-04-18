@@ -10,7 +10,7 @@
 
 ### [Developer guide](https://github.com/DMPRoadmap/roadmap/wiki/Developer-guide)
 
-### [API documentation](api-v1-documentation)
+### [API documentation](api-documentation)
 
 ### [DMPTool Editorial Board](DMPTool-Editorial-Board)
 
