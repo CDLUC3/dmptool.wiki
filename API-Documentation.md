@@ -6,14 +6,14 @@ The DMPTool provides ongoing support two main threads of it's API due to varying
 
 Version zero was designed to provide organizational administrators with access to the full text of all of their user's plans. We continue to support this version of the API because it's functionality does not tie into the use cases supported by the other versions of the API at this time. Please note that this version has support long term and will be patched only to provide necessary security updates.
 
-See the [Documentation for V0](api-v0-documentation)
+- See the [Documentation for V0](api-v0-documentation)
 
 ### Version 1+ 
 
 These versions of the API are designed for integrations with other systems and applications. They use the [RDA common metadata standard for DMPs](https://rda-dmp-common.github.io/RDA-DMP-Common-Standard/) to communicate metadata about a DMP. They do not provide access to the full text narrative portion of a DMP (aside from the ability to download a PDF).
 
-See the [Documentation for V1](api-v1-documentation) - **current major release**
-See the [Documentation for V2](api-v2-documentation) - **release candidate - beta**
+- See the [Documentation for V1](api-v1-documentation) - **current major release**
+- See the [Documentation for V2](api-v2-documentation) - **release candidate - beta**
 
 ## Versioning Policy
 
