@@ -1,4 +1,4 @@
-# API V2 Documentation
+# API V2 Documentation - release candidate
 
 ## Overview
 
@@ -9,16 +9,20 @@ Note that while much of the functionality to fetch Templates and Plans is the sa
 **The V2 API does not support individual User authentication.** It is meant explicitly for interactions with other systems. A regular user or Org Admin can still use V0 and V1 of the API. If an individual user truly needs access to V2 then a Super Admin can create an ApiClient entry for them through the UI. If a user does need access it may be a good idea to understand why and determine if it would be more appropriate to solve their need via an added feature or functionality to the UI.
 
 # Table of Contents
-1. [API Overview](api-documentation)
-2. [Authentication](#authentication)
+1. [Authentication](#authentication)
   - [Client Credentials](#client-credentials)
   - [Authorization Codes](#authorization-code)
   - [Responses](#responses)
-3. [Accessing the API](#accessing-the-api)
+2. [Accessing the API](#accessing-the-api)
   - [Fetching a list of available templates](#fetching-a-list-of-available-templates)
   - [Fetching a list of available plans](#fetching-a-list-of-available-plans)
   - [Fetching a single plan](#fetching-a-single-plan)
   - [Downloading the plan PDF](#downloading-the-plan-pdf)
+3. [API Responses Errors](#api-response-errors)
+4. [Authorization Code Scoping](#authorization-code-scoping)
+5. [Pagination](#pagination)
+6. [Doorkeeper Configuration](#doorkeeper-configuration)
+7. [Further Reading](#further-reading)
 
 ## Authentication
 
@@ -366,3 +370,4 @@ curl -v http://localhost:3000/api/v2/plans/123.pdf \
   -H "Accept: application/json" \
   -H "Authorization: Bearer cdmn2PW9W8w_yiaIprohLN7iDTTfVPNKNnLK1LT4how"
 ```
+
