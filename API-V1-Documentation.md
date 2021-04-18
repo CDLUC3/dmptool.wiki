@@ -14,10 +14,7 @@ This is documentation is for the latest version of the DMPTool API (version 1). 
 7. [Create a plan](#create-a-plan)
 8. [Retrieve a list of plans](#retrieve-a-list-of-plans)
 9. [Retrieve a plan](#retrieve-a-plan)
-10. [Forthcoming endpoints](#forthcoming-endpoints)
-11. [Internal DMPTool errors](#internal-dmptool-errors)
-12. [Pagination](#pagination)
-13. [Testing](#testing)
+10. [Testing](#testing)
 
 ## Notes
 - The `dmp_id` is currently returned as either a URL or DMP ID depending on whether or not the corresponding template supports the registration of DMP IDs.
