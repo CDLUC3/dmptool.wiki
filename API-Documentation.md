@@ -13,7 +13,7 @@ Version zero was designed to provide organizational administrators with access t
 These versions of the API are designed for integrations with other systems and applications. They use the [RDA common metadata standard for DMPs](https://rda-dmp-common.github.io/RDA-DMP-Common-Standard/) to communicate metadata about a DMP. They do not provide access to the full text narrative portion of a DMP (aside from the ability to download a PDF).
 
 - See the [Documentation for V1](api-v1-documentation) - **current major release**
-- See the [Documentation for V2](api-v2-documentation) - **release candidate - beta**
+- See the [Documentation for V2](api-v2-documentation) - **release candidate (beta)**
 
 ## Versioning Policy
 
