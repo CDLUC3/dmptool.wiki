@@ -3,7 +3,7 @@ The DMPTool provides ongoing support two main threads of it's API due to varying
 
 # Table of Contents
 1. [Version 0](#version-0)
-2. [Version 1+](#version-1+)
+2. [Version 1+](#latest-version)
 3. [Versioning Policy](#versioning-policy)
 4. [Standard JSON Responses (V1+)](#standard-json-responses)
 5. [API Errors (V1+)](#api-errors)
@@ -15,9 +15,9 @@ Version zero was designed to provide organizational administrators with access t
 
 - See the [Documentation for V0](api-v0-documentation)
 
-## Version 1+ 
+## Latest Version
 
-These versions of the API are designed for integrations with other systems and applications. They use the [RDA common metadata standard for DMPs](https://rda-dmp-common.github.io/RDA-DMP-Common-Standard/) to communicate metadata about a DMP. They do not provide access to the full text narrative portion of a DMP (aside from the ability to download a PDF).
+The V1+ versions of the API are designed for integrations with other systems and applications. They use the [RDA common metadata standard for DMPs](https://rda-dmp-common.github.io/RDA-DMP-Common-Standard/) to communicate metadata about a DMP. They do not provide access to the full text narrative portion of a DMP (aside from the ability to download a PDF).
 
 - See the [Documentation for V1](api-v1-documentation) - **current major release**
 - See the [Documentation for V2](api-v2-documentation) - **release candidate (beta)**
