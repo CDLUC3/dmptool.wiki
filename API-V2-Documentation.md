@@ -9,7 +9,7 @@ Note that while much of the functionality to fetch Templates and Plans is the sa
 **The V2 API does not support individual User authentication.** It is meant explicitly for interactions with other systems. A regular user or Org Admin can still use V0 and V1 of the API. If an individual user truly needs access to V2 then a Super Admin can create an ApiClient entry for them through the UI. If a user does need access it may be a good idea to understand why and determine if it would be more appropriate to solve their need via an added feature or functionality to the UI.
 
 # Table of Contents
-1. [API Overview](#api-documentation)
+1. [API Overview](api-documentation)
 2. [Authentication](#authentication)
   - [Client Credentials](#client-credentials)
   - [Authorization Codes](#authorization-code)
