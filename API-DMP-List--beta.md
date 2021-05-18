@@ -7,7 +7,6 @@ The DMPs that will be returned relies largely on the access scenario you are usi
 - _Standard_ access (using `grant_type=client_credentials`):
   1. You are a researcher - you will receive the full list of your DMPs.
   2. You are an organizational administrator - you will receive the full list of your own DMPs as well as any DMPs created by your users.
-  3. You are an administrator of a funding organization - you will receive the full list of 'published" DMPs (those assigned a DMP ID) and have designated your organization as their funder.
 
 - _Protected_ access (using `grant_type=authorization_code`):
   1. Returns the full list of "published" DMPs (those that have been assigned a DMP ID) owned by the authorized user.
