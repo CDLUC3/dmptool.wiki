@@ -30,7 +30,12 @@ curl -v http://localhost:3000/oauth/authorize?\
   &response_type=code\
   &scope=read_dmps
 ```
+
 Note that the `redirect_uri` MUST match one of the redirect URIs you have defined on the 'Developer Tools' section of your DMPTool user profile. This value should also be properly escaped (see above).
+
+Scopes are used to identify what data and functions you will be able to perform on behalf of the user. The system currently supports the following scopes:
+- read_dmps - This scope allows you to fetch the user's DMP metadata as well as full PDF copies of their DMPs
+- create_dmps - This scope allows you to create a DMP on the user's behalf
 
 ---
 
