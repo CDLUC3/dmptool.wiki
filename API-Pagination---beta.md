@@ -1,4 +1,4 @@
-Return to the [API Overview](API-Overview---beta)
+[API Overview](API-Overview---beta)
 
 By default all of the DMPTool API endpoints that return DMP metadata allow for pagination. 
 
