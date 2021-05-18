@@ -18,8 +18,8 @@ The _protected_ access type involves acquiring a user's authorization via OAuth2
   - [Fetching a list of available plans](#fetching-a-list-of-available-plans)
   - [Fetching a single plan](#fetching-a-single-plan)
   - [Downloading the plan PDF](#downloading-the-plan-pdf)
-4. [API Responses Errors](#api-response-errors)
-5. [Pagination](#pagination)
+4. [API Errors](API-errors---beta)
+5. [Pagination](API-Pagination---beta)
 6. [Further Reading](#further-reading)
 
 ## Getting an API key
