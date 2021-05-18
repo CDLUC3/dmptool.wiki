@@ -11,7 +11,7 @@ curl -v http://localhost:3000/api/v2/templates \
   -H "Authorization: Bearer MY_ACCESS_TOKEN"
 ```
 
-If the request was successful you will receive the following JSON response:
+If the request was successful you will receive an `HTTP 200 ok` and the following JSON response:
 ```json
 {
  "application": "dmptool-dev",
