@@ -1,4 +1,4 @@
-Return to the [API Overview](API-Overview---beta)
+[API Overview](API-Overview---beta)
 
 Every DMP generated within the DMPTool is based on a template. You can retrieve the names, descriptions, organizational affiliation and the identifier of all published templates through this API endpoint. 
 
