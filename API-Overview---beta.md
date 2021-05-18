@@ -20,7 +20,7 @@ The _protected_ access type involves acquiring a user's authorization via OAuth2
   - [Downloading the plan PDF](#downloading-the-plan-pdf)
 4. [API Errors](API-errors---beta)
 5. [Pagination](API-Pagination---beta)
-6. [Subscriptions](API-Subscfriptions---beta)
+6. [Subscriptions](API-Subscriptions---beta)
 6. [Further Reading](#further-reading)
 
 ## Getting an API key
