@@ -115,6 +115,6 @@ Example of a request body (including the optional information):
 }  
 ```
 
-If the request was successful, you will receive an `HTTP 201 Created` message along with the JSON in the RDA common metadata standard v1.x format. See the [Fetch DMP API endpoint](API-Fetch-DMP---beta) for an example of the response JSON.
+If the request was successful, you will receive an `HTTP 201 Created` message along with the JSON in the RDA common metadata standard v1.x format. See the [Fetch DMP API endpoint](API-Fetch-DMP--beta) for an example of the response JSON.
 
 
