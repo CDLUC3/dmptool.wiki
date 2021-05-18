@@ -33,3 +33,10 @@ Once you have filled out the form and saved your changes, the DMPTool will gener
 <img src="https://github.com/CDLUC3/dmptool/blob/main/docs/screenshots/api_credentials.png" alt="screenshot of api credentials" width="600"/>
 
 If you want to access protected user data then you must fill out the second section. We require that you specify at least one redirect URI which should point to an OAuth2 compliant endpoint within your system. The DMPTool will send an authorization code to this endpoint as part of the OAuth workflow (see the API Authentication section for full details).
+
+## Further Reading
+
+If you'd like your system to gain access to _protected_ data and are new to OAuth. You may find the following articles useful:
+
+- [Overview of how OAuth works](https://developer.okta.com/blog/2019/10/21/illustrated-guide-to-oauth-and-oidc)
+- [Excellent overview of the different OAuth grant types](https://alexbilbie.com/guide-to-oauth-2-grants/)
