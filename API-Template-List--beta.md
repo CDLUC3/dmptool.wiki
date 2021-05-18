@@ -18,7 +18,7 @@ If the request was successful you will receive the following JSON response:
  "api_version": 2,
  "source": "GET /api/v2/templates",
  "time": "2021-04-16T11:44:09-07:00",
- "caller": "my_api_client",
+ "caller": "your_email OR your_application_name",
  "code": 200,
  "message": "OK",
  "page": 1,
