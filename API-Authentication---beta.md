@@ -36,11 +36,11 @@ Note that the `redirect_uri` MUST match one of the redirect URIs you have define
 
 Assuming the request was valid, the following sequence of events occurs:
 
-1st, the user will be sent to the sign in page (if they are already signed in on a different browser tab/window then this step is skipped).
+1. the user will be sent to the sign in page (if they are already signed in on a different browser tab/window then this step is skipped).
 
-2nd, the user will be presented with a page detailing the list of data you have requested access to (based on the `scope(s)` you specified in the request (e.g. "read and download your DMPs"). The page allows the user to either approve or deny the request.
+2. the user will be presented with a page detailing the list of data you have requested access to (based on the `scope(s)` you specified in the request (e.g. "read and download your DMPs"). The page allows the user to either approve or deny the request.
 
-3rd, after the user has made their decision a call is made to the `redirect_uri` you specified in the request. If the user approved your access, then an authorization code is returned. For example `https://localhost:3001/oauth2/callback?code=MY_AUTHORIZATION_CODE`
+3. after the user has made their decision a call is made to the `redirect_uri` you specified in the request. If the user approved your access, then an authorization code is returned. For example `https://localhost:3001/oauth2/callback?code=MY_AUTHORIZATION_CODE`
 
 If your `redirect_uri` received an access token, you can then use it to fetch an access token for the user. For example:
 ```shell
