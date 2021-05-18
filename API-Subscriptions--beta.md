@@ -1,6 +1,6 @@
 [API Overview](API-Overview---beta)
 
-**Anticipated release for this feature - Early Summer 2021**
+**Anticipated release for this feature - Summer 2021**
 
 The DMPTool subscription function only applies to _protected_ access scenarios (see the [Authentication section](API-Authentication--beta) for a description of the different access methods).
 
