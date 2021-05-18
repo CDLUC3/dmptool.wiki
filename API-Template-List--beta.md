@@ -8,7 +8,7 @@ This feature requires _standard_ access (see the [API Authentication section](AP
 ```shell
 curl -v http://localhost:3000/api/v2/templates \
   -H "Accept: application/json" \
-  -H "Authorization: Bearer cdmn2PW9W8w_yiaIprohLN7iDTTfVPNKNnLK1LT4how"
+  -H "Authorization: Bearer MY_ACCESS_TOKEN"
 ```
 
 If the request was successful you will receive the following JSON response:
