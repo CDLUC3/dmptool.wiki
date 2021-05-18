@@ -1,0 +1,40 @@
+## API Overview
+
+The DMPTool API provides two types of access: _standard_ and _protected_. These two modes provide us with the flexibility to accommodate several different use cases:
+- Standard Access:
+  - A user wanting to access their own data
+  - An organizational administrator wanting to access their user's data
+  - A funding organization wanting to access DMPs that have identified that funder
+- Protected Access:
+  - An external system wanting to access data on behalf of a user
+
+All access types require you to authenticate using your API keys and then using the supplied access token to communicate with the API. See below to learn more about acquiring your API keys.
+
+The _protected_ access type involves acquiring a user's authorization via OAuth2 to acquire an access token which can then be stored and used to access that user's data.
+
+# Table of Contents
+1. [API Keys](#getting-an-api-key)
+2. [Authentication](#authentication)
+  - [Client Credentials](#client-credentials)
+  - [Authorization Codes](#authorization-code)
+  - [Responses](#responses)
+3. [Accessing the API](#accessing-the-api)
+  - [Fetching a list of available templates](#fetching-a-list-of-available-templates)
+  - [Fetching a list of available plans](#fetching-a-list-of-available-plans)
+  - [Fetching a single plan](#fetching-a-single-plan)
+  - [Downloading the plan PDF](#downloading-the-plan-pdf)
+4. [API Responses Errors](#api-response-errors)
+5. [Authorization Code Scoping](#authorization-code-scoping)
+6. [Pagination](#pagination)
+7. [Further Reading](#further-reading)
+
+## Getting an API key
+
+API Keys can be acquired via the _Developer Tools_ tab on your user profile page. To set them up, [sign in to the DMPTool](https://dmptool.org) (or create an account), then click on your user name in the upper right hand of the menu bar. On the _Developer Tools_ tab fill out the form based on type of access you require: standard (just fill out the top section), protected (fill out both sections)
+
+<img src="https://github.com/CDLUC3/dmptool/blob/main/docs/screenshots/developer_tools.png" alt="screenshot of developer tools tab" width="600"/>
+
+Once you have filled out the form and saved your changes, the DMPTool will generate a `client_id` and `client_secret` for you to use when accessing the API.
+<img src="https://github.com/CDLUC3/dmptool/blob/main/docs/screenshots/api_credentials.png" alt="screenshot of api credentials" width="600"/>
+
+If you want to access protected user data then you must fill out the second section. We require that you specify at least one redirect URI which should point to an OAuth2 compliant endpoint within your system. The DMPTool will send an authorization code to this endpoint as part of the OAuth workflow (see the API Authentication section for full details).
