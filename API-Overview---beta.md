@@ -13,15 +13,14 @@ The _protected_ access type involves acquiring a user's authorization via OAuth2
 # Table of Contents
 1. [API Keys](#getting-an-api-key)
 2. [Authentication](API-Authentication---beta)
-3. [Accessing the API](#accessing-the-api)
+3. [Fetching the list DMP templates](API-Template-List--beta)
   - [Fetching a list of available templates](#fetching-a-list-of-available-templates)
   - [Fetching a list of available plans](#fetching-a-list-of-available-plans)
   - [Fetching a single plan](#fetching-a-single-plan)
   - [Downloading the plan PDF](#downloading-the-plan-pdf)
 4. [API Responses Errors](#api-response-errors)
-5. [Authorization Code Scoping](#authorization-code-scoping)
-6. [Pagination](#pagination)
-7. [Further Reading](#further-reading)
+5. [Pagination](#pagination)
+6. [Further Reading](#further-reading)
 
 ## Getting an API key
 
