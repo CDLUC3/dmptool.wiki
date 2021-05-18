@@ -1,5 +1,7 @@
 [API Overview](API-Overview---beta)
 
+**Anticipated release for this feature - Summer 2021**
+
 This API endpoint is available through the _protected_ (aka OAuth) [authentication method](API-Authentication---beta). It allows you to create DMPs on behalf of the user.
 
 A typical scenario would be that your system allows a user to select from a [list of available DMP templates](API-Template-List--beta) and then pass the selected template id in your request.
