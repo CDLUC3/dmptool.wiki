@@ -1,6 +1,6 @@
 ## Authentication
 
-Return to the [API Overview](api-overview--beta)
+Return to the [API Overview](API-Overview---beta)
 
 The DMPTool uses Oauth2 for authentication and supports both the `client_credentials` and `authorization_code` grant types. In OAuth workflows, you pass your API credentials to the DMPTool to acquire an access token. The access token is then used to interact with the API.
 
