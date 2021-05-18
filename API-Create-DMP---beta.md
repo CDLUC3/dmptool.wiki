@@ -1,6 +1,6 @@
 [API Overview](API-Overview---beta)
 
-**Anticipated release for this feature - Summer 2021**
+**Anticipated release for this feature - Late Summer 2021**
 
 This API endpoint is available through the _protected_ (aka OAuth) [authentication method](API-Authentication---beta). It allows you to create DMPs on behalf of the user.
 
