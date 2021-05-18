@@ -4,11 +4,12 @@ The DMP list API provides you with a summary of DMPs that can then be used to fe
 
 The DMPs that will be returned relies largely on the access scenario you are using and your role within the DMPTool (see the [authentication section](API-Authentication---beta) for an explanation of the different access scenarios).
 
-- _Standard_ access:
+- _Standard_ access (using `grant_type=client_credentials`):
   1. You are a researcher - you will receive the full list of your DMPs.
   2. You are an organizational administrator - you will receive the full list of your own DMPs as well as any DMPs created by your users.
   3. You are an administrator of a funding organization - you will receive the full list of 'published" DMPs (those assigned a DMP ID) and have designated your organization as their funder.
-- _Protected_ access:
+
+- _Protected_ access (using `grant_type=authorization_code`):
   1. Returns the full list of "published" DMPs (those that have been assigned a DMP ID) owned by the authorized user.
 
 You may include an `scope` flag in the request that will accept a value of `mine`, `public` or `both` (`mine` is the default). This flag is only applicable to the _standard_ access mode. The different flag options will return: 
