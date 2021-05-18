@@ -1,5 +1,3 @@
-## API Overview
-
 The DMPTool API provides two types of access: _standard_ and _protected_. These two modes provide us with the flexibility to accommodate several different use cases:
 - Standard Access:
   - A user wanting to access their own data
