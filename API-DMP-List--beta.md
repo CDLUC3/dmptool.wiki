@@ -69,4 +69,6 @@ Example successful responses return an `HTTP 200 OK` (truncated to display one r
 
 Note that the above example only shows a single DMP record. An actual response would contain the a number of DMP records as specified by the `per_page` attribute. Please refer to the [section on API pagination](API-Pagination---beta) for more information.
 
+Some public DMPs predate the assignment of DMP IDs. In these situations, the `dmp_id` attribute returned in the JSON will be the same as the `dmproadmap_links - get` URL.
+
 For examples of error responses that you may receive, please see the [section on API Errors](API-Errors---beta)
