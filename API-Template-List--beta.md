@@ -27,7 +27,7 @@ If the request was successful you will receive the following JSON response:
  "next": "/api/v2/templates?page=2&per_page=20",
  "items": [
    {  
-     "dmp_template" {
+     "dmp_template": {
        "title": "Example Template",
        "description": "A brief description of what this template should be used for",
        "version": 3,
