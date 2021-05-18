@@ -12,10 +12,7 @@ The _protected_ access type involves acquiring a user's authorization via OAuth2
 
 # Table of Contents
 1. [API Keys](#getting-an-api-key)
-2. [Authentication](#authentication)
-  - [Client Credentials](#client-credentials)
-  - [Authorization Codes](#authorization-code)
-  - [Responses](#responses)
+2. [Authentication](API-Authentication---beta)
 3. [Accessing the API](#accessing-the-api)
   - [Fetching a list of available templates](#fetching-a-list-of-available-templates)
   - [Fetching a list of available plans](#fetching-a-list-of-available-plans)
