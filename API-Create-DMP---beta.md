@@ -1,18 +1,118 @@
 [API Overview](API-Overview---beta)
 
-This API endpoint is available through the _protected_ (aka OAuth) [authentication method](API-Authentication---beta). It allows you to create DMPs on behalf of a user.
+This API endpoint is available through the _protected_ (aka OAuth) [authentication method](API-Authentication---beta). It allows you to create DMPs on behalf of the user.
 
-A typical scenario would be that your system allows a user to select from a [list of available DMP templates](API-Fetch-List-Templates--beta) and then pass the selected template id in your request.
+A typical scenario would be that your system allows a user to select from a [list of available DMP templates](API-Template-List--beta) and then pass the selected template id in your request.
 
 Please note that we currently only allow you to specify high level information to seed the DMP. The user must then sign in to the DMPTool to continue filling out the DMP.
 
 If the user does not have an account within the DMPTool, they will be sent an invitation to sign up.
 
 ```shell
-
+curl -v http://localhost:3000/api/v2/plans \
+  -X POST \
+  -H "Content-Type: application/json" \
+  -H "Accept: application/json" \
+  -H "Authorization: Bearer MY_ACCESS_TOKEN"
 ```
 
-If the request was successful, you will receive an `HTTP 201 Created` message along with the following JSON:
+The request body should follow the [RDA common metadata standard for DMPs v1.x](https://github.com/RDA-DMP-Common/RDA-DMP-Common-Standard/tree/master/examples/JSON/JSON-schema). With the following optional additions:
+- The template id. You can specify a specific DMP template to use. If none is specified the default [Digital Curation Centre template](https://dmptool.org/template_export/1936.pdf) will be used.
+- You can specify the contact and contributor affiliations
+- You can specify the funding opportunity id if the DMP will accompany a grant proposal
+
+Example of a request body (including the optional information):
+```json
+{ 
+  "dmp": {
+    "title": "Example DMP",
+    "description": "This is the example DMP's abstract.",
+    "language": "eng",
+    "created": "2018-04-09T23:10:14Z",
+    "modified": "2020-11-24T19:13:24Z",
+    "ethical_issues_exist": "unknown",
+    "dmp_id": { "type": "other", "identifier": "your_identifier_if_applicable" },
+    "contact": {
+      "name": "Jane Doe",
+      "mbox": "jane.doe@example.org",
+      "dmproadmap_affiliation": {
+        "name": "Example University",
+        "affiliation_id": { "type": "ror", "identifier": "https://ror.org/00000XX" }
+      },
+      "contact_id": { "type": "orcid", "identifier": "https://orcid.org/0000-0000-0000-0000" }
+    },
+    "contributor": [
+      {
+        "name": "Samantha Smith",
+        "mbox": "samantha.smith@example.org",
+        "role": ["http://credit.niso.org/contributor-roles/investigation"],
+        "dmproadmap_affiliation": {
+          "name": "Example University",
+          "abbreviation": "EUniv.",
+          "affiliation_id": { "type": "ror", "identifier": "https://ror.org/00000XX" }
+        }, 
+        "contributor_id": { "type": "orcid", "identifier": "https://orcid.org/0000-0000-0000-0000" }
+      }
+    ],
+    "project": [
+      {
+        "title": "Example DMP",
+        "description": "This is the example DMP's abstract.",
+        "start": "2021-04-16T12:57:52-07:00",
+        "end": "2023-04-16T12:57:52-07:00",
+        "funding": [
+          {
+            "name": "National Funding Organization",
+            "funder_id": { "type": "fundref", "identifier": "https://doi.org/10.13039/000000000" },
+            "grant_id": { "type": "url", "identifier": "https://awards.example.org/123" },
+            "funding_status": "granted",
+            "dmproadmap_funding_opportunity_id": { "type": "other", "identifier": "32698" }
+          }
+        ],
+        "dataset": [
+          {
+            "type": "dataset",
+            "title": "Current measurements",
+            "description": "<p>Tidal current data from the Straits of Gibralter</p>",
+            "personal_data": "no",
+            "sensitive_data": "no",
+            "issued": "2023-06-17T00:00:00Z",
+            "dataset_id": { "type": "other", "identifier": "22" },
+            "distribution": [
+              {
+                "title": "Anticipated distribution for Current measurements",
+                "byte_size": 1429365116108,
+                "data_access": "embargoed",
+                "host": {
+                  "title": "Example Repository",
+                  "description": "An example repository database for oceanographic data",
+                  "url": "http://repo.example.org",
+                  "dmproadmap_host_id": { "type": "url", "identifier": "https://www.re3data.org/api/v1/repository/r3d100011533" }
+                },
+                "license": [
+                  { "license_ref": "http://spdx.org/licenses/EUPL-1.0.json", "start_date": "2021-06-17T00:00:00Z" }
+                ]
+              }
+            ],
+            "metadata": [],
+            "technical_resource": []
+          }
+        ],
+        "dmproadmap_template": { "id": 12, "title": "Example template" },
+        "dmproadmap_related_identifiers": [],
+        "dmproadmap_privacy": "private",
+        "dmphub_subscribers": [],
+        "dmproadmap_links": { 
+          "get": "http://localhost:3000/api/v2/plans/123",
+          "download": "http://localhost:3000/api/v2/plans/123.pdf" 
+        }
+      }
+    }
+  ]
+}
+```
+
+If the request was successful, you will receive an `HTTP 201 Created` message along with the following JSON which also adheres to the RDA common metadata standard v1.x format:
 ```json
 
 ```
