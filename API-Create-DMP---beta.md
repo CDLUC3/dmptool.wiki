@@ -25,7 +25,7 @@ The request body should follow the [RDA common metadata standard for DMPs v1.x](
 - `dmproadmap_host_id` - The r3data id for the repository
 
 Please note that we expect the following:
-- Although the RDA common standard requires the `dmp_id` we understand that it is often not yet relevant when creating a new DMP. You may include your internal system's identifier if available otherwise do not include this attribute.
+- Although the RDA common standard requires the `dmp_id` we understand that it is often not yet relevant when creating a new DMP. You may include your internal system's identifier if you do this, we will store that identifier and use it when communicating back to you when the plan has been updated (see the [Subscriptions section](API-Subscriptions--beta) for more information). If you do not need or have an identifier for the plan then please do not include this attribute.
 - We expect `contributor - role` to be from the list of [CRediT contributor roles taxonomy](http://credit.niso.org/contributor-roles) 
 - We expect `dmproadmap_affiliation - affiliation_id` and `funding - funder_id` to be identifiers from [Research Organization Registry](http://ror.org) or the [Crossref Funder Registry](https://www.crossref.org/services/funder-registry/) (in the case of `funder_id`)
 - The `distribution - host_id` should be from the [Re3data repository registry](https://www.re3data.org)
