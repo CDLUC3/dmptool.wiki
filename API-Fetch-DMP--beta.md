@@ -1,6 +1,14 @@
 [API Overview](API-Overview---beta)
 
-Need to finish filling this out
+The Access rules are the same as those described above for fetching the list of plans.
+
+Note that the `dmproadmap_privacy` flag is included to inform the API client of whether or not an authorized request must be made to the associated `dmproadmap_links` -> `download` link. 
+
+```shell
+curl -v http://localhost:3000/api/v2/plans/123 \
+  -H "Accept: application/json" \
+  -H "Authorization: Bearer cdmn2PW9W8w_yiaIprohLN7iDTTfVPNKNnLK1LT4how"
+```
 
 ```json
 {
