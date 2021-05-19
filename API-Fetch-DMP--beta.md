@@ -1,7 +1,5 @@
 [API Overview](API-Overview---beta)
 
-The fetch DMP API provides you with the DMP's metadata in the [RDA common standard format v1.1](https://github.com/RDA-DMP-Common/RDA-DMP-Common-Standard/tree/master/examples/JSON/JSON-schema/1.1).
-
 The DMPs you can fetch are determine largely on the access scenario you are using and your role within the DMPTool (see the [authentication section](API-Authentication---beta) for an explanation of the different access scenarios).
 
 - _Standard_ access (using `grant_type=client_credentials`):
@@ -20,6 +18,8 @@ curl -v http://localhost:3000/api/v2/plan/123 \
 
 **Note: For those using _protected_ access**
 Note that the JSON response will include a `dmproadmap_privacy` flag is included to inform of visibility setting the authorized user has set for the DMP. While the user gave you permission to access their DMPs, we ask you to please adhere to their specified visibility policy when it comes to handling the DMP meatdata and/or PDF copy.
+
+The fetch DMP API provides you with the DMP's metadata in the [RDA common standard format v1.1](https://github.com/RDA-DMP-Common/RDA-DMP-Common-Standard/tree/master/examples/JSON/JSON-schema/1.1). See below for an explanation of the non-standard attributes that are prefixed with `dmproadmap_`.
 
 Example successful responses return an `HTTP 200 OK` (truncated to display one record):
 ```json
@@ -154,3 +154,12 @@ Example successful responses return an `HTTP 200 OK` (truncated to display one r
   ]
 }
 ```
+
+Explanation of the non-RDA common standard attributes contained in the JSON response:
+- `dmproadmap_funding_opportunity_id` - The identifier for the Funder's call for grant proposals
+- `dmproadmap_funded_affiliations` - There are potentially multiple contributors from multiple institutions identified on a DMP. This array contains the ones associated with the owners and co-owners of the DMP.
+- `dmproadmap_host_id` - The re3data id for the repository the user specified
+- `dmproadmap_template` - The DMP template the DMP was derived from
+- `dmproadmap_related_identifiers` - Any known related identifiers (e.g. datasets, journal articles, other DMPs, etc.)
+- `dmproadmap_privacy` - The user's specified visibility for the DMP (e.g. private, organizational or public)
+- `dmproadmap_links` - Helpful links to re-fetch the DMP or download the PDF version.
