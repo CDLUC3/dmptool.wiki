@@ -20,14 +20,14 @@ curl -v http://localhost:3000/api/v2/plans \
 
 The request body should follow the [RDA common metadata standard for DMPs v1.x](https://github.com/RDA-DMP-Common/RDA-DMP-Common-Standard/tree/master/examples/JSON/JSON-schema). With the following optional additions:
 - `dmproadmap_template_id` lets you specify a specific DMP template to use. If none is specified the default [Digital Curation Centre template](https://dmptool.org/template_export/1936.pdf) will be used.
-- `dmproadmap_affiliation` allows you to specify the contact and contributor affiliations
+- `affiliation` (on the `contact` and `contributor` sections allows you to specify affiliation information
 - `dmproadmap_funding_opportunity_id` allows you to specify the funding opportunity id if the DMP will accompany a grant proposal
 - `dmproadmap_host_id` - The r3data id for the repository
 
 Please note that we expect the following:
 - Although the RDA common standard requires the `dmp_id` we understand that it is often not yet relevant when creating a new DMP. You may include your internal system's identifier if you do this, we will store that identifier and use it when communicating back to you when the plan has been updated (see the [Subscriptions section](API-Subscriptions--beta) for more information). If you do not need or have an identifier for the plan then please do not include this attribute.
 - We expect `contributor - role` to be from the list of [CRediT contributor roles taxonomy](http://credit.niso.org/contributor-roles) 
-- We expect `dmproadmap_affiliation - affiliation_id` and `funding - funder_id` to be identifiers from [Research Organization Registry](http://ror.org) or the [Crossref Funder Registry](https://www.crossref.org/services/funder-registry/) (in the case of `funder_id`)
+- We expect `affiliation - affiliation_id` and `funding - funder_id` to be identifiers from [Research Organization Registry](http://ror.org) or the [Crossref Funder Registry](https://www.crossref.org/services/funder-registry/) (in the case of `funder_id`)
 - The `distribution - host_id` should be from the [Re3data repository registry](https://www.re3data.org)
 - We expect the `license - license_ref` to comes from the [SPDX license registry](http://spdx.org). 
 - We can only accommodate one license per `dataset distribution` at this time. If you have multiples please use the most current license
@@ -47,7 +47,7 @@ Example of a request body (including the optional information):
     "contact": {
       "name": "Jane Doe",
       "mbox": "jane.doe@example.org",
-      "dmproadmap_affiliation": {
+      "affiliation": {
         "name": "Example University",
         "affiliation_id": { "type": "ror", "identifier": "https://ror.org/00000XX" }
       },
@@ -58,7 +58,7 @@ Example of a request body (including the optional information):
         "name": "Samantha Smith",
         "mbox": "samantha.smith@example.org",
         "role": ["http://credit.niso.org/contributor-roles/investigation"],
-        "dmproadmap_affiliation": {
+        "affiliation": {
           "name": "Example University",
           "abbreviation": "EUniv.",
           "affiliation_id": { "type": "ror", "identifier": "https://ror.org/00000XX" }
