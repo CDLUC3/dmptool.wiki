@@ -1,8 +1,8 @@
 The DMPTool API provides two types of access: _standard_ and _protected_. These two modes provide us with the flexibility to accommodate several different use cases:
-- Standard Access:
+- Standard Access (aka 'grant_type=client_credentials'):
   - A user wanting to access their own data
   - An organizational administrator wanting to access their user's data
-- Protected Access:
+- Protected Access (aka 'grant_type=authorization_code'):
   - An external system wanting to access data on behalf of a user
 
 All access types require you to authenticate using your API keys and then using the supplied access token to communicate with the API. See below to learn more about acquiring your API keys.
@@ -26,10 +26,11 @@ The _protected_ access type involves acquiring a user's authorization via OAuth2
 
 API Keys can be acquired via the _Developer Tools_ tab on your user profile page. To set them up, [sign in to the DMPTool](https://dmptool.org) (or create an account), then click on your user name in the upper right hand of the menu bar. On the _Developer Tools_ tab fill out the form based on type of access you require: standard (just fill out the top section), protected (fill out both sections)
 
-<img src="https://github.com/CDLUC3/dmptool/blob/main/docs/screenshots/developer_tools.png" alt="screenshot of developer tools tab" width="600"/>
+<img src="https://github.com/CDLUC3/dmptool/blob/main/docs/screenshots/developer_tools.png" alt="screenshot of developer tools tab" width="700"/>
 
 Once you have filled out the form and saved your changes, the DMPTool will generate a `client_id` and `client_secret` for you to use when accessing the API.
-<img src="https://github.com/CDLUC3/dmptool/blob/main/docs/screenshots/api_credentials.png" alt="screenshot of api credentials" width="600"/>
+
+<img src="https://github.com/CDLUC3/dmptool/blob/main/docs/screenshots/api_credentials.png" alt="screenshot of api credentials" width="700"/>
 
 If you want to access _protected_ user data then you must fill out the second section. 
 - The `application` name helps us identify your system and will be displayed on the OAuth authotization screen the user sees when they are asked to authorize your system to access their data (e.g. if you use 'example.org' as the application name, the user would see "Example.org would like to read and download your DMPs")
@@ -40,5 +41,5 @@ If you want to access _protected_ user data then you must fill out the second se
 
 If you'd like your system to gain access to _protected_ data and are new to OAuth. You may find the following articles useful:
 
-- [Overview of how OAuth works](https://developer.okta.com/blog/2019/10/21/illustrated-guide-to-oauth-and-oidc)
-- [Excellent overview of the different OAuth grant types](https://alexbilbie.com/guide-to-oauth-2-grants/)
+- [General overview of how OAuth works](https://developer.okta.com/blog/2019/10/21/illustrated-guide-to-oauth-and-oidc)
+- [Overview of the different OAuth grant types. DMPTool uses 'client_credentials' and 'authorization_code'](https://alexbilbie.com/guide-to-oauth-2-grants/)
