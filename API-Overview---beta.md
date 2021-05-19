@@ -31,7 +31,10 @@ API Keys can be acquired via the _Developer Tools_ tab on your user profile page
 Once you have filled out the form and saved your changes, the DMPTool will generate a `client_id` and `client_secret` for you to use when accessing the API.
 <img src="https://github.com/CDLUC3/dmptool/blob/main/docs/screenshots/api_credentials.png" alt="screenshot of api credentials" width="600"/>
 
-If you want to access protected user data then you must fill out the second section. We require that you specify at least one redirect URI which should point to an OAuth2 compliant endpoint within your system. The DMPTool will send an authorization code to this endpoint as part of the OAuth workflow (see the API Authentication section for full details).
+If you want to access _protected_ user data then you must fill out the second section. 
+- The `application` name helps us identify your system and will be displayed on the OAuth authotization screen the user sees when they are asked to authorize your system to access their data (e.g. if you use 'example.org' as the application name, the user would see "Example.org would like to read and download your DMPs")
+- We require that you specify at least one redirect URI which should point to an OAuth2 compliant endpoint within your system. The DMPTool will send an authorization code to this endpoint as part of the OAuth workflow (see the API Authentication section for full details). 
+- If you would like receive notifications when a DMP you subscribe to has changed (new version) then please enter a callback URI (and HTTP method) that we can send the updated DMP metadata to. See the [subscriptions section](API-Subscriptions--beta)
 
 ## Further Reading
 
