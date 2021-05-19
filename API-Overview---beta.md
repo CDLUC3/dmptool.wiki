@@ -1,8 +1,8 @@
 The DMPTool API provides two types of access: _standard_ and _protected_. These two modes provide us with the flexibility to accommodate several different use cases:
-- Standard Access (aka 'grant_type=client_credentials'):
+- Standard Access (aka OAuth Client Credential Grant):
   - A user wanting to access their own data
   - An organizational administrator wanting to access their user's data
-- Protected Access (aka 'grant_type=authorization_code'):
+- Protected Access (aka OAuth Authorization Code Grant):
   - An external system wanting to access data on behalf of a user
 
 All access types require you to authenticate using your API keys and then using the supplied access token to communicate with the API. See below to learn more about acquiring your API keys.
@@ -42,4 +42,4 @@ If you want to access _protected_ user data then you must fill out the second se
 If you'd like your system to gain access to _protected_ data and are new to OAuth. You may find the following articles useful:
 
 - [General overview of how OAuth works](https://developer.okta.com/blog/2019/10/21/illustrated-guide-to-oauth-and-oidc)
-- [Overview of the different OAuth grant types. DMPTool uses 'client_credentials' and 'authorization_code'](https://alexbilbie.com/guide-to-oauth-2-grants/)
+- [Overview of the different OAuth grant types. DMPTool uses the Client Credentials and Authorization Code grant types](https://alexbilbie.com/guide-to-oauth-2-grants/)
