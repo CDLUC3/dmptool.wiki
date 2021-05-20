@@ -59,6 +59,9 @@ Note that you must pass the `redirect_uri` again in this 2nd call and it must ma
 
 The access tokens received in this scenario are long lived and can be stored within your system if you intend to interact with the DMPTool API for an extended period of time. This prevents the user from having to sign in/authorize access every time you need to make an API request.
 
+**Note: For those using _protected_ access**
+The DMP JSON metadata will include a `dmproadmap_privacy` flag that informs you of the authorized user's specified visibility setting for the DMP. While the user gave you permission to access their DMPs, we ask you to please adhere to their specified visibility policy when it comes to handling the DMP meatdata and/or PDF copy within your system. The possible visibilities are: private, organizational, public. Please note that 'private' means they do not want to share the DMP and organizational means that they are willing to share the DMP with other members of their organization or research project team.
+
 ## Access Token Responses
 
 If the token request was successful an `HTTP 200 OK` will be issued along with the following JSON response:
