@@ -9,9 +9,16 @@ The DMPs you can fetch are determine largely on the access scenario you are usin
 - _Protected_ access (using `grant_type=authorization_code`):
   1. Allows you to fetch any "published" DMP (those that have been assigned a DMP ID) owned by the authorized user.
 
-Example request:
+Example request to get the JSON metadata:
 ```shell
 curl -v http://localhost:3000/api/v2/plan/123 \
+  -H "Accept: application/json" \
+  -H "Authorization: Bearer MY_ACCESS_TOKEN"
+```
+
+A PDF of the plan can be downloaded by using content negotiation. For example:
+```shell
+curl -v http://localhost:3000/api/v2/plans/123.pdf \
   -H "Accept: application/json" \
   -H "Authorization: Bearer MY_ACCESS_TOKEN"
 ```
