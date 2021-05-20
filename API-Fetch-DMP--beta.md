@@ -1,5 +1,7 @@
 [API Overview](API-Overview---beta)
 
+## Fetching or downloading a single DMP
+
 The DMPs you can fetch are determine largely on the access scenario you are using and your role within the DMPTool (see the [authentication section](API-Authentication---beta) for an explanation of the different access scenarios).
 
 - _Standard_ access (using `grant_type=client_credentials`):
