@@ -24,7 +24,7 @@ curl -v http://localhost:3000/api/v2/plans/123.pdf \
 ```
 
 **Note: For those using _protected_ access**
-Note that the JSON response will include a `dmproadmap_privacy` flag is included to inform of visibility setting the authorized user has set for the DMP. While the user gave you permission to access their DMPs, we ask you to please adhere to their specified visibility policy when it comes to handling the DMP meatdata and/or PDF copy.
+Note that the JSON response will include a `dmproadmap_privacy` flag that informs of the authorized user's specified visibility setting for the DMP. While the user gave you permission to access their DMPs, we ask you to please adhere to their specified visibility policy when it comes to handling the DMP meatdata and/or PDF copy. The possible visibilities are: private, organizational, public. Please note that 'private' means they do not want to share the DMP and organizational means that they are willing to share the DMP with other members of their organization or research project team.
 
 The fetch DMP API provides you with the DMP's metadata in the [RDA common standard format v1.1](https://github.com/RDA-DMP-Common/RDA-DMP-Common-Standard/tree/master/examples/JSON/JSON-schema/1.1). See below for an explanation of the non-standard attributes that are prefixed with `dmproadmap_`.
 
