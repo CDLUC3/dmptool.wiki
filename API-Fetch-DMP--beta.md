@@ -145,7 +145,12 @@ Example successful responses return an `HTTP 200 OK` (truncated to display one r
                 ]
               }
             ],
-            "metadata": [],
+            "metadata": [
+              {
+                "description": "Dublin Core - A basic, domain-agnostic standard which can be easily understood ...",
+                "metadata_standard_id": { "type": "url", "identifier": "https://rdamsc.bath.ac.uk/api2/m15" }
+              }
+            ],
             "technical_resource": []
           }
         ],
