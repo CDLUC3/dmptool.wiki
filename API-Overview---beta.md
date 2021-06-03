@@ -24,7 +24,7 @@ The _protected_ access type involves acquiring a user's authorization via OAuth2
 
 ## Getting an API key
 
-API Keys can be acquired via the _Developer Tools_ tab on your user profile page. To set them up, [sign in to the DMPTool](https://dmptool.org) (or create an account), then click on your user name in the upper right hand of the menu bar. On the _Developer Tools_ tab fill out the form based on type of access you require: standard (just fill out the top section), protected (fill out both sections)
+API Keys can be acquired via the _Developer Tools_ tab on your user profile page. To set them up, [sign in to the DMPTool](https://dmptool.org) (or create an account), then click on your user name in the upper right hand of the menu bar. On the _Developer Tools_ tab, fill out the form based on the type of access you require: standard (just fill out the top section), protected (fill out both sections)
 
 <img src="https://github.com/CDLUC3/dmptool/blob/main/docs/screenshots/developer_tools.png" alt="screenshot of developer tools tab" width="700"/>
 
@@ -32,10 +32,10 @@ Once you have filled out the form and saved your changes, the DMPTool will gener
 
 <img src="https://github.com/CDLUC3/dmptool/blob/main/docs/screenshots/api_credentials.png" alt="screenshot of api credentials" width="700"/>
 
-If you want to access _protected_ user data then you must fill out the second section. 
-- The `application` name helps us identify your system and will be displayed on the OAuth authotization screen the user sees when they are asked to authorize your system to access their data (e.g. if you use 'example.org' as the application name, the user would see "Example.org would like to read and download your DMPs")
-- We require that you specify at least one redirect URI which should point to an OAuth2 compliant endpoint within your system. The DMPTool will send an authorization code to this endpoint as part of the OAuth workflow (see the API Authentication section for full details). 
-- If you would like receive notifications when a DMP you subscribe to has changed (new version) then please enter a callback URI (and HTTP method) that we can send the updated DMP metadata to. See the [subscriptions section](API-Subscriptions--beta)
+If you want to access _protected_ user data, then you must fill out the second section. 
+- The `application` name helps us identify your system and will be displayed on the OAuth authorization screen the user sees when they are asked to authorize your system to access their data (e.g., if you use 'example.org' as the application name, the user would see "Example.org would like to read and download your DMPs")
+- We require that you specify at least one redirect URI, which should point to an OAuth2 compliant endpoint within your system. The DMPTool will send an authorization code to this endpoint as part of the OAuth workflow (see the API Authentication section for full details). 
+- If you would like to receive notifications when a DMP you subscribe to has changed (new version), then please enter a callback URI (and HTTP method) that we can send the updated DMP metadata to. See the [subscriptions section](API-Subscriptions--beta)
 
 ## Further Reading
 
