@@ -3,6 +3,10 @@ The DMPTool Editorial Board works to ensure the tool provides current informatio
 ***
 
 ### Meeting Materials
+[June 2021 Meeting Notes](https://docs.google.com/document/d/1umjoUAcoy1LAOfE7QXu8_yUPmB7W4ljlhZNnY7oArCM/edit)
+
+[June 2021 Meeting Slide Deck](https://docs.google.com/presentation/d/1nS9wN1Pl7cZPyjXwFspn776w-MltpOIBG2lm2_GGEmk/edit#slide=id.g8a533778a5_2_75) 
+
 [April 2021 Meeting Notes](https://docs.google.com/document/d/1R7yoV3DOj4-i1cVd0NHGLFgxsrJmVFgZ1Gs1_Rof87A/edit)
 
 [April 2021 Meeting Slide Deck](https://docs.google.com/presentation/d/1AqIf_F-PexOs8NgdTH2XisCn2L1q_amEzw8H_wpqwsk/edit?usp=sharing)
@@ -64,7 +68,3 @@ Reid Otsuji, Data Curation Specialist Librarian University of California, San Di
 Nick Ruhs, PhD, STEM Data & Research Librarian, Florida State University
 
 Anna Sackmann, Science Data & Engineering Librarian, University of California, Berkeley
-
-Bridget Thrasher, PhD, Data Stewardship Coordinator, Associate Scientist III, National Center for Atmospheric Research
-
-Douglas L. Varner, Assistant Dean for Information Management / Chief Biomedical Informationist, Georgetown University Medical Center
