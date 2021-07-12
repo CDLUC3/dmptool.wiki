@@ -110,7 +110,7 @@ Example of a request body (including the optional information):
         ]
       } 
     ],
-    "dmproadmap_template": { "id": 12, "title": "Example template" },
+    "dmproadmap_template": { "id": 12, "title": "Example template" }
   }
 }  
 ```
