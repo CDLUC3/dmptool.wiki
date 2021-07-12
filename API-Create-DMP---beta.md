@@ -38,7 +38,7 @@ Example of a request body (including the optional information):
 { 
   "dmp": {
     "title": "Example DMP",
-    "description": "This is the example DMP's abstract.",
+    "description": "This is the example DMP abstract.",
     "language": "eng",
     "created": "2018-04-09T23:10:14Z",
     "modified": "2020-11-24T19:13:24Z",
@@ -69,7 +69,7 @@ Example of a request body (including the optional information):
     "project": [
       {
         "title": "Example DMP",
-        "description": "This is the example DMP's abstract.",
+        "description": "This is the example DMP abstract.",
         "start": "2021-04-16T12:57:52-07:00",
         "end": "2023-04-16T12:57:52-07:00",
         "funding": [
