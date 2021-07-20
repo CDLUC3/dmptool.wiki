@@ -23,6 +23,10 @@ The DMPTool currently supports the following identifiers within a DMP:
 ### How to get a unique ID for your DMP?
 Anyone can receive a unique ID for their DMP via the DMPTool. For a user to generate an ID they are required to complete at least 50% of the questions within the DMP template, enter their ORCID and include the funder. There is a tab in the Create Plan module called “Finalize/Publish” within this tab users can set the visibility of the DMP and “Register” their plan by generating an ID. The ID will then display within the tool and link to a landing page for the identifier. 
 
+### What is the connection between DMP IDs and ORCIDs?
+ DMP IDs generated via the DMPTool are automatically linked to the DMP creator’s ORCID record. This means that when a DMPTool user “Registers” their plan, a DMP ID is generated, and this record is automatically pushed to ORCID and included as a work on their ORCID profile page. 
+
+
 ### Where do DMP IDs resolve to?
 [The DMPHub](https://dmphub.cdlib.org/) was built to generate persistent identifiers (PIDs) for DMPs created via the DMPTool and to record updates to the DMP that occur over time. For example, as a project progresses the record would include related datasets and/or journal articles connected to a DMP. 
 
