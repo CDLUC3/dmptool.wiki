@@ -1,4 +1,4 @@
-[API Overview](API-Overview---beta)
+[API Overview](API-Overview)
 
 **Anticipated release for this feature - Fall 2021**
 
