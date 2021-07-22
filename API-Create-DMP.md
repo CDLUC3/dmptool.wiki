@@ -1,14 +1,14 @@
-[API Overview](API-Overview---beta)
+[API Overview](API-Overview)
 
 **Anticipated release for this feature - Late Summer 2021**
 
-This API endpoint is available through the _protected_ (aka OAuth) [authentication method](API-Authentication---beta). It allows you to create DMPs on behalf of the user.
+This API endpoint is available through the _standard_ [authentication method](API-Authentication). It allows you to create DMPs on behalf of a user. Note that you MUST specify `scope=create_dmps` in your request for an access token.
 
-A typical scenario would be that your system allows a user to select from a [list of available DMP templates](API-Template-List--beta) and then pass the selected template id in your request.
+A typical scenario would be that your system allows a user to select from a [list of available DMP templates](API-Template-List) and then pass the selected template id in your request.
 
-Please note that we currently only allow you to specify high level information to seed the DMP. The user must then sign in to the DMPTool to continue filling out the DMP.
+Please note that we currently only allow you to specify high level information to seed the DMP. The user must then sign in to the DMPTool to continue filling out the narrative elements of the DMP.
 
-If the user does not have an account within the DMPTool, they will be sent an invitation to sign up.
+If the user does not have an account within the DMPTool, they will be sent an invitation to sign up once the DMP has been created. If the user already has an account, they will receive an email notifying them of the creation of the new DMP.
 
 ```shell
 curl -v http://localhost:3000/api/v2/plans \
@@ -22,10 +22,10 @@ The request body should follow the [RDA common metadata standard for DMPs v1.x](
 - `dmproadmap_template_id` lets you specify a specific DMP template to use. If none is specified the default [Digital Curation Centre template](https://dmptool.org/template_export/1936.pdf) will be used.
 - `affiliation` (on the `contact` and `contributor` sections allows you to specify affiliation information
 - `dmproadmap_funding_opportunity_id` allows you to specify the funding opportunity id if the DMP will accompany a grant proposal
-- `dmproadmap_host_id` - The r3data id for the repository
+- `dmproadmap_host_id` - The r3data id for the repository 
 
 Please note that we expect the following:
-- Although the RDA common standard requires the `dmp_id` we understand that it is often not yet relevant when creating a new DMP. You may include your internal system's identifier if you do this, we will store that identifier and use it when communicating back to you when the plan has been updated (see the [Subscriptions section](API-Subscriptions--beta) for more information). If you do not need or have an identifier for the plan then please do not include this attribute.
+- Although the RDA common standard requires the `dmp_id` we understand that it is often not yet relevant when creating a new DMP. You may include your internal system's identifier if you do this, we will store that identifier and use it when communicating back to you when the plan has been updated (see the [Subscriptions section](API-Subscriptions) for more information) and will include it as `dmproadmap_external_system_id` in calls to [fetch the DMP](API-Fetch-DMP). If you do not need or have an identifier for the plan then please do not include this attribute.
 - We expect `contributor - role` to be from the list of [CRediT contributor roles taxonomy](http://credit.niso.org/contributor-roles) 
 - We expect `affiliation - affiliation_id` and `funding - funder_id` to be identifiers from [Research Organization Registry](http://ror.org) or the [Crossref Funder Registry](https://www.crossref.org/services/funder-registry/) (in the case of `funder_id`)
 - The `distribution - host_id` should be from the [Re3data repository registry](https://www.re3data.org)
@@ -115,6 +115,6 @@ Example of a request body (including the optional information):
 }  
 ```
 
-If the request was successful, you will receive an `HTTP 201 Created` message along with the JSON in the RDA common metadata standard v1.x format. See the [Fetch DMP API endpoint](API-Fetch-DMP--beta) for an example of the response JSON.
+If the request was successful, you will receive an `HTTP 201 Created` message along with the JSON in the RDA common metadata standard v1.x format. See the [Fetch DMP API endpoint](API-Fetch-DMP) for an example of the response JSON.
 
 
