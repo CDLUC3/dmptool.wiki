@@ -1,4 +1,4 @@
-Return to the [API Overview](API-Overview---beta)
+Return to the [API Overview](API-Overview)
 
 The DMPTool uses Oauth2 for authentication and supports both the `client_credentials` and `authorization_code` grant types. In OAuth workflows, you pass your API credentials to the DMPTool to acquire an access token. The access token is then used to interact with the API.
 
@@ -15,6 +15,12 @@ curl -v http://localhost:3000/oauth/token \
   -H "Accept: application/json"
   -d "grant_type=client_credentials&client_id=12345&client_secret=ABCDEFG"
 ```
+
+You can also submit specific scopes in the request for a token. By default it assumes you are requesting both `public` and `read_dmps`.
+The following scopes are available at this time:
+- public (allows you to fetch the list of templates and the list of DMPs ... abridged metadata)
+- read_dmps (allows you to fetch individual DMPs ... full metadata)
+- create_dmps (allows you to create DMPs)
 
 ## Protected Access
 
