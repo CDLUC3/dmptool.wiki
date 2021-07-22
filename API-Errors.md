@@ -1,4 +1,4 @@
-[API Overview](API-Overview---beta)
+[API Overview](API-Overview)
 
 If the access token used to make the request is no longer valid an `HTTP 401 Unauthorized` message will be returned along with the following JSON response:
 ```
