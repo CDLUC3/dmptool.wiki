@@ -16,7 +16,7 @@ curl -v http://localhost:3000/oauth/token \
   -d "grant_type=client_credentials&client_id=12345&client_secret=ABCDEFG"
 ```
 
-You can also submit specific scopes in the request for a token. For example `-d "grant_type=client_credentials&scope=read_dmps&client_id=12345&client_secret=ABCDEFG"
+You can also submit specific scopes in the request for a token. For example `-d "grant_type=client_credentials&scope=read_dmps&client_id=12345&client_secret=ABCDEFG"`
 
 By default it assumes you are requesting both `public`.
 
