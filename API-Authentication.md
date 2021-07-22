@@ -16,10 +16,13 @@ curl -v http://localhost:3000/oauth/token \
   -d "grant_type=client_credentials&client_id=12345&client_secret=ABCDEFG"
 ```
 
-You can also submit specific scopes in the request for a token. By default it assumes you are requesting both `public` and `read_dmps`.
+You can also submit specific scopes in the request for a token. For example `-d "grant_type=client_credentials&scope=read_dmps&client_id=12345&client_secret=ABCDEFG"
+
+By default it assumes you are requesting both `public`.
+
 The following scopes are available at this time:
 - public (allows you to fetch the list of templates and the list of DMPs ... abridged metadata)
-- read_dmps (allows you to fetch individual DMPs ... full metadata)
+- read_dmps (allows you to fetch individual DMPs ... full metadata or their PDF)
 - create_dmps (allows you to create DMPs)
 
 ## Protected Access
