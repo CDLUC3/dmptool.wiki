@@ -11,15 +11,15 @@ The _protected_ access type involves acquiring a user's authorization via OAuth2
 
 # Table of Contents
 1. [API Keys](#getting-an-api-key)
-2. [Authentication](API-Authentication---beta)
-3. [Fetching the list DMP templates](API-Template-List--beta)
-4. [Fetching the list of DMPs](API-DMP-List--beta)
-5. [Fetching or downloading a single DMP](API-Fetch-DMP--beta)
-6. [Editing a DMP - est. Fall 2021](API-Edit-DMP--beta)
-7. [Creating a DMP - est. Summer 2021](API-Create-DMP---beta)
-8. [API Errors](API-errors---beta)
-9. [Pagination](API-Pagination---beta)
-10. [Notifications when DMPs change - est. Summer 2021](API-Subscriptions--beta)
+2. [Authentication](API-Authentication)
+3. [Fetching the list DMP templates](API-Template-List)
+4. [Fetching the list of DMPs](API-DMP-List)
+5. [Fetching or downloading a single DMP](API-Fetch-DMP)
+6. [Editing a DMP - est. Fall 2021](API-Edit-DMP)
+7. [Creating a DMP](API-Create-DMP)
+8. [API Errors](API-errors)
+9. [Pagination](API-Pagination)
+10. [Notifications when DMPs change](API-Subscriptions)
 11. [Further Reading](#further-reading)
 
 ## Getting an API key
@@ -35,7 +35,7 @@ Once you have filled out the form and saved your changes, the DMPTool will gener
 If you want to access _protected_ user data, then you must fill out the second section. 
 - The `application` name helps us identify your system and will be displayed on the OAuth authorization screen the user sees when they are asked to authorize your system to access their data (e.g., if you use 'example.org' as the application name, the user would see "Example.org would like to read and download your DMPs")
 - We require that you specify at least one redirect URI, which should point to an OAuth2 compliant endpoint within your system. The DMPTool will send an authorization code to this endpoint as part of the OAuth workflow (see the API Authentication section for full details). 
-- If you would like to receive notifications when a DMP you subscribe to has changed (new version), then please enter a callback URI (and HTTP method) that we can send the updated DMP metadata to. See the [subscriptions section](API-Subscriptions--beta)
+- If you would like to receive notifications when a DMP you subscribe to has changed (new version), then please enter a callback URI (and HTTP method) that we can send the updated DMP metadata to. See the [subscriptions section](API-Subscriptions)
 
 ## Further Reading
 
