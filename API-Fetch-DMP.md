@@ -1,8 +1,8 @@
-[API Overview](API-Overview---beta)
+[API Overview](API-Overview)
 
 ## Fetching or downloading a single DMP
 
-The DMPs you can fetch are determine largely on the access scenario you are using and your role within the DMPTool (see the [authentication section](API-Authentication---beta) for an explanation of the different access scenarios).
+The DMPs you can fetch are determine largely on the access scenario you are using and your role within the DMPTool (see the [authentication section](API-Authentication) for an explanation of the different access scenarios). **Note that you MUST specify `scope=read_dmps` in your request for an access token!**
 
 - _Standard_ access (using `grant_type=client_credentials`):
   1. You are a researcher - you can retrieve your own DMPs or any publicly visible DMP See the [DMPTool's public plans](https://dmptool.org/public_plans) for examples
@@ -162,7 +162,8 @@ Example successful responses return an `HTTP 200 OK` (truncated to display one r
         "dmproadmap_links": {
           "get": "http://dmptool.org/api/v2/plans/123",
           "download": "http://dmptool.org/api/v2/plans/123.pdf"
-        }
+        },
+        "dmproadmap_external_system_identifier": "https://your.site.edu/path/12345"
       }
     }
   ]
@@ -177,3 +178,4 @@ Explanation of the non-RDA common standard attributes contained in the JSON resp
 - `dmproadmap_related_identifiers` - Any known related identifiers (e.g. datasets, journal articles, other DMPs, etc.)
 - `dmproadmap_privacy` - The user's specified visibility for the DMP (e.g. private, organizational or public)
 - `dmproadmap_links` - Helpful links to re-fetch the DMP or download the PDF version.
+- `dmproadmap_external_system_identifier` - The identifier for your system (if you created the DMP via the API and provided a `"dmp_id":{"type":"your_system","identifier":"122345"}`
