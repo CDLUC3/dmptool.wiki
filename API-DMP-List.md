@@ -1,8 +1,8 @@
-[API Overview](API-Overview---beta)
+[API Overview](API-Overview)
 
-The DMP list API provides you with a summary of DMPs that can then be used to fetch the full metadata for a DMP or download it's PDF via the [fetch a single DMP endpoint](API-Fetch-DMP--beta).
+The DMP list API provides you with a summary of DMPs that can then be used to fetch the full metadata for a DMP or download it's PDF via the [fetch a single DMP endpoint](API-Fetch-DMP).
 
-The DMPs that will be returned relies largely on the access scenario you are using and your role within the DMPTool (see the [authentication section](API-Authentication---beta) for an explanation of the different access scenarios).
+The DMPs that will be returned relies largely on the access scenario you are using and your role within the DMPTool (see the [authentication section](API-Authentication) for an explanation of the different access scenarios).
 
 - _Standard_ access (using `grant_type=client_credentials`):
   1. You are a researcher - you will receive the full list of your DMPs.
@@ -66,8 +66,8 @@ Example successful responses return an `HTTP 200 OK` (truncated to display one r
 }
 ```
 
-Note that the above example only shows a single DMP record. An actual response would contain the a number of DMP records as specified by the `per_page` attribute. Please refer to the [section on API pagination](API-Pagination---beta) for more information.
+Note that the above example only shows a single DMP record. An actual response would contain the a number of DMP records as specified by the `per_page` attribute. Please refer to the [section on API pagination](API-Pagination) for more information.
 
 Some public DMPs predate the assignment of DMP IDs. In these situations, the `dmp_id` attribute returned in the JSON will be the same as the `dmproadmap_links - get` URL.
 
-For examples of error responses that you may receive, please see the [section on API Errors](API-Errors---beta)
+For examples of error responses that you may receive, please see the [section on API Errors](API-Errors)
