@@ -1,6 +1,8 @@
 [API Overview](API-Overview)
 
-This API endpoint is available through the _standard_ [authentication method](API-Authentication). It allows you to create DMPs on behalf of a user. Note that you MUST specify `scope=create_dmps` in your request for an access token.
+This API endpoint requires permission. Please [contact us](https://dmptool.org/contact-us) if you would like to use this feature. 
+
+Once you have obtained permission to use this endpoint, you can use the _standard_ [authentication method](API-Authentication). It allows you to create DMPs on behalf of a user. Note that you MUST specify `scope=create_dmps` in your request for an access token. 
 
 A typical scenario would be that your system allows a user to select from a [list of available DMP templates](API-Template-List) and then pass the selected template id in your request.
 
