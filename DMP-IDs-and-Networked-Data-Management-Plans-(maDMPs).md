@@ -34,7 +34,7 @@ The landing pages for DMP IDs also demonstrate the types of connections made pos
 
 ### Integrating networked DMPs with external systems 
 
-We welcome integrations utilizing networked DMPs. The DMPTool API complies with the [RDA Common Standard Metadata schema v1.0](https://github.com/RDA-DMP-Common/RDA-DMP-Common-Standard/blob/master/examples/JSON/JSON-schema/1.0/maDMP-schema-1.0.json), which is recommended for the transfer of DMP metadata between systems. Documentation on our API is available [here](https://github.com/CDLUC3/dmptool/wiki/api-v1-documentation). If you have an integration project please [email us](https://dmptool.org/contact-us). We are actively looking for pilot partners and would love to hear from you.
+We welcome integrations utilizing networked DMPs. The DMPTool API complies with the [RDA Common Standard Metadata schema v1.0](https://github.com/RDA-DMP-Common/RDA-DMP-Common-Standard/blob/master/examples/JSON/JSON-schema/1.0/maDMP-schema-1.0.json), which is recommended for the transfer of DMP metadata between systems. Documentation on our API is available [here](https://github.com/CDLUC3/dmptool/wiki/API-Overview). If you have an integration project please [email us](https://dmptool.org/contact-us). We are actively looking for pilot partners and would love to hear from you.
 
 ### Learn more
 
