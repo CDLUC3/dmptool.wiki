@@ -4,13 +4,13 @@
 
 ### [DMP IDs and Networked Data Management Plans](DMP-IDs-and-Networked-Data-Management-Plans-(maDMPs))
 
+### [API documentation](https://github.com/CDLUC3/dmptool/wiki/API-Overview)
+
 ### [Translations](translations)
 
 ### [Single Sign On (SSO)](https://github.com/CDLUC3/dmptool/tree/main/docs/sso)
 
 ### [Developer guide](https://github.com/DMPRoadmap/roadmap/wiki/Developer-guide)
-
-### [API documentation](https://github.com/CDLUC3/dmptool/wiki/API-Overview)
 
 ### [DMPTool Editorial Board](DMPTool-Editorial-Board)
 
