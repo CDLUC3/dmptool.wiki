@@ -1,6 +1,6 @@
 ![DMPTool logo](https://github.com/CDLUC3/dmp/raw/master/docs/logos/DMPTool_logo_blue.png)
 
-### [Help for administrators](help-for-administrators)
+### [Help for DMPTool Administrators](help-for-administrators)
 
 ### [DMP IDs and Networked Data Management Plans](DMP-IDs-and-Networked-Data-Management-Plans-(maDMPs))
 
