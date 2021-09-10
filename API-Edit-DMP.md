@@ -31,3 +31,7 @@ For example:
   }
 }
 ```
+
+If the request is successful you will receive an HTTP 201 status code along with the full JSON metadata for the DMP. See an example of the JSON on the [Fetch DMP page](https://github.com/CDLUC3/dmptool/wiki/API-Fetch-DMP)
+
+If you do not receive a 201 status then please refer to the [API Errors page](https://github.com/CDLUC3/dmptool/wiki/API-errors) and the specific error messages contained within the response body.
