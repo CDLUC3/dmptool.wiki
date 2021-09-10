@@ -21,17 +21,13 @@ The request body should follow the following format (Note that ALL fields are re
 For example:
 ```json
 {
-  "items": [
-    {
-      "dmp": {
-        "dmp_id": { "type": "url", "identifier": "https://dmptool.org/api/v2/plans/123" },
-        "dmproadmap_related_identifiers": [
-          { "descriptor": "is_referenced_by", "type": "doi", "identifier": "https://doi.org/10.987/999zzz" },
-          { "descriptor": "is_supplement_to", "type": "doi", "identifier": "https://doi.org/10.123/123abc.45de" },
-          { "descriptor": "is_cited_by", "type": "url", "identifier": "https://example.com/path/to/document" }, 
-        ]
-      }
-    }
-  ]
+  "dmp": {
+    "dmp_id": { "type": "url", "identifier": "https://dmptool.org/api/v2/plans/123" },
+    "dmproadmap_related_identifiers": [
+      { "descriptor": "is_referenced_by", "type": "doi", "identifier": "https://doi.org/10.987/999zzz" },
+      { "descriptor": "is_supplement_to", "type": "doi", "identifier": "https://doi.org/10.123/123abc.45de" },
+      { "descriptor": "is_cited_by", "type": "url", "identifier": "https://example.com/path/to/document" }, 
+    ]
+  }
 }
 ```
