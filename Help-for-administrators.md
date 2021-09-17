@@ -23,4 +23,4 @@ This section explains how to use the usage dashboard and view institutional plan
 This section outlines the themes used in the DMPTool and how the questions in each funder template are tagged with this to help you create and overlay themed guidance.
 
 ### 7. [Glossary of terms](https://web.archive.org/web/20201001050358/https://github.com/CDLUC3/dmptool/wiki/glossary-of-terms)
-******#
+******
