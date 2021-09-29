@@ -26,24 +26,24 @@ You may also find the following resources useful:
 * Ruby on Rails Tutorial Book: http://www.railstutorial.org/
 
 ## Installation
-* Create your database 
+### Create your database 
   * For MySQL: Select UTF-8 Unicode (`utf8mb4`) encoding.
 
-* Fork the repository and then clone it onto your server
+### Fork the repository and then clone it onto your server
     ```bash
     git clone https://github.com/[your organization]/dmptool.git my_application
 
     cd my_application
     ```
 
-* Setup your Rails credentials file. 
+### Setup your Rails credentials file. 
 
 1. Run `EDITOR=vim bin/rails credentials:edit` (use you favorite editor here if you don't like vim - see the Rails docs for more info)
 2. Copy / paste the contents of config/credentials.yml.example into the editor
 3. Modify the values (the DB credentials, secret_key_base and devise secret/pepper are the most important at this point). You can always run the above command again to make additional modifications
 4. This will generate a config/master.key and config/credentials.yml.enc file
 
-* Setup the application:
+### Setup the application:
 
 1. Manually edit the new `.env` and `config/dmproadmap.yml` files created by the setup process
 2. Run `bin/setup`
