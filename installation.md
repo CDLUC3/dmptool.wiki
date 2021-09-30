@@ -34,9 +34,9 @@ You may also find the following resources useful:
 We advise that you create a fork of this repository to store your local customization and branding. Then clone that fork.
 
 Navigate to the cloned repository and run the following from the project root to install all of the dependencies (assuming you have Ruby and Node installed):
-`gem install bundler`
-`bundle install`
-`yarn install`
+1. `gem install bundler`
+2. `bundle install`
+3. `yarn install`
 
 ### Setup your Rails credentials file. 
 
