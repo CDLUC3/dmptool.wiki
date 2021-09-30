@@ -51,7 +51,7 @@ Navigate to the cloned repository and run the following from the project root to
 2. Run `cp ./config/dmproadmap.yml.example ./config/dmproadmap.yml` unless your own version of this file in place
 3. Review the contents of these two files and update as needed
 4. Run `bin/rails db:setup RAILS_ENV=development`. Note that this will create a development DB and a corresponding test DB. It will fail if the DB already exists. If you want to start with a clean DB the run `bin/rails db:drop RAILS_ENV=development` to drop the DB before running `db:setup`. If you do not want to keep your existing DB then run `bin/rails db:migrate RAILS_ENV=development` to apply changes made to the DB since you created it.
-5. Run `rails s` to start the application
+5. Run `rails server` to start the application
 6. Visit http://localhost:3000 in a browser to verify that the site is working
 7. Log in as the default super admin account: using the email+password option (default is: 'super_admin@example.com'+'password123')
 8. Go to the 'Edit Profile' page and change your email and password to something more secure
