@@ -50,11 +50,12 @@ Navigate to the cloned repository and run the following from the project root to
 1. Manually edit the new `.env` and `config/dmproadmap.yml` files created by the setup process
 2. Run `cp ./dotenv.sample ./.env` unless you already have your own version of this file in place
 3. Run `cp ./config/dmproadmap.yml.example ./config/dmproadmap.yml` unless your own version of this file in place
-4. Run `bin/rails db:setup`
-5. Run `rails s` to start the application
-6. Visit http://localhost:3000 in a browser to verify that the site is working
-7. Log in as the default super admin account: using the email+password option (default is: 'super_admin@example.com'+'password123')
-8. Go to the 'Edit Profile' page and change your email and password to something more secure
+4. Review the contents of these two files and update as needed
+5. Run `bin/rails db:setup RAILS_ENV=development`. Note that this will create a development DB and a corresponding test DB. It will fail if the DB already exists. If you want to start with a clean DB the run `bin/rails db:drop RAILS_ENV=development` to drop the DB before running `db:setup`. If you do not want to start with a new DB then run `bin/rails db:migrate RAILS_ENV=development` to apply changes made to the DB since you created it.
+6. Run `rails s` to start the application
+7. Visit http://localhost:3000 in a browser to verify that the site is working
+8. Log in as the default super admin account: using the email+password option (default is: 'super_admin@example.com'+'password123')
+9. Go to the 'Edit Profile' page and change your email and password to something more secure
 
 If you will be enabling any of the maDMP / Networked DMP features in the `config/dmproadmap.yml` file, you may also want to run the following Rake tasks depending on which features you enable:
 - To allow users to specify their research domain run `bin/rails external_api:add_field_of_science_to_research_domains`. Which will populate the `research_domains` table with the Field of Science categories defined by DataCite.
