@@ -47,7 +47,7 @@ Navigate to the cloned repository and run the following from the project root to
 
 ### Setup the application:
 
-1. Run `cp ./dotenv.sample ./.env` unless you already have your own version of this file in place
+1. Run `cp ./.env.sample ./.env` unless you already have your own version of this file in place
 2. Run `cp ./config/dmproadmap.yml.example ./config/dmproadmap.yml` unless your own version of this file in place
 3. Review the contents of these two files and update as needed
 4. Run `bin/rails db:setup RAILS_ENV=development`. Note that this will create a development DB and a corresponding test DB. It will fail if the DB already exists. If you want to start with a clean DB the run `bin/rails db:drop RAILS_ENV=development` to drop the DB before running `db:setup`. If you do not want to keep your existing DB then run `bin/rails db:migrate RAILS_ENV=development` to apply changes made to the DB since you created it.
