@@ -30,11 +30,13 @@ You may also find the following resources useful:
   * For MySQL: Select UTF-8 Unicode (`utf8mb4`) encoding.
 
 ### Fork the repository and then clone it onto your server
-    ```bash
-    git clone https://github.com/[your organization]/dmptool.git my_application
 
-    cd my_application
-    ```
+We advise that you create a fork of this repository to store your local customization and branding. Then clone that fork.
+
+Navigate to the cloned repository and run the following from the project root to install all of the dependencies (assuming you have Ruby and Node installed):
+`gem install bundler`
+`bundle install`
+`yarn install`
 
 ### Setup your Rails credentials file. 
 
@@ -46,12 +48,13 @@ You may also find the following resources useful:
 ### Setup the application:
 
 1. Manually edit the new `.env` and `config/dmproadmap.yml` files created by the setup process
-2. Run `bin/setup`
-3. Run `yarn install` to install all of the JS dependencies
-4. Run `rails s` to start the application
-5. Visit http://localhost:3000 in a browser to verify that the site is working
-6. Log in as the default super admin account: using the email+password option (default is: 'super_admin@example.com'+'password123')
-7. Go to the 'Edit Profile' page and change your email and password to something more secure
+2. Run `cp ./dotenv.sample ./.env` unless you already have your own version of this file in place
+3. Run `cp ./config/dmproadmap.yml.example ./config/dmproadmap.yml` unless your own version of this file in place
+4. Run `bin/rails db:setup`
+5. Run `rails s` to start the application
+6. Visit http://localhost:3000 in a browser to verify that the site is working
+7. Log in as the default super admin account: using the email+password option (default is: 'super_admin@example.com'+'password123')
+8. Go to the 'Edit Profile' page and change your email and password to something more secure
 
 If you will be enabling any of the maDMP / Networked DMP features in the `config/dmproadmap.yml` file, you may also want to run the following Rake tasks depending on which features you enable:
 - To allow users to specify their research domain run `bin/rails external_api:add_field_of_science_to_research_domains`. Which will populate the `research_domains` table with the Field of Science categories defined by DataCite.
