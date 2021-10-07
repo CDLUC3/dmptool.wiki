@@ -61,8 +61,6 @@ Jennifer Doty, Research Data Librarian, Emory University
 
 Nina Exner, Research Data Librarian, Virginia Commonwealth University
 
-Geoff Hamm, PhD, Scientific Publications Coordinator, Lawrence Berkeley National Laboratory
-
 Janice Hermer, Health Sciences Liaison Librarian, Arizona State University
 
 Megan O'Donnell, Data Services Librarian, Iowa State University
