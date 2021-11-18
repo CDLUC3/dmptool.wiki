@@ -53,7 +53,7 @@ The 'Filters' dropdown on the left hand side of the page allows you to refine th
 
 Once you have selected a text item on the left, you will be presented with a list of suggestions on the right hand side of the page and a text area that you can use to enter a translation. Any changes you make are automatically saved.
 
-In some circumstances a text item may contain HTML (e.g. `<a href="https//dmptool.org">DMPTool home page</a>` or parameter markup (e.g. `Welcome to the %{application_name}`). This markup MUST be retained when you provide a translation. 
+In some circumstances a text item may contain HTML (e.g. `<a href="https//dmptool.org">DMPTool home page</a>` or parameter markup (e.g. `Welcome to the %{application_name}` or `Welcome to the %<app_name>s`). This markup MUST be retained when you provide a translation. 
 
 Translation.io makes it easy for you to retain markup. If you click on the markup in the untranslated text box it will copy the markup into your translation.
 ![Screenshot of Translation.io language selection](https://github.com/CDLUC3/dmptool/blob/main/docs/screenshots/translations_retaining_markup.png)
