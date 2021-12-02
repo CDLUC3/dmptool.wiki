@@ -182,3 +182,4 @@ Explanation of the non-RDA common standard attributes contained in the JSON resp
 - `dmproadmap_privacy` - The user's specified visibility for the DMP (e.g. private, organizational or public)
 - `dmproadmap_links` - Helpful links to re-fetch the DMP or download the PDF version.
 - `dmproadmap_external_system_identifier` - The identifier for your system (if you created the DMP via the API and provided a `"dmp_id":{"type":"your_system","identifier":"122345"}`
+- `dmproadmap_sponsors` - Organizations that sponsor the research project in some way (e.g. a field station or lab where research activities will be performed)
