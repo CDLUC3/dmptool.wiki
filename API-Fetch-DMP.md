@@ -163,7 +163,8 @@ Example successful responses return an `HTTP 200 OK` (truncated to display one r
           "get": "http://dmptool.org/api/v2/plans/123",
           "download": "http://dmptool.org/api/v2/plans/123.pdf"
         },
-        "dmproadmap_external_system_identifier": "https://your.site.edu/path/12345"
+        "dmproadmap_external_system_identifier": "https://your.site.edu/path/12345",
+        "dmproadmap_sponsors":[{"name":"Example University","sponsor_id":{"type":"ror","identifier":"https://ror.org/abcdefghij"}}]
       }
     }
   ]
