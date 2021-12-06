@@ -15,7 +15,7 @@ The _protected_ access type involves acquiring a user's authorization via OAuth2
 3. [Fetching the list DMP templates](API-Template-List)
 4. [Fetching the list of DMPs](API-DMP-List)
 5. [Fetching or downloading a single DMP](API-Fetch-DMP)
-6. [Editing a DMP - est. Fall 2021](API-Edit-DMP)
+6. [Editing a DMP](API-Edit-DMP)
 7. [Creating a DMP](API-Create-DMP)
 8. [API Errors](API-errors)
 9. [Pagination](API-Pagination)
