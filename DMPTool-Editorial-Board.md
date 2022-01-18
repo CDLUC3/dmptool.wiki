@@ -3,6 +3,12 @@ The DMPTool Editorial Board works to ensure the tool provides current informatio
 ***
 
 ### Meeting Materials
+## 2022 Meetings 
+[January 2022 Meeting Slide Deck](https://docs.google.com/document/d/1ox4cQvL9Q1DKwu_h1ewHQWI51oiGaRkfpvrzoGkAi5Q/edit)
+
+[January 2022 Meeting Notes](https://docs.google.com/document/d/1ox4cQvL9Q1DKwu_h1ewHQWI51oiGaRkfpvrzoGkAi5Q/edit) 
+
+## 2021 Meetings
 [September 2021 Meeting Notes](https://docs.google.com/document/d/1ITYwqsVWV7lWIYz0tBUyznuxYt4Esbk-/edit?usp=sharing&ouid=107192370597688974635&rtpof=true&sd=true)
 
 [September 2021 Meeting Slide Deck](https://docs.google.com/presentation/d/1ju3oAyfnG8KNM_rtjsma-V_AOTu1sNmrJ424Hx2f-zk/edit)
@@ -19,6 +25,7 @@ The DMPTool Editorial Board works to ensure the tool provides current informatio
 
 [February 2021 Meeting Slide Deck](https://docs.google.com/presentation/d/1qMP4mTDPbw6vxeTMp0r2vmB2kKAC6NFqec3TzgPBZNM/edit)
 
+## 2020 Meetings 
 [December 2020 Meeting Notes](https://docs.google.com/document/d/1wg_2i8iAq4TzSsPWC5LsYfVAUi4gE0czMUd4iFEdrNE/edit)
 
 [December 2020 Meeting Slide Deck](https://docs.google.com/presentation/d/1vzHnbfZjZBfCl8Lc-wWagNQet7TezAR385O9lgK98OQ/edit#slide=id.g8a533778a5_2_75)
