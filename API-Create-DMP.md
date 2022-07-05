@@ -11,7 +11,7 @@ Please note that we currently only allow you to specify high level information t
 If the user does not have an account within the DMPTool, they will be sent an invitation to sign up once the DMP has been created. If the user already has an account, they will receive an email notifying them of the creation of the new DMP.
 
 ```shell
-curl -v http://localhost:3000/api/v2/plans \
+curl -v http://dmptool.org/api/v2/plans \
   -X POST \
   -H "Content-Type: application/json" \
   -H "Accept: application/json" \
