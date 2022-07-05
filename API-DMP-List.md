@@ -18,7 +18,7 @@ You may include an `scope` flag in the request that will accept a value of `mine
 
 Example request:
 ```shell
-curl -v http://localhost:3000/api/v2/plans \
+curl -v http://dmptool.org/api/v2/plans \
   -H "Accept: application/json" \
   -H "Authorization: Bearer MY_ACCESS_TOKEN"
 ```
@@ -57,8 +57,8 @@ Example successful responses return an `HTTP 200 OK` (truncated to display one r
           "contact_id": { "type": "orcid", "identifier": "https://orcid.org/0000-0000-0000-0000" }
         },
         "dmproadmap_links": { 
-          "get": "http://localhost:3000/api/v2/plans/123",
-          "download": "http://localhost:3000/api/v2/plans/123.pdf" 
+          "get": "http://dmptool.org/api/v2/plans/123",
+          "download": "http://dmptool.org/api/v2/plans/123.pdf" 
         }
       }
     }
