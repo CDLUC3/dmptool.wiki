@@ -6,10 +6,12 @@ The most common use case scenario for this would be in integrations that will be
 
 This feature requires _standard_ access (see the [API Authentication section](API-Authentication) for more details). Once you have acquired your access token, you can send the following request to the DMPTool API:
 ```shell
-curl -v http://localhost:3000/api/v2/templates \
+curl -v http://dmptool.org/api/v2/templates \
   -H "Accept: application/json" \
   -H "Authorization: Bearer MY_ACCESS_TOKEN"
 ```
+
+Including the optional `api/v2/templates/show_phases=true` query argument will return the entire contents of the template (section titles, questions, etc.).
 
 If the request was successful you will receive an `HTTP 200 ok` and the following JSON response:
 ```json
@@ -40,6 +42,78 @@ If the request was successful you will receive an `HTTP 200 ok` and the followin
        },
        "template_id": { "type": "other", "identifier": "123" }
      }
+   }
+ ]
+}
+```
+
+Sample output when including the `show_phases=true` query parameter:
+```json
+{
+ "application": "dmptool-dev",
+ "api_version": 2,
+ "source": "GET /api/v2/templates",
+ "time": "2021-04-16T11:44:09-07:00",
+ "caller": "your_email OR your_application_name",
+ "code": 200,
+ "message": "OK",
+ "page": 1,
+ "per_page": 20,
+ "total_items": 38,
+ "next": "/api/v2/templates?page=2&per_page=20",
+ "items": [
+   {
+    "dmp_template": {
+      "title": "NEH-ODH: Office of Digital Humanities",
+      "version": 4,
+      "created": "2021-03-31T18:52:53Z",
+      "modified": "2021-10-25T18:42:53Z",
+      "affiliation": {
+        "name": "National Endowment for the Humanities (neh.gov)",
+        "abbreviation": "NEH",
+        "affiliation_id": {
+          "type": "ror",
+          "identifier": "https://ror.org/02vdm1p28"
+        }
+      },
+      "template_id": {
+        "type": "other",
+        "identifier": "1887"
+      },
+      "phases": [
+        {
+          "title": "Data Management Plan",
+          "number": 1,
+          "template_id": 1280,
+          "modifiable": true,
+          "created": "2021-03-31T18:52:53Z",
+          "modified": "2021-03-31T18:52:53Z",
+          "sections": [
+            {
+              "title": "Roles and responsibilities",
+              "number": 1,
+              "phase_id": 1428,
+              "modifiable": true,
+              "created": "2021-03-31T18:52:53Z",
+              "modified": "2021-03-31T18:52:53Z",
+              "questions": [
+                {
+                  "text": "<p>The DMP should clearly articulate how sharing of primary data is to be implemented. It should ...</p>",
+                  "default_value": "",
+                  "number": 1,
+                  "section_id": 7693,
+                  "modifiable": true,
+                  "created": "2021-03-31T18:52:53Z",
+                  "modified": "2021-03-31T18:52:53Z",
+                  "question_format_id": 1,
+                  "option_comment_display": true
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
    }
  ]
 }
