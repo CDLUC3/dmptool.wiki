@@ -10,7 +10,7 @@ To acquire an access token for _standard_ access you must send a request as foll
 
 To retrieve an access token in the _standard_ scenario you must specify `grant_type=client_credentials` and provide your `client_id` and `client_secret`. For example:
 ```shell
-curl -v http://localhost:3000/oauth/token \
+curl -v http://dmptool.org/oauth/token \
   -X POST \
   -H "Accept: application/json"
   -d "grant_type=client_credentials&client_id=12345&client_secret=ABCDEFG"
@@ -33,7 +33,7 @@ To acquire an access token for a specific user (_protected_ access) the user mus
 
 To retrieve an authorization code in the _protected_ scenario you must specify `grant_type=authorization_code` and provide your `client_id`, `redirect_uri` and `scope(s)` you want access to. For example:
 ``` shell
-curl -v http://localhost:3000/oauth/authorize?\
+curl -v http://dmptool.org/oauth/authorize?\
   client_id=12345\
   &redirect_uri=http%3A%2F%2Flocalhost%3A3001%2Foauth2%2Fcallback\
   &response_type=code\
@@ -59,7 +59,7 @@ Assuming the request was valid, the following sequence of events occurs:
 
 If your `redirect_uri` received an access token, you can then use it to fetch an access token for the user. For example:
 ```shell
-curl -v http://localhost:3000/oauth/token \
+curl -v http://dmptool.org/oauth/token \
   -X POST \
   -H "Accept: application/json"
   -d "grant_type=authorization_code&client_id=12345&client_secret=ABCDEFG&code=MY_AUTHORIZATION_CODE&redirect_uri=http%3A%2F%2Flocalhost%3A3001%2Foauth2%2Fcallback"
