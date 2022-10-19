@@ -13,7 +13,7 @@ The DMPs you can fetch are determine largely on the access scenario you are usin
 
 **Example request to get the JSON metadata**:
 ```shell
-curl -v http://dmptool.org/api/v2/plan/123 \
+curl -v http://dmptool.org/api/v2/plans/123 \
   -H "Accept: application/json" \
   -H "Authorization: Bearer MY_ACCESS_TOKEN"
 ```
