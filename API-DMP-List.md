@@ -18,7 +18,7 @@ You may include an `scope` flag in the request that will accept a value of `mine
 
 Example request:
 ```shell
-curl -v http://dmptool.org/api/v2/plans \
+curl -v https://dmptool.org/api/v2/plans \
   -H "Accept: application/json" \
   -H "Authorization: Bearer MY_ACCESS_TOKEN"
 ```
