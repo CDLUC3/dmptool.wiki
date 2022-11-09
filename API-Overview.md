@@ -19,7 +19,6 @@ The _protected_ access type involves acquiring a user's authorization via OAuth2
 7. [Creating a DMP](API-Create-DMP)
 8. [API Errors](API-errors)
 9. [Pagination](API-Pagination)
-10. [Notifications when DMPs change](API-Subscriptions)
 11. [Further Reading](#further-reading)
 
 ## Getting an API key
