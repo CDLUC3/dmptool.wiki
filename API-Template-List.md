@@ -6,7 +6,7 @@ The most common use case scenario for this would be in integrations that will be
 
 This feature requires _standard_ access (see the [API Authentication section](API-Authentication) for more details). Once you have acquired your access token, you can send the following request to the DMPTool API:
 ```shell
-curl -v http://dmptool.org/api/v2/templates \
+curl -v https://dmptool.org/api/v2/templates \
   -H "Accept: application/json" \
   -H "Authorization: Bearer MY_ACCESS_TOKEN"
 ```
