@@ -6,7 +6,7 @@ You can attach related identifiers to a user's DMP using the protected access (a
 
 Example request:
 ```shell
-curl -v http://dmptool.org/api/v2/related_identifiers \
+curl -v https://dmptool.org/api/v2/related_identifiers \
   -H "Accept: application/json" \
   -H "Authorization: Bearer USERS_ACCESS_TOKEN"
 ```
