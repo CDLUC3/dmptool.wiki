@@ -47,8 +47,8 @@ The installation will walk you through the process of setting up your DMPTool ap
 
 We highly recommend that you review the sample files mentioned above once the setup script has completed. Make any changes you find necessary (e.g. administrator email). 
 
-The DMPTool uses the [AnywayConfig gem](https://github.com/palkan/anyway_config) to help manage configuration settings. This gem loads configuration options in a cascading hierarchy. For example a value in `config/dmproadmap.yml` will be overwritten if the same value also exists in the Rails credentials file. The gem uses the following hierarchy (where values are overridden left to right):
-`config/dmproadmap.yml -> credentials.yml.enc -> ENV (or .env file)`
+The DMPTool uses the [AnywayConfig gem](https://github.com/palkan/anyway_config) to help manage configuration settings. This gem loads configuration options in a cascading hierarchy. For example a value in `config/dmproadmap.yml` will be overwritten if the same value also exists in the Rails credentials file. The gem uses the following hierarchy (where values are overridden left to right ... ENV always takes precedence):
+`config/dmproadmap.yml -> credentials.yml.enc -> AWS SSM (if applicable) -> ENV (or .env file)`
 
 This allows us to set default values and then override them for a specific environment.
 
