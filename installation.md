@@ -77,3 +77,6 @@ You should perform the following tasks prior to deploying the system on a server
 - Please replace the `app/views/branded` files with your own copies. The DMPTool, UC3, CDL, DCC and DMPRoadmap logos and the DMPTool, DMPRoadmap names are for use by those organizations / applications.
 
 * Designate/create a default template. If a user creates a plan and specifies no research organization and no funder (or a combination that results in no published templates) then their plan is created using a default template. You must define your default template in the DB by setting `templates.is_default` equal to true.
+
+## Troubleshooting
+If the installation process fails after the 'Preparing database' step, you will need to run `rails db:drop` before running the setup script again!
