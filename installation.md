@@ -29,7 +29,7 @@ You may also find the following resources useful:
 
 We advise that you create a fork of this repository where you can store your local customization and branding. Then clone that fork instead of cloning this repository directly.
 
-Navigate to the cloned repository and run the following either `ruby bin/setup mysql` or `ruby bin/setup postgres` depending on which DB you have installed (assuming you have Ruby, Node and either MSQL or Postgresql installed)
+Navigate to the cloned repository and run the either `ruby bin/setup mysql` or `ruby bin/setup postgres` depending on which DB you have installed (assuming you have Ruby, Node and either MSQL or Postgresql installed)
 
 The installation will walk you through the process of setting up your DMPTool application. It will:
 - Install bundler
