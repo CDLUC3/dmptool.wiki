@@ -1,13 +1,12 @@
 ## Requirements
 Roadmap is a **Ruby on Rails** application that requires the following: 
-* **Ruby** >= `2.6.3`
-* **Rails** >= `5.2`
-* **PostgreSQL** `>= 9.2` or **MySQL** `>= 5.5`
-* **Yarn** `1.22.4`
-* **Node.js** `10.x` for management of assets (DMPRoadmap is using the Rails asset pipeline with Webpacker) 
-* **ImageMagick** used by the Dragonfly gem to manage logos
+* **Ruby** >= `3.0`
+* **Rails** >= `6.1`
+* **PostgreSQL** `>= 9.2` or **MySQL** `>= 8.0`
+* **Yarn** `>= 1.22.4`
+* **Node.js** `16.x` for management of assets (DMPRoadmap is using the Rails asset pipeline with Webpacker) 
 
-Further details on how to install Ruby on Rails applications are available from the Ruby on Rails site: 
+Further details on how to install Ruby, please see their [installation guide](https://www.ruby-lang.org/en/documentation/installation/). If you are trying to setup a development environment. We highly recommend using a Ruby version manager like [rbenv](https://github.com/rbenv/rbenv).
 
 Further details on how to install the database server and create your first user and database. Be sure to follow the instructions for your particular environment.
 
@@ -18,49 +17,56 @@ Further details on how to install the database server and create your first user
 
 * MySQL documentation:
   * Install: http://dev.mysql.com/downloads/mysql/
-  * Create a user: http://dev.mysql.com/doc/refman/5.7/en/create-user.html
-  * Create the database: http://dev.mysql.com/doc/refman/5.7/en/creating-database.html
+  * Create a user: https://dev.mysql.com/doc/refman/8.0/en/create-user.html
 
 You may also find the following resources useful:
 * The Getting Started Guide: http://guides.rubyonrails.org/getting_started.html
 * Ruby on Rails Tutorial Book: http://www.railstutorial.org/
 
 ## Installation
-### Create your database 
-  * For MySQL: Select UTF-8 Unicode (`utf8mb4`) encoding.
 
 ### Fork the repository and then clone it onto your server
 
-We advise that you create a fork of this repository to store your local customization and branding. Then clone that fork.
+We advise that you create a fork of this repository where you can store your local customization and branding. Then clone that fork instead of cloning this repository directly.
 
-Navigate to the cloned repository and run the following from the project root to install all of the dependencies (assuming you have Ruby and Node installed):
-1. `gem install bundler --conservative`
-2. `bundle install`
-3. `yarn install`
+Navigate to the cloned repository and run the following either `ruby bin/setup mysql` or `ruby bin/setup postgres` depending on which DB you have installed (assuming you have Ruby, Node and either MSQL or Postgresql installed)
 
-### Setup your Rails credentials file. 
+The installation will walk you through the process of setting up your DMPTool application. It will:
+- Install bundler
+- Install all of the Ruby gem dependencies
+- Install all of the JS dependencies
+- Copy in the sample `config/database.yam`, `config/initializers/wicked_pdf.rb` and `config/initializers/contact_us.rb` files
+- Copies over a sample `.env` file and opens it in an editor window (vim for OSX and Linux). You should update the entries, and then save and close in order for the setup script to continue (to generate new secrets, you can run `rails secret` in a separate tab/window)
+- Copies over the sample encrypted Rails credentials file and opens an editor window (vim for OSX and linux). You should update the entries, and then save and close in order for the setup script to continue (to generate new secrets, you can run `rails secret` in a separate tab/window)
+- Builds the database
+- Populates the `licenses` table
+- Populates the `metadata_standards` table
+- Populates the `research_domains` table
+- Clears any existing Rails cache and restarts the server (if applicable)
+- Provides instructions on how to populate the `repositories` and `registry_orgs` tables
 
-1. Run `EDITOR=vim bin/rails credentials:edit` (use you favorite editor here if you don't like vim - see the Rails docs for more info)
-2. Copy / paste the contents of config/credentials.yml.example into the editor
-3. Modify the values (the DB credentials, secret_key_base and devise secret/pepper are the most important at this point). You can always run the above command again to make additional modifications
-4. This will generate a config/master.key and config/credentials.yml.enc file
+We highly recommend that you review the sample files mentioned above once the setup script has completed. Make any changes you find necessary (e.g. administrator email). 
 
-### Setup the application:
+The DMPTool uses the [AnywayConfig gem](https://github.com/palkan/anyway_config) to help manage configuration settings. This gem loads configuration options in a cascading hierarchy. For example a value in `config/dmproadmap.yml` will be overwritten if the same value also exists in the Rails credentials file. The gem uses the following hierarchy (where values are overridden left to right):
+`config/dmproadmap.yml -> credentials.yml.enc -> ENV (or .env file)`
 
-1. Run `cp ./.env.sample ./.env` unless you already have your own version of this file in place
-2. Run `cp ./config/dmproadmap.yml.example ./config/dmproadmap.yml` unless your own version of this file in place
-3. Review the contents of these two files and update as needed
-4. Run `bin/rails db:setup RAILS_ENV=development`. Note that this will create a development DB and a corresponding test DB. It will fail if the DB already exists. If you want to start with a clean DB the run `bin/rails db:drop RAILS_ENV=development` to drop the DB before running `db:setup`. If you do not want to keep your existing DB then run `bin/rails db:migrate RAILS_ENV=development` to apply changes made to the DB since you created it.
-5. Run `rails server` to start the application
-6. Visit http://localhost:3000 in a browser to verify that the site is working
-7. Log in as the default super admin account: using the email+password option (default is: 'super_admin@example.com'+'password123')
-8. Go to the 'Edit Profile' page and change your email and password to something more secure
+This allows us to set default values and then override them for a specific environment.
 
-If you will be enabling any of the maDMP / Networked DMP features in the `config/dmproadmap.yml` file, you may also want to run the following Rake tasks depending on which features you enable:
-- To allow users to specify their research domain run `bin/rails external_api:add_field_of_science_to_research_domains`. Which will populate the `research_domains` table with the Field of Science categories defined by DataCite.
-- To allow users to specify their license for a research output run `bin/rails external_api:load_spdx_licenses`. Which will populate the `licenses` table with data from SPDX Database.
-- To allow users to specify their metadata standards for a research output run `bin/rails external_api:load_rdamsc_standards`. Which will populate the `metadata_standards` table with data from RDA Metadata Standards Catalog.
-- To allow users to specify their intended repositories for a research output run `bin/rails external_api:load_re3data_repos`. Which will populate the `repositories` table with data from Re3data.
+If you need help determining where a particular configuration option is being set, you can run `bin/rails config:trace` which will return all of the config settings along with their location. For example:
+```
+  {"server_host"=>
+    {:value=>"http://localhost:3000", :source=>{:type=>:env, :key=>"DMPROADMAP_SERVER_HOST"}},
+ "port"=>
+    {:value=>"3000", :source=>{:type=>:yml, :path=>"config/dmproadmap.yml"}},
+```
+
+If you need to dit your credentials file after the setup script finishes, you can run `EDITOR=vim bin/rails credentials:edit`
+
+Once you're happy with the configuration files, you can start the Rails server and verify that the application is up and running:
+- Run rails server to start the application
+- Visit http://localhost:3000/ in a browser to verify that the site is working
+- Log in as the default super admin account: using the email+password option (default is: '[super_admin@example.com](mailto:super_admin@example.com)'+'password123')
+- Go to the 'Edit Profile' page and change your email and password to something more secure
 
 ## Post Installation
 You should perform the following tasks prior to deploying the system on a server that is accessible to the web:
