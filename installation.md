@@ -35,7 +35,6 @@ The installation will walk you through the process of setting up your DMPTool ap
 - Install bundler
 - Install all of the Ruby gem dependencies
 - Install all of the JS dependencies
-- Copy in the sample `config/database.yam`, `config/initializers/wicked_pdf.rb` and `config/initializers/contact_us.rb` files
 - Copies over a sample `.env` file and opens it in an editor window (vim for OSX and Linux). You should update the entries, and then save and close in order for the setup script to continue (to generate new secrets, you can run `rails secret` in a separate tab/window)
 - Copies over the sample encrypted Rails credentials file and opens an editor window (vim for OSX and linux). You should update the entries, and then save and close in order for the setup script to continue (to generate new secrets, you can run `rails secret` in a separate tab/window)
 - Builds the database
