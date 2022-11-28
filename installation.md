@@ -25,7 +25,7 @@ You may also find the following resources useful:
 
 ## Installation
 
-### Fork the repository and then clone it onto your server
+### Fork the repository and then clone it
 
 We advise that you create a fork of this repository where you can store your local customization and branding. Then clone that fork instead of cloning this repository directly.
 
