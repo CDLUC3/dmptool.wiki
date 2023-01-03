@@ -15,7 +15,7 @@
 ### Enabling Shibboleth (institutional single sign-on)
 
 ## SSO
-[Participating institutions](https://dmptool.org/about_us) can enable SSO authentication for their users. The setup involves coordination between your institution's Identity and Access Management team and the DMPTool's administrators. Please refer to the sections below for details on your specific configuration.
+[Participating institutions](https://dmptool.org/about_us) can enable SSO authentication for their users. Please note: it is NOT required to enable SSO for participation with the DMPTool. The setup involves coordination between your institution's Identity and Access Management team and the DMPTool's administrators. Please refer to the sections below for details on your specific configuration.
 
 ****We currently only support integrations with institutions that are members of the [InCommon Federation](https://www.incommon.org/community-organizations/) or [eduGAIN](https://technical.edugain.org/metadata).****
 
