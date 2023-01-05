@@ -1,3 +1,5 @@
+## As of January 2023, this feature is no longer functioning due to a change in the Google Analytics model. If this is a feature your institution utilizes or plans to utilize, please [reach out](dmptool@ucop.edu) to us and let us know the priority. 
+
 Google Analytics can be used to track DMPTool access statistics for your institution. Typical audience statistics retrieved by Google Analytics include: number of sessions, users, average session duration, and pageviews, as well as detailed technical information about your users.
 
 Follow the directions provided below to add a Google Analytics tracking code to your organizational profile on DMPTool. As soon as you do so, all access to DMPTool from users based at your institution will be collected by Google Analytics and available via the Google Analytics application. 
