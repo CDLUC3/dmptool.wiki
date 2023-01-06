@@ -30,7 +30,7 @@ You can also create additional sections with questions that will appear at the e
 ***
 
 ### Transfer customizations
-When a funder template is updated by a DMPTool Administrator, any customizations you create must be transferred to the new version of the template. You will see a notice in the Templates list that the funder template has changed since you customized it. Click the link in the Actions menu to "Transfer customization."
+When a funder template is updated by a DMPTool Administrator, any customizations you create must be transferred to the new version of the template. You will see a notice in the Templates list that the funder template has changed since you customized it. Click the link in the Actions menu to "Transfer customization." Please see the screenshots below showing the two steps required to transfer customizations. 
 
 This is a good opportunity to review your customizations to make sure everything is still relevant. The funder may have changed questions or sections so examples, guidance, or additional sections may need revision. Once you are satisfied that everything is in order, click "Publish" in the Actions menu so the customizations will appear on the funder template.
 
