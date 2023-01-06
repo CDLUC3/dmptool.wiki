@@ -33,5 +33,11 @@ You can also create additional sections with questions that will appear at the e
 When a funder template is updated by a DMPTool Administrator, any customizations you create must be transferred to the new version of the template. You will see a notice in the Templates list that the funder template has changed since you customized it. Click the link in the Actions menu to "Transfer customization."
 
 This is a good opportunity to review your customizations to make sure everything is still relevant. The funder may have changed questions or sections so examples, guidance, or additional sections may need revision. Once you are satisfied that everything is in order, click "Publish" in the Actions menu so the customizations will appear on the funder template.
+
+**Step 1: Transfer Customizations**
 ![Screenshot of the customized templates list and the indicators that specify that the funder has updated the template](https://github.com/CDLUC3/dmp/raw/master/docs/screenshots/transfer-customization.png?raw=true)
+
+**Step 2: Publish Customizations**
+<img width="1378" alt="Screen Shot 2023-01-06 at 10 05 12 AM" src="https://user-images.githubusercontent.com/27511575/211071990-60ee6fc5-bca3-4e1c-bf84-39a746d195d8.png">
+
 
