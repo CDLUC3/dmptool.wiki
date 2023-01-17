@@ -1,5 +1,7 @@
 ### Index
 
+[Video tutorial on how to customize funder templates](https://www.youtube.com/watch?v=-cCsLioCuU4&ab_channel=DMPTool)
+
 [Add customizations](#add-customizations)
 
 [Add sections](#add-sections)
