@@ -85,5 +85,3 @@ Megan O'Donnell, Data Services Librarian, Iowa State University
 Reid Otsuji, Data Curation Specialist Librarian University of California, San Diego
 
 Nick Ruhs, PhD, STEM Data & Research Librarian, Florida State University
-
-Anna Sackmann, Science Data & Engineering Librarian, University of California, Berkeley
