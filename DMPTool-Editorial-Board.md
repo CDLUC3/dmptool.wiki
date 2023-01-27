@@ -3,6 +3,12 @@ The DMPTool Editorial Board works to ensure the tool provides current informatio
 ***
 
 ### Meeting Materials
+
+## 2023 Meetings
+[January 2023 Meeting Slide Deck](https://docs.google.com/presentation/d/1aareYoR4T0K4X2AcRkrFFaOBKb2JrKbd36y7Cwg6LAM/edit#slide=id.g8a533778a5_2_75)
+
+[January 2023 Meeting Notes](https://docs.google.com/document/d/1U2dY5QXiuw-POSkeOoTHQUcI6eD31srukbTCGq5ieTU/edit)
+
 ## 2022 Meetings 
 [March 2022 Meeting Slide Deck](https://docs.google.com/presentation/d/1m_zz4PYpfWObH6tSyeOFjSbwcrw98DNzJMbwteueVpY/edit?usp=sharing)
 
