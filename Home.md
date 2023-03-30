@@ -8,7 +8,9 @@
 
 ### [Translations](translations)
 
-### [Single Sign On (SSO)](https://github.com/CDLUC3/dmptool/tree/main/docs/sso)
+### [Enabling Single Sign On (SSO) for your institution](https://github.com/CDLUC3/dmptool/tree/main/docs/sso)
+
+### [Setting up SSO for your own instance of the DMPTool](Setting-up-SSO-for-your-instance-of-the-DMPTool)
 
 ### [Installation](installation)
 
