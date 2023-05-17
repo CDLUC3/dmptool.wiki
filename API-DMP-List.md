@@ -11,6 +11,8 @@ The DMPs that will be returned relies largely on the access scenario you are usi
 - _Protected_ access (using `grant_type=authorization_code`):
   1. Returns the full list of "published" DMPs (those that have been assigned a DMP ID) owned by the authorized user.
 
+**Note:** Plans are only available via the API if they are NOT designated as a "mock project for testing, practice, or educational purposes" on the Project Details tab and at least 50% of the questions have been answered. 
+
 You may include an `scope` flag in the request that will accept a value of `mine`, `public` or `both` (`mine` is the default). This flag is only applicable to the _standard_ access mode. The different flag options will return: 
 - `mine` - The DMPs outlined above based on your role within the DMPTool
 - `public` - All publicly visible DMPs. See the [DMPTool's public plans](https://dmptool.org/public_plans) for examples
