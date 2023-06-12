@@ -6,7 +6,7 @@
 
 [Add sections](#add-sections)
 
-[Customize the Research Outputs tab](#Customize the Research Outputs tab)
+[Customize the Research Outputs tab](#Customize-the-Research-Outputs-tab)
 
 [Transfer customizations](#transfer-customizations)
 
