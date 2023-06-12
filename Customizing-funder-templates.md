@@ -40,6 +40,8 @@ There are several ways the Research Outputs tab can be customized by DMPTool adm
 
 1. **Customize Research Output Types**: The Research Outputs tab offers a standard list of output types. To provide more flexibility, administrators can customize this list based on the needs of their specific research areas.
 
+![ResearchOutputTypesCusomization](https://github.com/CDLUC3/dmptool/assets/27511575/b20e2a92-db8f-4cf9-b67b-8a900079f181)
+
 2. **Customize Available Repositories**: The current list of nearly 3,500 repository entries can be overwhelming for researchers. This feature allows administrators to refine this list, helping guide researchers toward specific repositories as mandated by funders or institutional requirements. Additionally, DMPTool administrators can add descriptive text to the repository that provides additional information to help researchers select or utilize these resources. 
 
 3. **Customize Metadata Standards and License Types**: In the same vein as repository customization, this update allows for the customization of metadata standards and license types. 
