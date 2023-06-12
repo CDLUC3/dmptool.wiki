@@ -6,6 +6,8 @@
 
 [Add sections](#add-sections)
 
+[Customize the Research Outputs tab](#research-outputs)
+
 [Transfer customizations](#transfer-customizations)
 
 ***
@@ -30,6 +32,26 @@ You can also create additional sections with questions that will appear at the e
 ![Screenshot of the add section button when customizing a template](https://github.com/CDLUC3/dmp/raw/master/docs/screenshots/add-section.png?raw=true)
 
 ***
+
+### Customize the Research Outputs tab
+The Research Outputs tab is the section of the DMP where researchers can define and describe the specific outputs generated during their research. The fields included in this section are commonly asked by funders and provide a structured record with controlled vocabularies and PIDs whenever possible. 
+
+There are several ways the Research Outputs tab can be customized by DMPTool administrators. Customization is available for existing templates within the DMPTool and new templates created by DMPTool administrators. 
+
+1. **Customize Research Output Types**: The Research Outputs tab offers a standard list of output types. To provide more flexibility, administrators can customize this list based on the needs of their specific research areas.
+
+2. **Customize Available Repositories**: The current list of nearly 3,500 repository entries can be overwhelming for researchers. This feature allows administrators to refine this list, helping guide researchers toward specific repositories as mandated by funders or institutional requirements. Additionally, DMPTool administrators can add descriptive text to the repository that provides additional information to help researchers select or utilize these resources. 
+
+3. **Customize Metadata Standards and License Types**: In the same vein as repository customization, this update allows for the customization of metadata standards and license types. 
+
+4.  **Tooltips**: Allow administrators to provide additional guidance for repositories, metadata standards, and licenses. This text will be displayed as a tooltip to the researcher, enhancing the clarity of information.
+
+5. **Define Custom Repositories**: Administrators can now define their preferred repositories. This feature allows admins to record the name, description, and homepage URL of custom repositories.
+
+6.  **Disable the Research Outputs Tab**: DMPTool Administrators can disable the Research Outputs tab. Toggling the Research Outputs tab to off will remove this tab from all newly created plans utilizing this template. 
+
+![DisableResearchOutputsTab](https://github.com/CDLUC3/dmptool/assets/27511575/4e0cf52f-ad8f-4cd5-81e8-a5fd048f156f)
+
 
 ### Transfer customizations
 When a funder template is updated by a DMPTool Administrator, any customizations you create must be transferred to the new version of the template. You will see a notice in the Templates list that the funder template has changed since you customized it. Click the link in the Actions menu to "Transfer customization." Please see the screenshots below showing the two steps required to transfer customizations. 
