@@ -42,15 +42,15 @@ There are several ways the Research Outputs tab can be customized by DMPTool adm
 
 ![ResearchOutputTypesCusomization](https://github.com/CDLUC3/dmptool/assets/27511575/b20e2a92-db8f-4cf9-b67b-8a900079f181)
 
-2. **Customize Available Repositories**: The current list of nearly 3,500 repository entries can be overwhelming for researchers. This feature allows administrators to refine this list, helping guide researchers toward specific repositories as mandated by funders or institutional requirements. Additionally, DMPTool administrators can add descriptive text to the repository that provides additional information to help researchers select or utilize these resources. 
+2. **Customize Available Repositories**: The current list of nearly 3,500 repository entries can be overwhelming for researchers. This feature allows administrators to refine this list, helping guide researchers toward specific repositories as mandated by funders or institutional requirements. Administrators can also define custom repositories not currently included in the DMPTool. Additionally, DMPTool administrators can add descriptive text to the repository that provides additional information to help researchers select or utilize these resources. 
+![Create Customized Repositories ](https://github.com/CDLUC3/dmptool/assets/1204467/d15ddc9f-0e89-42c5-84a4-52390dbfc8e8)
 
 3. **Customize Metadata Standards and License Types**: In the same vein as repository customization, this update allows for the customization of metadata standards and license types. 
+![Preferred metadata standards](https://github.com/CDLUC3/dmptool/assets/1204467/090cda23-5ffa-4a90-9514-f69f05ad0634)
 
 4.  **Tooltips**: Allow administrators to provide additional guidance for repositories, metadata standards, and licenses. This text will be displayed as a tooltip to the researcher, enhancing the clarity of information.
 
-5. **Define Custom Repositories**: Administrators can now define their preferred repositories. This feature allows admins to record the name, description, and homepage URL of custom repositories.
-
-6.  **Disable the Research Outputs Tab**: DMPTool Administrators can disable the Research Outputs tab. Toggling the Research Outputs tab to off will remove this tab from all newly created plans utilizing this template. 
+5.  **Disable the Research Outputs Tab**: DMPTool Administrators can disable the Research Outputs tab. Toggling the Research Outputs tab to off will remove this tab from all newly created plans utilizing this template. 
 
 ![DisableResearchOutputsTab](https://github.com/CDLUC3/dmptool/assets/27511575/4e0cf52f-ad8f-4cd5-81e8-a5fd048f156f)
 
