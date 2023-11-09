@@ -59,10 +59,10 @@ If you need help determining where a particular configuration option is being se
     {:value=>"3000", :source=>{:type=>:yml, :path=>"config/dmproadmap.yml"}},
 ```
 
-If you need to dit your credentials file after the setup script finishes, you can run `EDITOR=vim bin/rails credentials:edit`
+If you need to edit your credentials file after the setup script finishes, you can run `EDITOR=vim bin/rails credentials:edit`
 
 Once you're happy with the configuration files, you can start the Rails server and verify that the application is up and running:
-- Run rails server to start the application
+- Run `bin/dev` to start the application
 - Visit http://localhost:3000/ in a browser to verify that the site is working
 - Log in as the default super admin account: using the email+password option (default is: '[super_admin@example.com](mailto:super_admin@example.com)'+'password123')
 - Go to the 'Edit Profile' page and change your email and password to something more secure
