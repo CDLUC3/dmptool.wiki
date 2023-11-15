@@ -4,8 +4,11 @@ This feature allows users to upload data management and sharing plans (DMSPs) to
 
 **Instructions**
 1. Upload a PDF version of the plan. The file can be up to 1MB in size.
+![Upload PDF version of the plan](https://github.com/CDLUC3/dmptool/blob/main/docs/screenshots/upload_plans_step1.png)
 
-2. Add Plan Details: If grant information is provided, the application will automatically populate basic details like the grant title, funding organization, and dates.
+2. Add Project Details: If grant information is provided, the application will automatically populate basic details like the grant title, funding organization, and dates.
+![Add project details](https://github.com/CDLUC3/dmptool/blob/main/docs/screenshots/upload_plans_step2.png)
+![Connect the funder to the project](https://github.com/CDLUC3/dmptool/blob/main/docs/screenshots/upload_plans_step3.png)
 
 3. Add Research Outputs (optional): Describe any research outputs generated from this project, such as publications, datasets, software, etc. This helps demonstrate research impact and is often required by funders. Adding outputs also helps administrators with resource planning and allocation.
 
