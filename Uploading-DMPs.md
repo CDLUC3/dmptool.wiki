@@ -1,7 +1,11 @@
-Users can upload data management and sharing plans (DMSPs) to the application. Uploading a plan assigns it a unique DMP-ID and allows tracking of research outputs associated with the work described in the plan.
+This feature is currently in beta testing and is only available for select institutions. If you want to work with this, please [contact us](https://dmptool.org/contact-us).
+
+This feature allows users to upload data management and sharing plans (DMSPs) to the application. Uploading a plan assigns it a unique DMP-ID and allows tracking of research outputs associated with the work described in the plan.
 
 **Instructions **
 1. Upload a PDF version of the plan. The file can be up to 1MB in size.
+
+
 
 
 
