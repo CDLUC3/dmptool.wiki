@@ -19,3 +19,7 @@
 ### [Developer guide](https://github.com/DMPRoadmap/roadmap/wiki/Developer-guide)
 
 ### [Go to the DMPTool](http://dmptool.org/)
+
+***
+
+### [MAP Pilot Project: DMSP Upload Instructions](Upload Instructions)
