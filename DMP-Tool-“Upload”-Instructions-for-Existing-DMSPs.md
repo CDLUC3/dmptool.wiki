@@ -1,6 +1,6 @@
 _**1. Log in to the STAGING DMP Tool at [https://dmptool-stg.cdlib.org/](https://dmptool-stg.cdlib.org/), select “Upload Plan” from the top menu.**_
 
-> ![Screenshot 2024-03-07 at 10 38 45 AM](https://github.com/CDLUC3/dmptool/assets/84808621/4b1b2150-98bf-4579-992d-d96a79c52937)
+> ![1](https://github.com/CDLUC3/dmptool/assets/84808621/b8f75342-15c0-4e98-beb0-c04e24f7b689)
 
 
 _**2. To upload a plan into the system and begin a new electronic DSMP, select the “Add Plan” button.**_
@@ -9,7 +9,7 @@ a. Note this webpage shows a table of uploaded DMSPs to which you have access an
 
 b. From here, you can also choose to edit an incomplete DSMP by clicking on the “Update” link in the table record.
 
-> ![Screenshot 2024-03-07 at 11 30 44 AM](https://github.com/CDLUC3/dmptool/assets/84808621/1b1f675c-b2e2-4fb3-b7da-36376a6f623c)
+> ![2](https://github.com/CDLUC3/dmptool/assets/84808621/13ed73cc-3e90-4c5b-9d56-be7b6bc84882)
 
 
 _**3. New Plan**_
@@ -20,7 +20,7 @@ b. Click the “Choose File” button and select the DMSP to upload. The file mu
 
 c. Click on “Save & Continue.”
 
-> ![Screenshot 2024-03-07 at 2 49 47 PM](https://github.com/CDLUC3/dmptool/assets/84808621/a86ae24c-c828-4afe-b79c-85d2c3d4eeca)
+> ![3](https://github.com/CDLUC3/dmptool/assets/84808621/155a00f1-81c6-462b-90ee-73cbc09e686a)
 
 
 _**4. Funder**_
@@ -31,7 +31,7 @@ b. If yes, begin searching for it by typing the funder name and then select it f
 
 c. Click on “Save & Continue.”
 
-> ![Screenshot 2024-03-07 at 3 00 06 PM](https://github.com/CDLUC3/dmptool/assets/84808621/f1a15d90-427f-4a40-9dd7-41ba0ed637e6)
+> ![4](https://github.com/CDLUC3/dmptool/assets/84808621/4ccb4410-67a2-494b-a957-1d5ab3ec74ba)
 
 
 _**5. Enter as much metadata as you have available for the project to enable the potential for future updates via system integrations. Important fields include:**_
@@ -48,7 +48,7 @@ e. As metadata is entered into these fields, search results begin to appear at t
 
 f. Click on “Save & Continue” at the bottom when ready.
 
-> ![Screenshot 2024-03-07 at 3 36 26 PM](https://github.com/CDLUC3/dmptool/assets/84808621/7f87c8e8-9a91-4cbd-a8b9-c5e8e8470fc3)
+> ![5](https://github.com/CDLUC3/dmptool/assets/84808621/f435411c-049e-4d26-9973-9e67b188b851)
 
 
 _**6. With the project selection in step 6e, project details are completed automatically in the next sections via the funder’s API.**_
@@ -59,7 +59,7 @@ b. If any information is missing, click the “Unlock & Edit” button to update
 
 c. Click on “Save & Continue” at the bottom when ready.
 
-> ![Screenshot 2024-03-07 at 3 54 28 PM](https://github.com/CDLUC3/dmptool/assets/84808621/be3dc42e-1d38-43e4-94ab-d68346007f5e)
+> ![6](https://github.com/CDLUC3/dmptool/assets/84808621/ec756dee-2e31-4ce0-9ba1-18fed5fb53a8)
 
 
 _**7. The next webpage shows the plan outline of sections and their completion status.**_
@@ -68,16 +68,16 @@ a. Select “Contributors” and add additional project members if applicable.
 
 b. If required information is missing for the project’s primary contact, you will be asked to provide it here.
 
-c. Click “Save & Continue.”
+c. Click “Save & Continue” when done adding members.
 
-> ![Screenshot 2024-03-07 at 4 19 03 PM](https://github.com/CDLUC3/dmptool/assets/84808621/8b88ff21-35c5-4c40-83fc-38fd00114a22)
+> ![7](https://github.com/CDLUC3/dmptool/assets/84808621/e2e7ee3a-ccce-4e8e-8854-4859d760685f)
 
 
 d. Select “Research Outputs” and add details about expected (or completed) outputs from the project.
 
 e. Click “Save & Continue.”
 
-> ![Screenshot 2024-03-07 at 4 11 55 PM](https://github.com/CDLUC3/dmptool/assets/84808621/0f77b683-d8c4-47c3-acb2-c26be09cf17f)
+> ![7b](https://github.com/CDLUC3/dmptool/assets/84808621/5842f83f-6004-4e88-9f11-c9a6e2476512)
 
 
 _**8. When all sections are completed to your satisfaction, finish the plan outline webpage.**_
@@ -88,7 +88,7 @@ b. Register the plan and obtain a permanent identifier, or PID, by selecting one
 
 c. “Return to Dashboard” allows you to exit the plan with all data saved, but the DMSP is not registered until one of the registration options is completed. It will return you to the Uploads table.
 
-> ![Screenshot 2024-03-07 at 4 30 01 PM](https://github.com/CDLUC3/dmptool/assets/84808621/7efe8f7f-6aa9-44bf-b52f-a98cdfe0efa0)
+> ![8](https://github.com/CDLUC3/dmptool/assets/84808621/18a96200-1de5-4323-9aec-fa8fd44a4b80)
 
 
 _**9. In the coming weeks, the DMSP’s DOI will be viewable in the “Uploads” table, along with potential research outputs that are identified for the project. A workflow to manually review and confirm that the outputs are related will be available soon.**_
