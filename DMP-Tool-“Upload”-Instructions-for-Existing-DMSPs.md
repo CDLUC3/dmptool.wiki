@@ -91,13 +91,16 @@ c. “Return to Dashboard” allows you to exit the plan with all data saved, bu
 > ![Screenshot 2024-03-07 at 4 30 01 PM](https://github.com/CDLUC3/dmptool/assets/84808621/7efe8f7f-6aa9-44bf-b52f-a98cdfe0efa0)
 
 
-_**9. In the coming weeks, the DMSP’s DOI will be viewable in the “Uploads” table, along with potential research outputs that are identified for the project. A workflow to manually review and confirm that the outputs are related will be available soon.
+_**9. In the coming weeks, the DMSP’s DOI will be viewable in the “Uploads” table, along with potential research outputs that are identified for the project. A workflow to manually review and confirm that the outputs are related will be available soon.**_
 
 # Testing Notes
 
 As you test the upload of an existing DMSP and provide feedback, please keep the goals of the pilot in mind:
+
 _* Testing DMSP upload functionality_
+
 _* Testing the connection of existing plans to eventual research outputs_
+
 _* Testing potential workflows at your institution_
 
 Development of the DMP Tool occurs in 2-week sprints and will prioritize work based on the pilot feedback. Therefore, we encourage you to spread out testing of the upload feature, as changes and improvements will be made throughout the pilot.
