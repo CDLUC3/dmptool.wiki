@@ -22,4 +22,4 @@
 
 ***
 
-### [MAP Pilot Project: DMSP Upload Instructions](Upload Instructions)
+### [MAP Pilot Project: DMSP Upload Instructions](https://github.com/CDLUC3/dmptool/wiki/Upload-Instructions)
