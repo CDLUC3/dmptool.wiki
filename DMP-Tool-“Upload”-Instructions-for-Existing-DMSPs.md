@@ -1,4 +1,4 @@
-_**1. Log in to the [https://dmptool.org/](DMP Tool), select “Upload Plan” from the top menu.**_
+_**1. Log in to the [DMP Tool]([https://dmptool.org/]), select “Upload Plan” from the top menu.**_
 
 > ![1](https://github.com/CDLUC3/dmptool/assets/84808621/b8f75342-15c0-4e98-beb0-c04e24f7b689)
 
