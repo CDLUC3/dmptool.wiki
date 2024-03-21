@@ -84,14 +84,14 @@ _**8. When all sections are completed to your satisfaction, finish the plan outl
 
 a. Set the visibility as “Private” or “Public” via the radio-button control.
 
-b. Register the plan and obtain a permanent identifier, or PID, by selecting one of two registration options.
+b. Register the plan and obtain a DMP ID by selecting one of two registration options.
 
 c. “Return to Dashboard” allows you to exit the plan with all data saved, but the DMSP is not registered until one of the registration options is completed. It will return you to the Uploads table.
 
 > ![8](https://github.com/CDLUC3/dmptool/assets/84808621/18a96200-1de5-4323-9aec-fa8fd44a4b80)
 
 
-_**9. In the coming weeks, the DMSP’s DOI will be viewable in the “Uploads” table, along with potential research outputs that are identified for the project. A workflow to manually review and confirm that the outputs are related will be available soon.**_
+_**9. In the coming weeks, the plan's DMP ID will be viewable in the “Uploads” table, along with potential research outputs that are identified for the project. A workflow to manually review and confirm that the outputs are related will be available soon.**_
 
 # Testing Notes
 
