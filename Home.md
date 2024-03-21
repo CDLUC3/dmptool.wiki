@@ -20,4 +20,4 @@
 
 ### [Go to the DMPTool](http://dmptool.org/)
 
-### [MAP Pilot Project: DMSP Upload Instructions](https://github.com/CDLUC3/dmptool/wiki/Upload-Instructions)
+### [MAP Pilot Project: DMSP Upload Instructions](https://github.com/CDLUC3/dmptool/wiki/DMP-Tool-%E2%80%9CUpload%E2%80%9D-Instructions-for-Existing-DMSPs)
