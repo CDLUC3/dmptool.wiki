@@ -9,7 +9,7 @@ a. Note this webpage shows a table of uploaded DMSP projects to which you have a
 
 b. From here, you can also choose to edit an incomplete DSMP by clicking on the “Update” link in the table record.
 
-> ![2new](https://github.com/CDLUC3/dmptool/assets/84808621/2121020f-142e-48a0-a39e-c133a8e9afc7)
+> ![2new](https://github.com/CDLUC3/dmptool/assets/84808621/fae5531f-c255-42f3-8254-2257a7148b14)
 
 
 _**3. New Plan**_
