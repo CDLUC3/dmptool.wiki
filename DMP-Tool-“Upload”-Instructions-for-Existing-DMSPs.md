@@ -5,9 +5,9 @@ _**1. Log in to the [DMP Tool](https://dmptool.org/), select “Upload Plan” f
 
 _**2. To upload a plan into the system and begin a new electronic DMSP, select the “Add Plan” button.**_
 
-a. Note this webpage shows a table of uploaded DMSP projects to which you have access and their completion status.
+a. Note this dashboard shows a table of uploaded DMSP projects to which you have access and their completion status.
 
-b. From here, you can also choose to edit an incomplete DMSP by clicking on the “Update” link in the table record.
+b. From here, you can also choose to edit an incomplete DMSP by clicking on the “Update” link in the table.
 
 > ![2new](https://github.com/CDLUC3/dmptool/assets/84808621/fae5531f-c255-42f3-8254-2257a7148b14)
 
@@ -34,7 +34,7 @@ c. Click on “Save & Continue.”
 > ![4](https://github.com/CDLUC3/dmptool/assets/84808621/4ccb4410-67a2-494b-a957-1d5ab3ec74ba)
 
 
-_**5. Enter as much metadata as you have available for the project to enable the potential for future updates via system integrations. Important fields include:**_
+_**5. Enter as much metadata as you have available for the project. The fields include:**_
 
 a. Project Number or ID. This is the unique identifier the funder has assigned to your project. This information is typically found in grant award notices, and is usually can be found in public notices on funder websites, etc.
 
@@ -62,7 +62,7 @@ c. Click on “Save & Continue” at the bottom when ready.
 > ![6](https://github.com/CDLUC3/dmptool/assets/84808621/ec756dee-2e31-4ce0-9ba1-18fed5fb53a8)
 
 
-_**7. The next webpage shows the plan outline of sections and their completion status.**_
+_**7. The next page shows the plan outline of sections and their completion status.**_
 
 a. Select “Contributors” and add additional project members if applicable.
 
