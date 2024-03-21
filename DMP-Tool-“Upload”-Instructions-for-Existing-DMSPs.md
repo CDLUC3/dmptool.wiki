@@ -5,11 +5,11 @@ _**1. Log in to the [DMP Tool](https://dmptool.org/), select “Upload Plan” f
 
 _**2. To upload a plan into the system and begin a new electronic DSMP, select the “Add Plan” button.**_
 
-a. Note this webpage shows a table of uploaded DMSPs to which you have access and their completion status.
+a. Note this webpage shows a table of uploaded DMSP projects to which you have access and their completion status.
 
 b. From here, you can also choose to edit an incomplete DSMP by clicking on the “Update” link in the table record.
 
-> ![2](https://github.com/CDLUC3/dmptool/assets/84808621/13ed73cc-3e90-4c5b-9d56-be7b6bc84882)
+> ![2new](https://github.com/CDLUC3/dmptool/assets/84808621/2121020f-142e-48a0-a39e-c133a8e9afc7)
 
 
 _**3. New Plan**_
