@@ -64,7 +64,7 @@ c. Click on “Save & Continue” at the bottom when ready.
 
 _**7. The next page shows the plan outline of sections and their completion status.**_
 
-a. Select “Contributors” and add additional project members if applicable.
+a. Select “Contributors” and add additional project members if applicable. Please include their ORCIDs, if known.
 
 b. If required information is missing for the project’s primary contact, you will be asked to provide it here. Note the PI must always be listed in this section.
 
@@ -75,9 +75,11 @@ c. Click “Save & Continue” when done adding members.
 
 d. Select “Research Outputs” and add details about expected (or completed) outputs from the project.
 
-e. Important: only list outputs that are detailed within the DMSP, such as datasets, code, software, etc. Do not include research articles published on the study, as these are not part of the DMSP.
+e. Important: only list outputs that are detailed within the DMSP, such as datasets, code, software, etc. Do not include research articles published on the study, as these are not considered to be part of the DMSP.
 
-f. Click “Save & Continue.”
+f. Under 'repository,' select one of the listed repositories, and only enter new text if the repository is not included. For 'url,' enter the url of the repository itself (not the specific DOI for the output).
+
+g. Click “Save & Continue.”
 
 > ![7b](https://github.com/CDLUC3/dmptool/assets/84808621/5842f83f-6004-4e88-9f11-c9a6e2476512)
 
