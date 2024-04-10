@@ -64,7 +64,7 @@ c. Click on “Save & Continue” at the bottom when ready.
 
 _**7. The next page shows the plan outline of sections and their completion status.**_
 
-a. Select “Contributors” and add additional project members if applicable. Please include their ORCIDs, if known.
+a. Select “Contributors” and add additional project members if applicable (you can enter metadata such as ORCIDs, but this is not required).
 
 b. If required information is missing for the project’s primary contact, you will be asked to provide it here. Note the PI must always be listed in this section.
 
@@ -95,7 +95,7 @@ c. “Return to Dashboard” allows you to exit the plan with all data saved, bu
 > ![8](https://github.com/CDLUC3/dmptool/assets/84808621/18a96200-1de5-4323-9aec-fa8fd44a4b80)
 
 
-_**9. In the coming weeks, the plan's DMP ID will be viewable in the “Uploads” table, along with potential research outputs that are identified for the project. A workflow to manually review and confirm that the outputs are related will be available soon.**_
+_**9. The plan's DMP ID will be viewable in the “Pilot Upload Projects” table, with a status of "Registered," within a few hours. In the coming weeks, potential research outputs that are identified for the project will be shown, along with a workflow to manually review and confirm whether the outputs are related.**_
 
 # Testing Notes
 
