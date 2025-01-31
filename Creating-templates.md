@@ -1,6 +1,6 @@
 ### Index
 
-[Watch a video tutorial about creating a new template with the DMPTool](https://youtu.be/l33LXflouzA)
+[Watch a video tutorial about creating a new template with the DMP Tool](https://youtu.be/l33LXflouzA)
 
 [Create a template](#create-a-template)
 
@@ -20,7 +20,7 @@
 Select "Templates" from the Admin features dropdown menu. If you want to create an organizational template for a Data Management Plan, click the "Create template" button. You can create multiple templates depending on your local needs. Organizational template(s) will be presented to users within your organization (or other researchers who choose your organization in the create plan wizard) when they check the box on the create plan wizard "No funder associated with this plan." If you want to add questions to funder templates use the "Customize template" options in the second tab (and see instructions for [Customizing funder templates](customizing-funder-templates).
 ![Screenshot of the organization templates page](https://github.com/CDLUC3/dmp/raw/master/docs/screenshots/create-a-template.png?raw=true)
 
-Template details: Enter a title for the template and optional description. We recommend not using "template" in the title as this will result in redundant use of the term where automated messages appear throughout the DMPTool.
+Template details: Enter a title for the template and optional description. We recommend not using "template" in the title as this will result in redundant use of the term where automated messages appear throughout the DMP Tool.
 ![Screenshot of the template details page](https://github.com/CDLUC3/dmp/raw/master/docs/screenshots/create-template-details-1.png?raw=true)
 
 ***
