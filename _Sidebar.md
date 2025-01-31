@@ -1,7 +1,7 @@
 [Home](home)
 
 [Help for administrators](help-for-administrators)
-  1. [Setting up the DMPTool](setting-up-the-dmptool)
+  1. [Setting up the DMP Tool](setting-up-the-dmptool)
   2. [Creating guidance](creating-guidance)
   3. [Customizing funder templates](customizing-funder-templates)
   4. [Creating templates](creating-templates)
