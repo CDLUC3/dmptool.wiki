@@ -1,16 +1,16 @@
-![DMPTool logo](https://github.com/CDLUC3/dmp/raw/master/docs/logos/DMPTool_logo_blue.png)
+![DMP Tool logo](https://github.com/CDLUC3/dmp/raw/master/docs/logos/DMPTool_logo_blue.png)
 
-### [Help for DMPTool Administrators](help-for-administrators)
+### [Help for DMP Tool Administrators](help-for-administrators)
 
 ### [DMP IDs and Networked Data Management Plans](DMP-IDs-and-Networked-Data-Management-Plans-(maDMPs))
 
-### [DMPTool Editorial Board](DMPTool-Editorial-Board)
+### [DMP Tool Editorial Board](DMPTool-Editorial-Board)
 
 ### [Translations](translations)
 
 ### [Enabling Single Sign On (SSO) for your institution](https://github.com/CDLUC3/dmptool/tree/main/docs/sso)
 
-### [Setting up SSO for your own instance of the DMPTool](Setting-up-SSO-for-your-instance-of-the-DMPTool)
+### [Setting up SSO for your own instance of the DMP Tool](Setting-up-SSO-for-your-instance-of-the-DMPTool)
 
 ### [Installation](installation)
 
@@ -18,6 +18,6 @@
 
 ### [Developer guide](https://github.com/DMPRoadmap/roadmap/wiki/Developer-guide)
 
-### [Go to the DMPTool](http://dmptool.org/)
+### [Go to the DMP Tool](http://dmptool.org/)
 
 ### [MAP Pilot Project: DMSP Upload Instructions](https://github.com/CDLUC3/dmptool/wiki/DMP-Tool-%E2%80%9CUpload%E2%80%9D-Instructions-for-Existing-DMSPs)
