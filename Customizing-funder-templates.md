@@ -36,13 +36,13 @@ You can also create additional sections with questions that will appear at the e
 ### Customize the Research Outputs tab
 The Research Outputs tab is the section of the DMP where researchers can define and describe the specific outputs generated during their research. The fields included in this section are commonly asked by funders and provide a structured record with controlled vocabularies and PIDs whenever possible. 
 
-There are several ways the Research Outputs tab can be customized by DMPTool administrators. Customization is available for existing templates within the DMPTool and new templates created by DMPTool administrators. 
+There are several ways the Research Outputs tab can be customized by DMP Tool administrators. Customization is available for existing templates within the DMP Tool and new templates created by DMP Tool administrators. 
 
 1. **Customize Research Output Types**: The Research Outputs tab offers a standard list of output types. To provide more flexibility, administrators can customize this list based on the needs of their specific research areas.
 
 ![ResearchOutputTypesCusomization](https://github.com/CDLUC3/dmptool/assets/27511575/b20e2a92-db8f-4cf9-b67b-8a900079f181)
 
-2. **Customize Available Repositories**: The current list of nearly 3,500 repository entries can be overwhelming for researchers. This feature allows administrators to refine this list, helping guide researchers toward specific repositories as mandated by funders or institutional requirements. Administrators can also define custom repositories not currently included in the DMPTool. Additionally, DMPTool administrators can add descriptive text to the repository that provides additional information to help researchers select or utilize these resources. 
+2. **Customize Available Repositories**: The current list of nearly 3,500 repository entries can be overwhelming for researchers. This feature allows administrators to refine this list, helping guide researchers toward specific repositories as mandated by funders or institutional requirements. Administrators can also define custom repositories not currently included in the DMP Tool. Additionally, DMP Tool administrators can add descriptive text to the repository that provides additional information to help researchers select or utilize these resources. 
 ![Create Customized Repositories ](https://github.com/CDLUC3/dmptool/assets/1204467/d15ddc9f-0e89-42c5-84a4-52390dbfc8e8)
 
 3. **Customize Metadata Standards and License Types**: In the same vein as repository customization, this update allows for the customization of metadata standards and license types. 
@@ -50,13 +50,13 @@ There are several ways the Research Outputs tab can be customized by DMPTool adm
 
 4.  **Tooltips**: Allow administrators to provide additional guidance for repositories, metadata standards, and licenses. This text will be displayed as a tooltip to the researcher, enhancing the clarity of information.
 
-5.  **Disable the Research Outputs Tab**: DMPTool Administrators can disable the Research Outputs tab. Toggling the Research Outputs tab to off will remove this tab from all newly created plans utilizing this template. 
+5.  **Disable the Research Outputs Tab**: DMP Tool Administrators can disable the Research Outputs tab. Toggling the Research Outputs tab to off will remove this tab from all newly created plans utilizing this template. 
 
 ![DisableResearchOutputsTab](https://github.com/CDLUC3/dmptool/assets/27511575/4e0cf52f-ad8f-4cd5-81e8-a5fd048f156f)
 
 
 ### Transfer customizations
-When a funder template is updated by a DMPTool Administrator, any customizations you create must be transferred to the new version of the template. You will see a notice in the Templates list that the funder template has changed since you customized it. Click the link in the Actions menu to "Transfer customization." Please see the screenshots below showing the two steps required to transfer customizations. 
+When a funder template is updated by a DMP Tool Administrator, any customizations you create must be transferred to the new version of the template. You will see a notice in the Templates list that the funder template has changed since you customized it. Click the link in the Actions menu to "Transfer customization." Please see the screenshots below showing the two steps required to transfer customizations. 
 
 This is a good opportunity to review your customizations to make sure everything is still relevant. The funder may have changed questions or sections so examples, guidance, or additional sections may need revision. Once you are satisfied that everything is in order, click "Publish" in the Actions menu so the customizations will appear on the funder template.
 
