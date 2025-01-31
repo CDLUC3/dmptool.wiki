@@ -1,32 +1,32 @@
 # Overview
 
-The DMPTool uses [Translation.io](https://translation.io) to manage translations. Translation.io provides a convenient user interface for managing translations. Translation.io will auto-translate (via Google Translate) new text when the DMPTool team uploads changes. 
+The DMP Tool uses [Translation.io](https://translation.io) to manage translations. Translation.io provides a convenient user interface for managing translations. Translation.io will auto-translate (via Google Translate) new text when the DMP Tool team uploads changes. 
 
-The DMPTool team will then retrieve the latest translations from Translation.io each time we issue a new release/version of the DMPTool (typically once every 2-3 weeks).
+The DMP Tool team will then retrieve the latest translations from Translation.io each time we issue a new release/version of the DMP Tool (typically once every 2-3 weeks).
 
 # Get Involved
 
-In order to start contributing to the translation of the DMPTool, our team will need to get you setup as a translator for this project. Create an account on Translation.io and then [contact us](https://dmptool.org/contact-us) to request access and specify the email address you used to create your Translation.io account as well as which languages you'd like to translate.
+In order to start contributing to the translation of the DMP Tool, our team will need to get you setup as a translator for this project. Create an account on Translation.io and then [contact us](https://dmptool.org/contact-us) to request access and specify the email address you used to create your Translation.io account as well as which languages you'd like to translate.
 
 # Communication
 
-Translation.io will notify us when you've provided new translations. We will retrieve the latest translations from the site prior to publishing a new release/version of DMPTool (typically every 2-3 weeks).
+Translation.io will notify us when you've provided new translations. We will retrieve the latest translations from the site prior to publishing a new release/version of DMP Tool (typically every 2-3 weeks).
 
-If you have made a large number of translation changes (e.g. you provided translations for a new language that we do not already support) and can not wait until the next release/version is ready, we recommend creating a new [Github issue](https://github.com/CDLUC3/dmptool/issues) and requesting that we create a new release/version of the DMPTool that will include your translations (please add the 'translations' label to the issue).
+If you have made a large number of translation changes (e.g. you provided translations for a new language that we do not already support) and can not wait until the next release/version is ready, we recommend creating a new [Github issue](https://github.com/CDLUC3/dmptool/issues) and requesting that we create a new release/version of the DMP Tool that will include your translations (please add the 'translations' label to the issue).
 
 Translation.io will notify you (depending on your email preferences defined in Translation.io) when we have uploaded new text that has not yet been translated.
 
 # New languages
 
-If you would like to add support for a new language you should follow the 'Get involved' instructions above. We will then enable the language in Translation.io and the DMPTool and provide you with access to begin translating.
+If you would like to add support for a new language you should follow the 'Get involved' instructions above. We will then enable the language in Translation.io and the DMP Tool and provide you with access to begin translating.
 
-# Difference between DMPRoadmap and DMPTool
+# Difference between DMPRoadmap and DMP Tool
 
-The DMPTool is based on the DMPRoadmap open-source codebase. Each of these codebases maintains its own set of translations. When we provide you with access to be a translator in Translation.io, you will be given access to update both of these projects. 
+The DMP Tool is based on the DMPRoadmap open-source codebase. Each of these codebases maintains its own set of translations. When we provide you with access to be a translator in Translation.io, you will be given access to update both of these projects. 
 
 The DMPRoadmap project contains the core text behind the application (e.g. Plan editing pages, template maintenance pages, my dashboard page, etc.). All translations you provide for this project will benefit a large number of DMPRoadmap based systems (e.g. DMPonline, DMPOPIDoR, DMP Assistant, etc.)
 
-The DMPTool project contains text that is specific to the DMPTool (e.g. about us page, homepage, etc.)
+The DMP Tool project contains text that is specific to the DMP Tool (e.g. about us page, homepage, etc.)
 
 Translation.io allows you to easily switch between projects on the Projects page. Clicking on the specific Project will bring you to the translations for that project:
 ![Screenshot of Translation.io project selection](https://github.com/CDLUC3/dmptool/blob/main/docs/screenshots/translations_repository_selection.png)
@@ -63,4 +63,4 @@ Translation.io will also provide warning indicators to your translations if you 
 
 # Developers
 
-Please see the [DMPRoadmap translation wiki](https://github.com/DMPRoadmap/roadmap/wiki/Translations) for more information about using Translation.io to manage your own installation of the DMPTool codebase.
+Please see the [DMPRoadmap translation wiki](https://github.com/DMPRoadmap/roadmap/wiki/Translations) for more information about using Translation.io to manage your own installation of the DMP Tool codebase.
