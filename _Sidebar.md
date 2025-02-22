@@ -1,7 +1,7 @@
 [Home](home)
 
 [Help for administrators](help-for-administrators)
-  1. [Setting up the DMP Tool](setting-up-the-dmptool)
+  1. [Setting up the DMP Tool](https://github.com/CDLUC3/dmptool/wiki/Setting-up-the-DMP-Tool)
   2. [Creating guidance](creating-guidance)
   3. [Customizing funder templates](customizing-funder-templates)
   4. [Creating templates](creating-templates)
