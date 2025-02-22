@@ -1,4 +1,4 @@
-### [1. Setting up the DMPTool](setting-up-the-dmptool)
+### [1. Setting up the DMPTool](Setting-up-the-DMP-Tool)
 This section explains how to access the admin dashboard, enable Shibboleth, add logos and links to brand the site, grant others admin privileges and configure settings to offer feedback on plans. 
 ### [2. Creating guidance](creating-guidance)
 This section explains how to create guidance by theme, or to add guidance to specific questions.
