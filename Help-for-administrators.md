@@ -1,4 +1,4 @@
-### 1. [Setting up the DMPTool](https://github.com/CDLUC3/dmptool/wiki/setting-up-the-dmptool#enabling-shibboleth-institutional-single-sign-on)
+### 1. [Setting up the DMPTool](https://github.com/CDLUC3/dmptool/wiki/Setting-up-the-DMP-Tool)
 
 This section explains how to access the admin dashboard, enable Shibboleth, add logos and links to brand the site, grant others admin privileges, and configure settings to offer feedback on plans.
 
