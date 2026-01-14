@@ -79,3 +79,23 @@ You should perform the following tasks prior to deploying the system on a server
 
 ## Troubleshooting
 If the installation process fails after the 'Preparing database' step, you will need to run `rails db:drop` before running the setup script again!
+
+## Running with Docker
+- Uses docker compose (like `docker compose build` or `docker compose up`)
+- Will need a working `.env` file with correct secrets, etc.
+- I got frequent crashes from Docker Desktop and my servers kept going away.  For me this was resolved by updating to the latest version. Another team member had problems starting and resolved with by "clearing the docker space"
+- If getting "invalid password" while trying to start the docker containers under docker compose, edit the `.env` file and comment out database settings that might conflict with the ones set in the docker compose files.  I had to comment out `DMPROADMAP_DATABASE_USERNAME` and `DMPROADMAP_DATABASE_PASSWORD` lines by putting a `#` in front of them to stop them from overriding the Docker Compose settings.
+- I had additional problems getting the usual database migrations to run and it giving errors about duplicate table names (I believe the errors are related to the background job Gem).  To fix those problems I had to follow these steps:
+
+```
+docker compose run --rm -it dmptool bash  # you must do this way instead of exec since the container doesn't start and stay running
+
+# you should now be in a bash shell and run these commands
+rails db:drop
+rails db:create
+rails db:schema:load
+```
+
+I was able to do `docker compose up` and get a running server that accessed the database (from Docker) and ran on localhost:3000 .
+
+I was also able to connect to the database running in docker from a normal db client using `localhost`, port 3306, database dmp and the rest of the settings shown in the docker-compose.yml file (can be helpful for troubleshooting and seeing db contents).
